@@ -15,7 +15,7 @@ Drop any CSV or Excel file — or explore 3 built-in business datasets — for i
 [![Gemini 2.5 Flash](https://img.shields.io/badge/Gemini-2.5%20Flash-4285F4?logo=google&logoColor=white)](https://ai.google.dev/)
 [![CI](https://github.com/Gussunjaya/query-lens/actions/workflows/ci.yml/badge.svg)](https://github.com/Gussunjaya/query-lens/actions/workflows/ci.yml)
 
-**Live Demo:** _Deploying to Vercel…_ · **Repository:** [github.com/Gussunjaya/query-lens](https://github.com/Gussunjaya/query-lens)
+**Live Demo:** [query-lens-two.vercel.app](https://query-lens-two.vercel.app) · **Repository:** [github.com/Gussunjaya/query-lens](https://github.com/Gussunjaya/query-lens)
 
 </div>
 
