@@ -19,7 +19,7 @@ Incremental, self-planned implementation breakdown. Each **Part** is verified lo
   - Verify: `npm test`, `npm run typecheck`, `npm run lint`.
   - Commit: `feat: implement DuckDB-Wasm engine, auto-clean profiler, and 3 demo datasets`
 
-- [ ] **Part 3 — SQL Read-Only Guardrail, Rate Limiting & Gemini AI Serverless Routes**
+- [x] **Part 3 — SQL Read-Only Guardrail, Rate Limiting & Gemini AI Serverless Routes**
   - Scope: `sql-guard.ts`, `schemas.ts`, `api-security.ts`, `ratelimit.ts`, `gemini.ts`, `POST /api/ai/plan`, `POST /api/ai/insight`, unit tests.
   - Verify: `npm test`, `npm run typecheck`, `npm run lint`, `npm run build`.
   - Commit: `feat: add SQL read-only guard, Upstash rate limiter, and Gemini AI API routes`
