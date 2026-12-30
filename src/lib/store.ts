@@ -10,6 +10,7 @@ export type MobilePane = 'dashboard' | 'explorer' | 'ai';
 export type ByokReason = 'manual' | 'rate_limited' | 'missing_key';
 export type ToastTone = 'success' | 'info' | 'warning';
 export type AiActiveStatus = 'idle' | 'planning' | 'executing' | 'retrying';
+export type PetMode = 'roam' | 'bar' | 'hidden';
 
 export interface ToastMessage {
   id: number;
@@ -43,6 +44,7 @@ interface QueryLensState {
   quotaRemaining: number | null;
   toast: ToastMessage | null;
   petEvent: PetEvent | null;
+  petMode: PetMode;
   isDraggingFile: boolean;
   isLoadingDataset: boolean;
   aiActiveStatus: AiActiveStatus;
@@ -67,6 +69,7 @@ interface QueryLensState {
   showToast: (message: string, tone?: ToastTone) => void;
   clearToast: () => void;
   triggerPetEvent: (mood: 'happy' | 'oops', text?: string) => void;
+  setPetMode: (mode: PetMode) => void;
   setIsDraggingFile: (dragging: boolean) => void;
   setIsLoadingDataset: (loading: boolean) => void;
   setAiActiveStatus: (status: AiActiveStatus) => void;
@@ -90,6 +93,7 @@ export const useQueryLensStore = create<QueryLensState>((set) => ({
   quotaRemaining: null,
   toast: null,
   petEvent: null,
+  petMode: 'roam',
   isDraggingFile: false,
   isLoadingDataset: false,
   aiActiveStatus: 'idle',
@@ -165,6 +169,8 @@ export const useQueryLensStore = create<QueryLensState>((set) => ({
 
   triggerPetEvent: (mood, text) =>
     set({ petEvent: { id: petEventSeq++, mood, text } }),
+
+  setPetMode: (petMode) => set({ petMode }),
 
   setIsDraggingFile: (isDraggingFile) => set({ isDraggingFile }),
 

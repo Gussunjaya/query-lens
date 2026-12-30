@@ -141,6 +141,11 @@ export const id: Translations = {
     moodPinned: 'Tersimpan di dasbor & PDF!',
     moodCopied: 'SQL berhasil disalin!',
     moodExported: 'CSV aman sudah diunduh!',
+    modeRoam: 'Jalan di bawah',
+    modeBar: 'Bertengger di bar',
+    modeHide: 'Sembunyikan',
+    napBubble: 'Tidur sebentar… klik untuk membangunkan!',
+    dragBubble: 'Wiii! Pelan-pelan pegang sayapku!',
     petCountLabel: 'tepukan',
     tips: [
       'Semua hitungan berjalan di browser lewat DuckDB-Wasm — baris mentah tidak dikirim.',

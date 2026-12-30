@@ -141,6 +141,11 @@ export const en: Translations = {
     moodPinned: 'Pinned to your report!',
     moodCopied: 'SQL copied!',
     moodExported: 'CSV sanitized & saved!',
+    modeRoam: 'Walk floor',
+    modeBar: 'Peek on bar',
+    modeHide: 'Hide',
+    napBubble: 'Taking a quick nap… click to wake me!',
+    dragBubble: 'Wheee! Easy on the wings!',
     petCountLabel: 'pats',
     tips: [
       'All math runs inside your browser with DuckDB-Wasm — zero raw rows uploaded.',

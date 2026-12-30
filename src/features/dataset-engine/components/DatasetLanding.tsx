@@ -1,24 +1,20 @@
 'use client';
 
 import * as React from 'react';
+import { motion, useReducedMotion } from 'motion/react';
 import {
   AlertCircle,
-  ArrowRight,
-  Coffee,
-  Globe2,
+  ArrowUpRight,
   KeyRound,
   Loader2,
   Moon,
-  Palmtree,
   ShieldCheck,
   Sun,
   Upload,
 } from 'lucide-react';
-import { motion, useReducedMotion } from 'motion/react';
+import { BrandLogo } from '@/components/BrandLogo';
 import { LocaleToggle } from '@/components/LocaleToggle';
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Card } from '@/components/ui/card';
 import { DEMO_DATASETS } from '@/features/dataset-engine/demos';
 import type { DemoDatasetId } from '@/features/dataset-engine/types';
 import { BRAND } from '@/lib/brand';
@@ -39,12 +35,6 @@ export interface DatasetLandingProps {
   onToggleTheme: () => void;
   onOpenByok: () => void;
 }
-
-const DEMO_ICONS: Record<DemoDatasetId, React.ComponentType<{ className?: string }>> = {
-  'cafe-retail-id': Coffee,
-  'ecommerce-global': Globe2,
-  'bali-tourism-ops': Palmtree,
-};
 
 export function DatasetLanding({
   locale,
@@ -87,15 +77,10 @@ export function DatasetLanding({
 
   return (
     <div className="flex min-h-dvh flex-col bg-[var(--bg-canvas)] text-[var(--text-primary)]">
-      <header className="sticky top-0 z-20 flex h-14 items-center justify-between border-b border-[var(--border-default)] bg-[var(--bg-surface)]/95 px-4 backdrop-blur-sm sm:px-6">
+      <header className="sticky top-0 z-20 flex h-14 items-center justify-between border-b border-[var(--border-default)] bg-[var(--bg-surface)] px-4 sm:px-6 lg:px-8">
         <div className="flex items-center gap-2.5">
-          <div
-            className="flex h-7 w-7 items-center justify-center rounded-md bg-[var(--accent)] text-xs font-bold text-white"
-            aria-hidden="true"
-          >
-            Q
-          </div>
-          <span className="text-sm font-semibold tracking-tight" translate="no">
+          <BrandLogo size={26} />
+          <span className="text-[15px] font-semibold tracking-[-0.02em]" translate="no">
             {BRAND.name}
           </span>
         </div>
@@ -132,176 +117,211 @@ export function DatasetLanding({
 
       <main
         id="main-content"
-        className="bg-dot-grid mx-auto flex w-full max-w-5xl flex-1 flex-col justify-center px-4 py-12 sm:px-6 sm:py-16"
+        className="mx-auto flex w-full max-w-6xl flex-1 flex-col justify-center px-4 py-10 pb-24 sm:px-6 lg:px-8 lg:py-14"
       >
-        <div className="max-w-2xl">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[var(--accent)]/25 bg-[var(--accent-soft)] px-3 py-1 text-xs font-medium text-[var(--accent-text)]">
-            <ShieldCheck className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            <span>{t.landing.privacyBadge}</span>
-          </div>
+        <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
+          {/* Left column: direct headline + tactile intake workbench */}
+          <section className="lg:col-span-7">
+            <h1 className="max-w-[18ch] text-3xl font-semibold tracking-[-0.03em] text-balance sm:text-[46px] sm:leading-[1.06]">
+              {t.landing.headline}
+            </h1>
 
-          <h1 className="mt-5 text-3xl font-semibold tracking-tight text-balance sm:text-5xl sm:leading-[1.08]">
-            {t.landing.headline}
-          </h1>
+            <p className="mt-4 max-w-[56ch] text-[15px] leading-relaxed text-[var(--text-secondary)]">
+              {t.landing.subheadline}
+            </p>
 
-          <p className="mt-4 max-w-[60ch] text-base leading-relaxed text-[var(--text-secondary)]">
-            {t.landing.subheadline}
-          </p>
-        </div>
+            <div className="mt-7">
+              <input
+                ref={fileInputRef}
+                type="file"
+                accept=".csv,.xlsx,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+                className="sr-only"
+                aria-label={t.landing.chooseFile}
+                onChange={(event) => {
+                  handleFiles(event.target.files);
+                  event.target.value = '';
+                }}
+              />
 
-        <div className="mt-8">
-          <input
-            ref={fileInputRef}
-            type="file"
-            accept=".csv,.xlsx,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
-            className="sr-only"
-            aria-label={t.landing.chooseFile}
-            onChange={(event) => {
-              handleFiles(event.target.files);
-              event.target.value = '';
-            }}
-          />
-
-          <div
-            onDragEnter={(event) => {
-              event.preventDefault();
-              updateDragging(true);
-            }}
-            onDragOver={(event) => {
-              event.preventDefault();
-              updateDragging(true);
-            }}
-            onDragLeave={(event) => {
-              event.preventDefault();
-              updateDragging(false);
-            }}
-            onDrop={(event) => {
-              event.preventDefault();
-              updateDragging(false);
-              handleFiles(event.dataTransfer.files);
-            }}
-            className={cn(
-              'flex flex-col items-center justify-center rounded-xl border border-dashed bg-[var(--bg-surface)] px-6 py-10 text-center transition-[border-color,background-color,box-shadow] duration-150 sm:py-12',
-              isDragging
-                ? 'border-[var(--accent)] bg-[var(--accent-soft)] shadow-md'
-                : 'border-[var(--border-strong)] hover:border-[var(--accent)]/60',
-            )}
-          >
-            {isLoading ? (
-              <div className="flex flex-col items-center gap-3" role="status" aria-live="polite">
-                <Loader2 className="h-7 w-7 animate-spin text-[var(--accent)]" aria-hidden="true" />
-                <p className="text-sm font-medium text-[var(--text-primary)]">
-                  {t.landing.loadingDataset}
-                </p>
-                <p className="text-xs text-[var(--text-secondary)]">{stageText}</p>
-              </div>
-            ) : (
-              <>
-                <motion.div
-                  animate={
-                    prefersReduced
-                      ? undefined
-                      : isDragging
-                        ? { y: -5, scale: 1.08 }
-                        : { y: 0, scale: 1 }
-                  }
-                  transition={{ type: 'spring', stiffness: 420, damping: 24 }}
-                  className={cn(
-                    'flex h-11 w-11 items-center justify-center rounded-lg border border-[var(--border-default)] bg-[var(--bg-subtle)] text-[var(--text-primary)] transition-[color,border-color] duration-150',
-                    isDragging && 'border-[var(--accent)] text-[var(--accent)]',
-                  )}
-                >
-                  <Upload className="h-5 w-5" aria-hidden="true" />
-                </motion.div>
-                <p className="mt-4 text-base font-medium text-[var(--text-primary)]">
-                  {t.landing.dropzoneTitle}
-                </p>
-                <p className="mt-1 max-w-md text-sm text-[var(--text-secondary)]">
-                  {t.landing.dropzoneSubtitle}
-                </p>
-                <Button
-                  variant="primary"
-                  className="mt-5"
-                  onClick={() => fileInputRef.current?.click()}
-                >
-                  <Upload className="h-4 w-4" aria-hidden="true" />
-                  <span>{t.landing.chooseFile}</span>
-                </Button>
-                <p className="mt-3 text-xs text-[var(--text-muted)]">{t.landing.limitsNote}</p>
-              </>
-            )}
-          </div>
-
-          {errorMessage ? (
-            <div
-              role="alert"
-              aria-live="polite"
-              className="mt-3 flex items-center gap-2 rounded-lg border border-[var(--danger)]/30 bg-[var(--danger-soft)] px-4 py-2.5 text-sm text-[var(--danger)]"
-            >
-              <AlertCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
-              <span>{errorMessage}</span>
-            </div>
-          ) : null}
-        </div>
-
-        <section className="mt-10" aria-labelledby="sample-datasets-heading">
-          <div className="flex items-center justify-between gap-4">
-            <h2
-              id="sample-datasets-heading"
-              className="text-sm font-semibold text-[var(--text-primary)]"
-            >
-              {t.landing.sampleHeading}
-            </h2>
-          </div>
-
-          <div className="mt-3 grid grid-cols-1 gap-3 md:grid-cols-3">
-            {DEMO_DATASETS.map((demo) => {
-              const Icon = DEMO_ICONS[demo.id];
-              return (
-                <button
-                  key={demo.id}
-                  type="button"
-                  disabled={isLoading}
-                  onClick={() => onSelectDemo(demo.id)}
-                  className="group cursor-pointer text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg-canvas)] rounded-lg disabled:pointer-events-none disabled:opacity-60"
-                >
-                  <Card className="flex h-full flex-col justify-between p-4 transition-[border-color,background-color] duration-150 group-hover:border-[var(--accent)] group-hover:bg-[var(--bg-surface)]">
-                    <div>
-                      <div className="flex items-center justify-between gap-2">
-                        <div className="flex h-8 w-8 items-center justify-center rounded-md border border-[var(--border-default)] bg-[var(--bg-subtle)] text-[var(--accent)]">
-                          <Icon className="h-4 w-4" aria-hidden="true" />
+              <div
+                onDragEnter={(event) => {
+                  event.preventDefault();
+                  updateDragging(true);
+                }}
+                onDragOver={(event) => {
+                  event.preventDefault();
+                  updateDragging(true);
+                }}
+                onDragLeave={(event) => {
+                  event.preventDefault();
+                  updateDragging(false);
+                }}
+                onDrop={(event) => {
+                  event.preventDefault();
+                  updateDragging(false);
+                  handleFiles(event.dataTransfer.files);
+                }}
+                className={cn(
+                  'overflow-hidden rounded-xl border bg-[var(--bg-surface)] transition-[border-color,background-color] duration-150',
+                  isDragging
+                    ? 'border-[var(--accent)] bg-[var(--accent-soft)]'
+                    : 'border-[var(--border-default)] hover:border-[var(--border-strong)]',
+                )}
+              >
+                <div className="flex flex-col items-start gap-4 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-7">
+                  {isLoading ? (
+                    <div
+                      className="flex w-full items-center gap-3 py-2"
+                      role="status"
+                      aria-live="polite"
+                    >
+                      <Loader2
+                        className="h-5 w-5 shrink-0 animate-spin text-[var(--accent)]"
+                        aria-hidden="true"
+                      />
+                      <div className="min-w-0">
+                        <p className="text-sm font-medium text-[var(--text-primary)]">
+                          {t.landing.loadingDataset}
+                        </p>
+                        <p className="text-xs text-[var(--text-secondary)]">{stageText}</p>
+                      </div>
+                    </div>
+                  ) : (
+                    <>
+                      <div className="flex items-start gap-4">
+                        <motion.div
+                          animate={
+                            prefersReduced
+                              ? undefined
+                              : isDragging
+                                ? { y: -4, scale: 1.06 }
+                                : { y: 0, scale: 1 }
+                          }
+                          transition={{ type: 'spring', stiffness: 420, damping: 24 }}
+                          className={cn(
+                            'flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[var(--border-default)] bg-[var(--bg-subtle)] text-[var(--text-primary)]',
+                            isDragging && 'border-[var(--accent)] text-[var(--accent)]',
+                          )}
+                        >
+                          <Upload className="h-4.5 w-4.5" aria-hidden="true" />
+                        </motion.div>
+                        <div className="min-w-0">
+                          <p className="text-sm font-semibold text-[var(--text-primary)]">
+                            {t.landing.dropzoneTitle}
+                          </p>
+                          <p className="mt-1 max-w-sm text-xs leading-relaxed text-[var(--text-secondary)]">
+                            {t.landing.dropzoneSubtitle}
+                          </p>
                         </div>
-                        <Badge variant="outline" className="font-mono-tabular">
-                          {demo.domainTag[locale]}
-                        </Badge>
                       </div>
 
-                      <h3 className="mt-3 text-sm font-semibold text-[var(--text-primary)]">
-                        {demo.title[locale]}
-                      </h3>
-                      <p className="mt-1 text-xs leading-relaxed text-[var(--text-secondary)]">
+                      <Button
+                        variant="primary"
+                        className="shrink-0"
+                        onClick={() => fileInputRef.current?.click()}
+                      >
+                        <Upload className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>{t.landing.chooseFile}</span>
+                      </Button>
+                    </>
+                  )}
+                </div>
+
+                {/* Spec & privacy ledger strip */}
+                <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-t border-[var(--border-default)] bg-[var(--bg-subtle)] px-6 py-2.5 text-[11px] text-[var(--text-secondary)] sm:px-7">
+                  <span className="inline-flex items-center gap-1.5 font-medium text-[var(--accent-text)]">
+                    <ShieldCheck className="h-3.5 w-3.5 shrink-0 text-[var(--accent)]" aria-hidden="true" />
+                    <span>{t.landing.privacyBadge}</span>
+                  </span>
+                  <span className="font-mono-tabular text-[var(--text-muted)]">
+                    .csv / .xlsx · ≤ 25 MB · ≤ 150k {t.common.rows}
+                  </span>
+                </div>
+              </div>
+
+              {errorMessage ? (
+                <div
+                  role="alert"
+                  aria-live="polite"
+                  className="mt-3 flex items-center gap-2 rounded-lg border border-[var(--danger)]/30 bg-[var(--danger-soft)] px-4 py-2.5 text-xs text-[var(--danger)]"
+                >
+                  <AlertCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  <span>{errorMessage}</span>
+                </div>
+              ) : null}
+            </div>
+          </section>
+
+          {/* Right column: hairline-divided sample dataset ledger */}
+          <aside className="lg:col-span-5" aria-labelledby="sample-datasets-heading">
+            <div className="overflow-hidden rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)]">
+              <div className="flex items-center justify-between border-b border-[var(--border-default)] bg-[var(--bg-subtle)] px-4 py-2.5">
+                <h2
+                  id="sample-datasets-heading"
+                  className="text-xs font-semibold text-[var(--text-primary)]"
+                >
+                  {t.landing.sampleHeading}
+                </h2>
+                <span className="font-mono-tabular text-[11px] text-[var(--text-muted)]">
+                  {DEMO_DATASETS.length} datasets
+                </span>
+              </div>
+
+              <div className="divide-y divide-[var(--border-default)]">
+                {DEMO_DATASETS.map((demo) => (
+                  <button
+                    key={demo.id}
+                    type="button"
+                    disabled={isLoading}
+                    onClick={() => onSelectDemo(demo.id)}
+                    className="group flex w-full cursor-pointer items-start justify-between gap-3 px-4 py-4 text-left transition-[background-color] duration-150 hover:bg-[var(--bg-subtle)]/70 focus-visible:bg-[var(--bg-subtle)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[var(--accent)] disabled:pointer-events-none disabled:opacity-55"
+                  >
+                    <div className="min-w-0 flex-1">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span className="text-sm font-semibold text-[var(--text-primary)]">
+                          {demo.title[locale]}
+                        </span>
+                        <span className="font-mono-tabular rounded bg-[var(--bg-subtle)] px-1.5 py-0.5 text-[10px] font-medium text-[var(--text-secondary)]">
+                          {demo.domainTag[locale]}
+                        </span>
+                      </div>
+                      <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-[var(--text-secondary)]">
                         {demo.subtitle[locale]}
                       </p>
+                      <div className="mt-2 font-mono-tabular text-[11px] text-[var(--text-muted)]">
+                        {demo.rowEstimate} {t.common.rows} · {demo.colCount} {t.common.columns}
+                      </div>
                     </div>
 
-                    <div className="mt-4 flex items-center justify-between border-t border-[var(--border-default)] pt-3 text-xs">
-                      <span className="font-mono-tabular text-[var(--text-muted)]">
-                        {demo.rowEstimate} {t.common.rows} · {demo.colCount} {t.common.columns}
-                      </span>
-                      <span className="inline-flex items-center gap-1 font-medium text-[var(--accent)]">
-                        {t.landing.sampleAction}
-                        <ArrowRight
-                          className="h-3.5 w-3.5 transition-transform duration-150 group-hover:translate-x-0.5"
-                          aria-hidden="true"
-                        />
-                      </span>
-                    </div>
-                  </Card>
-                </button>
-              );
-            })}
-          </div>
-        </section>
+                    <ArrowUpRight
+                      className="mt-0.5 h-4 w-4 shrink-0 text-[var(--text-muted)] transition-[color,transform] duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[var(--accent)]"
+                      aria-hidden="true"
+                    />
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <dl className="mt-4 divide-y divide-[var(--border-default)] rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] text-xs">
+              <div className="flex items-center justify-between gap-4 px-4 py-2.5">
+                <dt className="text-[var(--text-secondary)]">
+                  {locale === 'id' ? 'Mesin kueri lokal' : 'Local SQL engine'}
+                </dt>
+                <dd className="font-mono-tabular font-medium text-[var(--text-primary)]" translate="no">
+                  DuckDB-Wasm Worker
+                </dd>
+              </div>
+              <div className="flex items-center justify-between gap-4 px-4 py-2.5">
+                <dt className="text-[var(--text-secondary)]">
+                  {locale === 'id' ? 'Dikirim ke AI' : 'Sent to AI planner'}
+                </dt>
+                <dd className="font-mono-tabular font-medium text-[var(--accent-text)]">
+                  {locale === 'id' ? 'Skema saja · 0 baris mentah' : 'Schema only · 0 raw rows'}
+                </dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
       </main>
     </div>
   );

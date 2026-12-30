@@ -140,6 +140,11 @@ export interface Translations {
     moodPinned: string;
     moodCopied: string;
     moodExported: string;
+    modeRoam: string;
+    modeBar: string;
+    modeHide: string;
+    napBubble: string;
+    dragBubble: string;
     petCountLabel: string;
     tips: string[];
   };

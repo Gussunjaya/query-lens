@@ -100,13 +100,15 @@ test.describe('QueryLens E2E', () => {
       });
     });
 
-    // 1. Landing page & Lumi Data Duck companion
+    // 1. Landing page & Lumi Data Duck companion (roam -> click -> bar peek)
     await page.goto('/');
     await expect(page.getByText('100% processed in your browser')).toBeVisible();
     const petButton = page.getByRole('button', { name: /Click Lumi the Data Duck/i });
     await expect(petButton).toBeVisible();
     await petButton.click();
     await expect(page.getByText(/Lumi · 1 pats/i)).toBeVisible();
+    await page.getByRole('button', { name: /Peek on bar/i }).click();
+    await expect(petButton).toBeVisible();
 
     await page.getByRole('button', { name: /Indonesian Cafe & Retail/i }).click();
 

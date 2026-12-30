@@ -109,7 +109,7 @@ export function AiAnalystPanel({ session, locale }: AiAnalystPanelProps) {
       aria-label={t.ai.title}
       className="no-print flex h-full min-h-[520px] flex-col bg-[var(--bg-surface)] lg:min-h-0"
     >
-      <div className="flex shrink-0 items-center justify-between gap-2 border-b border-[var(--border-default)] px-4 py-3">
+      <div className="flex shrink-0 items-center justify-between gap-2 border-b border-[var(--border-default)] bg-[var(--bg-subtle)]/50 px-4 py-3">
         <div className="min-w-0">
           <div className="flex items-center gap-2">
             <Sparkles className="h-4 w-4 shrink-0 text-[var(--accent)]" aria-hidden="true" />
@@ -337,7 +337,7 @@ export function AiAnalystPanel({ session, locale }: AiAnalystPanelProps) {
 
       <form
         onSubmit={handleSubmit}
-        className="shrink-0 border-t border-[var(--border-default)] bg-[var(--bg-surface)] p-3"
+        className="shrink-0 border-t border-[var(--border-default)] bg-[var(--bg-subtle)]/50 p-3"
       >
         <div className="flex items-end gap-2">
           <textarea
