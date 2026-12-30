@@ -25,6 +25,7 @@ blob-report/
 .playwright/
 
 # TypeScript & caches
+next-env.d.ts
 *.tsbuildinfo
 .eslintcache
 .cache/

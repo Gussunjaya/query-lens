@@ -9,7 +9,7 @@ Incremental, self-planned implementation breakdown. Each **Part** is verified lo
   - Verify: confirm all 6 docs exist, `.gitignore` excludes `.env*`, `node_modules/`, `.next/`, `public/duckdb/`.
   - Commit: `docs: initialize QueryLens documentation and incremental roadmap`
 
-- [ ] **Part 1 — Next.js Scaffolding, Security Headers, Theme, i18n & UI Primitives**
+- [x] **Part 1 — Next.js Scaffolding, Security Headers, Theme, i18n & UI Primitives**
   - Scope: `package.json`, `scripts/copy-duckdb-assets.mjs`, TS/ESLint/Vitest/Playwright configs, `src/lib/brand.ts`, `src/lib/security.ts`, `next.config.ts`, `src/middleware.ts`, `src/lib/utils.ts`, bilingual `src/lib/i18n/`, `src/lib/store.ts`, `globals.css`, `layout.tsx`, `opengraph-image.tsx`, `src/components/ui/*`.
   - Verify: `npm run typecheck`, `npm run lint`, `npm run build`.
   - Commit: `chore: scaffold Next.js TypeScript app with security headers, Tailwind, and i18n`
