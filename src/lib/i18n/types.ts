@@ -124,6 +124,11 @@ export interface Translations {
     label: string;
     placeholder: string;
     privacyNote: string;
+    guideTitle: string;
+    guideStep1: string;
+    guideStep2: string;
+    guideStep3: string;
+    guideLinkLabel: string;
     save: string;
     clear: string;
     saved: string;

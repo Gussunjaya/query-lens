@@ -1,7 +1,7 @@
 'use client';
 
 import * as React from 'react';
-import { KeyRound, ShieldCheck, Trash2 } from 'lucide-react';
+import { ExternalLink, KeyRound, ShieldCheck, Trash2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Dialog } from '@/components/ui/dialog';
 import { Input } from '@/components/ui/input';
@@ -108,6 +108,24 @@ export function ByokModal({
               {error}
             </p>
           ) : null}
+        </div>
+
+        <div className="rounded-lg border border-[var(--border-default)] bg-[var(--bg-canvas)] p-3 text-xs">
+          <div className="font-semibold text-[var(--text-primary)]">{t.byok.guideTitle}</div>
+          <ol className="mt-2 list-decimal space-y-1 pl-4 leading-relaxed text-[var(--text-secondary)]">
+            <li>{t.byok.guideStep1}</li>
+            <li>{t.byok.guideStep2}</li>
+            <li>{t.byok.guideStep3}</li>
+          </ol>
+          <a
+            href="https://aistudio.google.com/apikey"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-2.5 inline-flex items-center gap-1 font-medium text-[var(--accent)] hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)] rounded"
+          >
+            <span>{t.byok.guideLinkLabel}</span>
+            <ExternalLink className="h-3 w-3" aria-hidden="true" />
+          </a>
         </div>
 
         <div className="flex items-start gap-2 rounded-lg border border-[var(--accent)]/25 bg-[var(--accent-soft)] p-3 text-xs leading-relaxed text-[var(--accent-text)]">

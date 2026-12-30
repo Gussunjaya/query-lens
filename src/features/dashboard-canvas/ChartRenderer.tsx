@@ -20,7 +20,7 @@ import {
 } from 'recharts';
 import type { CellValue, ChartType } from '@/features/dataset-engine/types';
 import { getTranslations, type Locale } from '@/lib/i18n';
-import { formatCompactNumber, formatMetricValue } from '@/lib/utils';
+import { formatCompactNumber, formatMetricValue, formatPeriodLabel } from '@/lib/utils';
 
 const CHART_COLORS = [
   'var(--chart-1)',
@@ -68,10 +68,11 @@ function CustomTooltip({
   isRating,
 }: CustomTooltipProps) {
   if (!active || !payload || payload.length === 0) return null;
+  const formattedLabel = label ? formatPeriodLabel(label, locale, 'tooltip') : '';
   return (
     <div className="rounded-lg border border-[var(--border-default)] bg-[var(--bg-surface)] px-3 py-2 text-xs shadow-md">
-      {label ? (
-        <div className="mb-1 font-medium text-[var(--text-primary)]">{String(label)}</div>
+      {formattedLabel ? (
+        <div className="mb-1 font-medium text-[var(--text-primary)]">{formattedLabel}</div>
       ) : null}
       <div className="flex flex-col gap-1">
         {payload.map((entry, idx) => (
@@ -232,6 +233,14 @@ export function ChartRenderer({
     return formatCompactNumber(v, locale);
   };
 
+  const formatXAxis = (v: unknown, maxLen = 12) => {
+    const periodFormatted = formatPeriodLabel(v, locale, 'axis');
+    if (periodFormatted !== String(v ?? '')) {
+      return periodFormatted;
+    }
+    return truncateLabel(periodFormatted, maxLen);
+  };
+
   if (chartType === 'pie') {
     const metricKey = normalized.effectiveY[0]!;
     const pieData = normalized.data.slice(0, 6).map((item) => ({
@@ -282,20 +291,24 @@ export function ChartRenderer({
     return (
       <div style={{ width: '100%', height }}>
         <ResponsiveContainer width="100%" height="100%">
-          <AreaChart data={normalized.data} margin={{ top: 8, right: 12, left: 0, bottom: 4 }}>
+          <AreaChart data={normalized.data} margin={{ top: 8, right: 16, left: 4, bottom: 8 }}>
             <CartesianGrid stroke="var(--border-default)" strokeDasharray="3 3" vertical={false} />
             <XAxis
               dataKey={normalized.effectiveX}
               tick={{ fill: 'var(--text-secondary)', fontSize: 11 }}
               axisLine={{ stroke: 'var(--border-default)' }}
               tickLine={false}
-              tickFormatter={(v) => truncateLabel(v, 10)}
+              tickMargin={8}
+              minTickGap={20}
+              interval="preserveStartEnd"
+              tickFormatter={(v) => formatXAxis(v, 10)}
             />
             <YAxis
               tick={{ fill: 'var(--text-secondary)', fontSize: 11 }}
               axisLine={false}
               tickLine={false}
-              width={56}
+              tickMargin={6}
+              width={68}
               tickFormatter={formatYAxis}
             />
             <Tooltip
@@ -333,20 +346,24 @@ export function ChartRenderer({
     return (
       <div style={{ width: '100%', height }}>
         <ResponsiveContainer width="100%" height="100%">
-          <LineChart data={normalized.data} margin={{ top: 8, right: 12, left: 0, bottom: 4 }}>
+          <LineChart data={normalized.data} margin={{ top: 8, right: 16, left: 4, bottom: 8 }}>
             <CartesianGrid stroke="var(--border-default)" strokeDasharray="3 3" vertical={false} />
             <XAxis
               dataKey={normalized.effectiveX}
               tick={{ fill: 'var(--text-secondary)', fontSize: 11 }}
               axisLine={{ stroke: 'var(--border-default)' }}
               tickLine={false}
-              tickFormatter={(v) => truncateLabel(v, 10)}
+              tickMargin={8}
+              minTickGap={20}
+              interval="preserveStartEnd"
+              tickFormatter={(v) => formatXAxis(v, 10)}
             />
             <YAxis
               tick={{ fill: 'var(--text-secondary)', fontSize: 11 }}
               axisLine={false}
               tickLine={false}
-              width={56}
+              tickMargin={6}
+              width={68}
               tickFormatter={formatYAxis}
             />
             <Tooltip
@@ -380,20 +397,23 @@ export function ChartRenderer({
   return (
     <div style={{ width: '100%', height }}>
       <ResponsiveContainer width="100%" height="100%">
-        <BarChart data={normalized.data} margin={{ top: 8, right: 12, left: 0, bottom: 4 }}>
+        <BarChart data={normalized.data} margin={{ top: 8, right: 16, left: 4, bottom: 8 }}>
           <CartesianGrid stroke="var(--border-default)" strokeDasharray="3 3" vertical={false} />
           <XAxis
             dataKey={normalized.effectiveX}
             tick={{ fill: 'var(--text-secondary)', fontSize: 11 }}
             axisLine={{ stroke: 'var(--border-default)' }}
             tickLine={false}
-            tickFormatter={(v) => truncateLabel(v, 12)}
+            tickMargin={8}
+            minTickGap={12}
+            tickFormatter={(v) => formatXAxis(v, 12)}
           />
           <YAxis
             tick={{ fill: 'var(--text-secondary)', fontSize: 11 }}
             axisLine={false}
             tickLine={false}
-            width={56}
+            tickMargin={6}
+            width={68}
             tickFormatter={formatYAxis}
           />
           <Tooltip
