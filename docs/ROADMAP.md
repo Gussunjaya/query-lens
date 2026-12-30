@@ -39,7 +39,7 @@ Incremental, self-planned implementation breakdown. Each **Part** is verified lo
   - Verify: `npm run typecheck`, `npm run lint`, `npm run build`.
   - Commit: `feat: add split-screen AI Analyst drawer, auto-retry loop, and BYOK modal`
 
-- [ ] **Part 7 — Executive Print-to-PDF Report & Responsive / Accessibility Polish**
+- [x] **Part 7 — Executive Print-to-PDF Report & Responsive / Accessibility Polish**
   - Scope: `PrintReportHeader.tsx`, `@media print` refinement in `globals.css`, mobile stacked tabs, `web-design-guidelines` accessibility audit.
   - Verify: `npm run typecheck`, `npm run lint`, `npm run build`.
   - Commit: `feat: add executive print-to-PDF report layout and responsive polish`
