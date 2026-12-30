@@ -2,93 +2,61 @@
 
 ## 1. Aesthetic Direction
 
-**Clean SaaS (Linear / Vercel style):** crisp 1px borders, generous whitespace, high legibility, disciplined typography, and a single professional accent color. Explicitly NO neon purple gradients, NO glassmorphic clutter, NO decorative floating blobs, and NO generic AI template chrome.
+**Editorial Instrument (Clean SaaS):** crisp 1px hairline borders, single elevation layer, warm stone-paper light surfaces paired with deep carbon dark surfaces, restrained Emerald accent, and zero AI-template chrome (no floating pill eyebrows, no dot-grid wallpaper, no neon purple gradients, no disconnected identical icon-card grids).
 
-## 2. Color Tokens (Light Default / Dark Toggle)
+## 2. Bespoke Brand Mark
+
+- **`BrandLogo` (`src/components/BrandLogo.tsx`) & Favicon (`src/app/icon.svg`):** Geometric optical aperture viewfinder framing 3 ascending analytical data bars with an emerald focal bar and highlight dot. Crisp at 16px–64px in both Light and Dark Mode.
+
+## 3. Color Tokens (Warm Stone Light Default / Carbon Dark Toggle)
 
 | Token | Light Mode (`:root`) | Dark Mode (`.dark`) | Usage |
 | :--- | :--- | :--- | :--- |
-| `--bg-canvas` | `#F8FAFC` | `#09090B` | Main workspace background |
-| `--bg-surface` | `#FFFFFF` | `#111318` | Cards, modals, drawers, topbar |
-| `--bg-subtle` | `#F1F5F9` | `#181B22` | Secondary pills, table headers, input backgrounds |
-| `--border-default` | `#E2E8F0` | `#27272A` | Crisp 1px structural borders |
-| `--border-strong` | `#CBD5E1` | `#3F3F46` | Hover / active focus borders |
-| `--text-primary` | `#0F172A` | `#F8FAFC` | Headings, KPI figures, primary body |
-| `--text-secondary` | `#475569` | `#A1A1AA` | Descriptions, axis labels, metadata |
-| `--text-muted` | `#64748B` | `#71717A` | Placeholders, helper hints |
-| `--accent` | `#059669` | `#10B981` | Emerald primary accent (CTAs, active states, focus rings) |
-| `--accent-hover` | `#047857` | `#34D399` | Hover accent |
-| `--accent-soft` | `#ECFDF5` | `#064E3B` | Subtle accent badge/pill background |
-| `--danger` | `#DC2626` | `#F87171` | Error states & destructive confirmation |
-| `--warning` | `#D97706` | `#FBBF24` | Retry / quota notices |
+| `--bg-canvas` | `#FAFAF9` | `#0A0B0A` | Main workspace background |
+| `--bg-surface` | `#FFFFFF` | `#121412` | Cards, ledger surfaces, topbar, modals |
+| `--bg-subtle` | `#F4F4F1` | `#191C1A` | Inset trays, table headers, recessed chrome |
+| `--border-default` | `#E4E4DF` | `#262927` | Crisp 1px structural hairlines |
+| `--border-strong` | `#CFCFC8` | `#3A3F3B` | Hover / active focus borders |
+| `--text-primary` | `#111211` | `#F4F5F4` | Headings, KPI figures, primary body |
+| `--text-secondary` | `#525451` | `#9EA4A0` | Descriptions, axis labels, metadata |
+| `--text-muted` | `#767874` | `#717773` | Helper hints, tertiary metadata |
+| `--accent` | `#047857` | `#10B981` | Emerald primary accent (CTAs, active states) |
+| `--accent-soft` | `#ECFDF5` | `#052E22` | Subtle accent badge/pill background |
+| `--danger` | `#DC2626` | `#F87171` | Error states |
+| `--warning` | `#B45309` | `#FBBF24` | Retry / quota notices |
 
 ### Curated 5-Color Chart Palette
-1. `#059669` (Emerald — primary series)
-2. `#2563EB` (Blue — secondary series)
-3. `#D97706` (Amber — tertiary series)
-4. `#E11D48` (Rose — contrast series)
-5. `#0891B2` (Cyan — fifth series)
+- Light: `#047857`, `#1D4ED8`, `#B45309`, `#BE123C`, `#0E7490`
+- Dark: `#10B981`, `#60A5FA`, `#FBBF24`, `#FB7185`, `#22D3EE`
 
-All series meet strong figure-ground contrast on both `#FFFFFF` and `#111318`.
+## 4. Typography
 
-## 3. Typography
+- **UI Sans:** `Geist` (loaded via `next/font/google`)
+- **Mono:** `Geist Mono` (loaded via `next/font/google`) for KPI numerals, SQL previews, schema aliases, and table figures with `font-variant-numeric: tabular-nums`.
+- **Locale-Aware Number Formatting:**
+  - `EN`: `K` / `M` / `B`, `Aug 2026`, `Aug 9, 2026`
+  - `ID`: `rb` / `jt` / `miliar`, `Agu 2026`, `9 Agu 2026`
 
-- **UI Sans:** `Plus Jakarta Sans` (loaded via `next/font/google`), clean humanist legibility for bilingual EN/ID copy.
-- **Mono:** `JetBrains Mono` (loaded via `next/font/google`), used for KPI numerals, SQL previews, schema column aliases, and table figures.
-- **Tabular Numerals:** Apply `font-variant-numeric: tabular-nums` to all KPIs, axis ticks, tooltips, row counts, and Data Explorer numeric columns.
-- **Microcopy Standards:** Proper ellipsis `…` (`Loading…`, `Planning…`), active voice button labels (`Pin to Dashboard`, `Save API Key`, `Export PDF`), sentence case for labels, and `translate="no"` on brand name and SQL tokens.
+## 5. Layout Architecture
 
-## 4. Layout & Sitemap
+- **Landing State (`/`):** Asymmetric 12-column Editorial Instrument layout (`lg:col-span-7` bold headline + tactile Data Intake Workbench dropzone with integrated spec/privacy strip | `lg:col-span-5` hairline-divided Sample Dataset Ledger + 2-row Architecture Trust Spec).
+- **Active Workspace (`/`):**
+  - Sticky `56px` Topbar with `<BrandLogo />`, dataset breadcrumb, Data Quality badge, Switch Dataset, Export PDF, BYOK, sliding EN/ID toggle, Lumi mode toggle, Dark/Light toggle, and AI panel collapse toggle.
+  - Left (~65%): Unified **Connected Metric Rail** (4 KPI cells divided by 1px hairlines inside one enclosure), Recharts Overview Charts grid, Pinned AI Insights section, and secondary **Data Explorer** tab.
+  - Right (~35%, collapsible): Recessed **AI Analyst** drawer with `Ctrl+K` / `Cmd+K` focus shortcut.
+  - Mobile (`< lg`): Stacked segmented tabs (`Dashboard` | `Data Explorer` | `AI Analyst`).
 
-### Landing State (`/`, no active dataset)
-```text
-+------------------------------------------------------------------------+
-| [QueryLens]                                [BYOK] [EN|ID] [Theme]      |
-+------------------------------------------------------------------------+
-|  Ask questions directly against your spreadsheets.                     |
-|  [Shield] 100% processed in your browser · Raw rows never leave.       |
-|                                                                        |
-|  +------------------------------------------------------------------+  |
-|  |       Drop a .csv or .xlsx file here (max 25 MB, 150k rows)      |  |
-|  |                      [ Choose File ]                             |  |
-|  +------------------------------------------------------------------+  |
-|                                                                        |
-|  Try a sample dataset                                                  |
-|  +----------------------+ +----------------------+ +-----------------+ |
-|  | Cafe & Retail ID     | | Global E-Commerce    | | Bali Tourism    | |
-|  | IDR · 320 rows       | | USD · 320 rows       | | IDR · 300 rows  | |
-|  +----------------------+ +----------------------+ +-----------------+ |
-+------------------------------------------------------------------------+
-```
+## 6. Signature Mascot — Lumi the Data Duck (`src/components/DataDuckPet.tsx`)
 
-### Active Workspace (`/`, dataset loaded)
-- **Topbar (`56px` sticky):** Brand mark, active dataset filename + **Data Quality badge** (opens Schema Inspector modal), Switch Dataset button, Export PDF button, BYOK Key status button, ID/EN toggle, Dark/Light toggle, AI Drawer collapse button.
-- **Desktop Split-Screen (`lg:` and up):**
-  - Left (~65%, flexible `min-w-0`): Tab bar (`Dashboard` | `Data Explorer`), scrollable canvas with Auto-KPI row (4 cols), Auto-Charts 2-col grid, and Pinned AI Insights section.
-  - Right (~35%, collapsible `380px–460px`): Full-height **AI Analyst Drawer** with suggested question chips, scrollable thread, inline chart preview + actions, and sticky composer with 300-char counter.
-- **Mobile (`< lg`):** Stacked segmented tabs (`Dashboard` | `Data Explorer` | `AI Analyst`) keeping single-column readability with zero horizontal overflow.
-
-## 5. Recharts Styling Rules
-
-- Wrap every chart in `<ChartErrorBoundary>` and `<ResponsiveContainer width="100%" height={260}>`.
-- Horizontal hairline gridlines only (`strokeDasharray="3 3"`, vertical gridlines off).
-- Clean custom tooltips with `tabular-nums`, `Intl.NumberFormat`, subtle 1px border, and matching surface background.
-- Truncate long category labels cleanly; keep axis text at `11px`–`12px` `--text-secondary`.
-- Fall back gracefully to a compact table view when result data lacks numeric Y columns.
-
-## 6. Accessibility & Motion
-
-- Visible keyboard focus (`focus-visible:ring-2 focus-visible:ring-emerald-500`) on every button, tab, chip, and input.
-- Explicit `aria-label` on all icon-only buttons; decorative icons carry `aria-hidden="true"`.
-- `aria-live="polite"` on ingestion status, AI step progress, and toast/copy confirmations.
-- `overscroll-behavior: contain` on modals/drawers.
-- Explicit CSS transition properties only (never `transition: all`); honor `@media (prefers-reduced-motion: reduce)`.
-- `<html class="dark">` sets `color-scheme: dark` for native scrollbars and form controls.
+- Minimal geometric vector duck mascot aligned with DuckDB's duck heritage, hidden automatically in `@media print` (`.no-print`), honoring `prefers-reduced-motion`.
+- **Floor Patrol (`roam`):** Autonomously waddles along the bottom baseline with alternating animated duck feet, ground contact shadow, horizontal drag-and-toss (`drag="x"`), cursor-tracking pupils, and idle nap with floating `z` strokes.
+- **Topbar Peek (`bar`):** Hops up and grips the bottom edge of the sticky Topbar, putting on emerald analyst glasses whenever DuckDB loads or AI SQL runs.
+- **Hidden (`hidden`):** Collapses cleanly to a subtle chip / Topbar toggle.
 
 ## 7. Print-to-PDF Executive Report (`@media print`)
 
-- `@page { margin: 14mm; size: A4 landscape; }` (clean fit for KPI row + 2-col chart grid).
-- Force `#FFFFFF` background, `#0F172A` primary text, `#E2E8F0` borders, and `color-scheme: light` even when Dark Mode is active on screen.
-- Hide `.no-print` chrome (Topbar controls, AI Analyst drawer, Data Explorer tab, action buttons inside cards).
-- Reveal `PrintReportHeader` (`hidden print:block`) with brand name, dataset name, generated timestamp (`Intl.DateTimeFormat`), row/column counts, and cleaning summary.
-- Apply `break-inside: avoid` on every KPI card, chart card, and insight callout so nothing splits awkwardly across pages.
+- `@page { margin: 12mm; size: A4 landscape; }`
+- Forces white `#FFFFFF` background and dark `#111211` ink even when Dark Mode is active.
+- Hides `.no-print` chrome (Topbar, AI Analyst drawer, Lumi companion, card action buttons).
+- Reveals `PrintReportHeader` with bespoke `<BrandLogo />`, dataset metadata, and generated date.
+- Enforces `break-inside: avoid` on KPI rail, charts, and insights.

@@ -1,84 +1,132 @@
+<div align="center">
+
+<img src="./src/app/icon.svg" width="56" height="56" alt="QueryLens logo" />
+
 # QueryLens
 
 **Privacy-first, zero-login "Talk-to-Your-Data" AI Business Intelligence Dashboard.**
 
-Drop any CSV or Excel file — or launch one of 3 built-in business datasets — and get instant auto-cleaned KPIs, interactive charts, natural-language SQL analysis, and a print-ready executive PDF report. **100% of raw data processing executes inside your browser via DuckDB-Wasm.**
+Drop any CSV or Excel file — or explore 3 built-in business datasets — for instant KPIs, interactive charts, SQL-backed AI insights, and executive PDF reports. **100% of raw row processing runs inside your browser via DuckDB-Wasm.**
 
-![QueryLens Dashboard Screenshot Placeholder](./docs/assets/screenshot-dashboard.png)
+[![License: MIT](https://img.shields.io/badge/License-MIT-047857.svg)](./LICENSE)
+[![Next.js 15](https://img.shields.io/badge/Next.js-15-111211?logo=next.js)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![DuckDB-Wasm](https://img.shields.io/badge/DuckDB--Wasm-In--Browser-FFF000?logo=duckdb&logoColor=111211)](https://duckdb.org/)
+[![Gemini 2.5 Flash](https://img.shields.io/badge/Gemini-2.5%20Flash-4285F4?logo=google&logoColor=white)](https://ai.google.dev/)
+[![CI](https://github.com/Gussunjaya/query-lens/actions/workflows/ci.yml/badge.svg)](https://github.com/Gussunjaya/query-lens/actions/workflows/ci.yml)
 
-## Key Features
+**Live Demo:** _Deploying to Vercel…_ · **Repository:** [github.com/Gussunjaya/query-lens](https://github.com/Gussunjaya/query-lens)
 
-- **Zero-Login & Browser-Local Engine:** Drag-and-drop `.csv` / `.xlsx` (up to 25 MB / 150,000 rows) processed in a lazy-loaded **DuckDB-Wasm Web Worker**.
-- **3 One-Click Demo Datasets:**
-  - `cafe-retail-id.csv` — Indonesian Cafe & Retail (IDR)
-  - `ecommerce-global.csv` — Global E-Commerce (USD)
-  - `bali-tourism-ops.csv` — Bali Tourism & Bookings (IDR)
-- **Auto-Clean & Schema Profiler:** Sanitizes column aliases for SQL, cleans currency/separator strings (`Rp 42.000`, `$1,249.50`), infers types, counts nulls, and displays a Data Quality Summary + Inspect Schema drawer.
-- **Deterministic Auto-KPIs & Charts:** Instant KPI cards and interactive Recharts visualizations computed before any AI prompt.
-- **Split-Screen AI Analyst (Gemini 2.5 Flash):** Schema-aware suggestions, read-only SQL planning with silent 2x auto-retry, Pin-to-Dashboard, Copy SQL, SQL/Table inspection, and CSV formula-safe export.
-- **Data Explorer:** Paginated, searchable, sortable raw table powered directly by DuckDB-Wasm.
-- **Bilingual (EN / ID) & Light / Dark Mode:** Instant client-side language and theme switching without changing routes.
-- **Executive Print-to-PDF Report:** Dedicated `@media print` layout forcing a clean white report background with hidden app chrome and `break-inside: avoid` cards.
-- **Quota Protection & BYOK:** Upstash Redis IP rate limiting (15 queries/day demo mode, in-memory fallback in local dev) plus Bring Your Own Key (`sessionStorage` only).
+</div>
+
+---
+
+## Preview
+
+### Landing — Editorial Data Intake & Sample Dataset Ledger
+![QueryLens landing page](./docs/assets/screenshot-landing.png)
+
+### Workspace — Light Mode (Connected KPI Rail, Charts & AI Analyst)
+![QueryLens workspace light mode](./docs/assets/screenshot-dashboard.png)
+
+### Workspace — Dark Mode (with Lumi peeking from the Topbar)
+![QueryLens workspace dark mode](./docs/assets/screenshot-dark.png)
+
+---
+
+## How It Works
+
+**Core Architectural Invariant:** Raw dataset rows **never** leave the browser. Gemini only plans read-only SQL from column schema metadata (and summarizes up to 20 aggregated result rows). All arithmetic, grouping, sorting, and filtering run deterministically inside **DuckDB-Wasm**.
+
+```mermaid
+flowchart LR
+    File["CSV / XLSX Upload\n(or 1-Click Demo)"] --> Clean["Auto-Clean &\nSchema Profiler"]
+    Clean --> Duck["DuckDB-Wasm Web Worker\n(active_dataset)"]
+    Duck --> Auto["Auto-KPIs &\nOverview Charts"]
+    Duck -->|"Schema + <=5 samples/col"| Plan["POST /api/ai/plan\n(Gemini 2.5 Flash)"]
+    Plan --> Guard["SQL Read-Only Guard\n(Server + Client)"]
+    Guard --> Duck
+    Duck -->|"Top <=20 aggregated rows"| Insight["POST /api/ai/insight\n(2-3 sentence narrative)"]
+    Duck --> UI["Recharts · Explorer · PDF"]
+    Insight --> UI
+```
+
+---
+
+## Features
+
+| Feature | Details |
+| :--- | :--- |
+| **Zero-Login Local Engine** | Drag-and-drop `.csv` / `.xlsx` (up to **25 MB**, **150,000 rows**, **100 columns**) processed via self-hosted **DuckDB-Wasm Web Worker** (`public/duckdb/`, zero external CDNs). |
+| **3 Realistic Demo Datasets** | `cafe-retail-id.csv` (IDR), `ecommerce-global.csv` (USD), and `bali-tourism-ops.csv` (IDR) ready in 1 click. |
+| **Auto-Clean & Schema Inspector** | Sanitizes column aliases for SQL, cleans formatted currency strings (`Rp 42.000`, `$1,249.50`, `-$54.21`, `(500)`), infers dates/numbers/categories, counts nulls, and displays a Data Quality badge + Schema Inspector modal. |
+| **Instant Auto-KPIs & Charts** | Unified Connected Metric Rail (up to 4 KPIs with count-up animation) + 2–3 Recharts visualizations wrapped in `<ChartErrorBoundary>`. |
+| **Split-Screen AI Analyst** | Context-aware suggestions, Gemini 2.5 Flash structured JSON SQL plans, silent **2x SQL auto-retry**, **Pin to Dashboard**, **Inspect SQL & Table**, **Copy SQL**, **Download Safe CSV**, and `Ctrl+K` / `Cmd+K` composer shortcut. |
+| **Data Explorer** | Paginated, searchable, sortable raw table queried directly from DuckDB-Wasm. |
+| **Bilingual (`EN` / `ID`) & Theme** | Instant client-side language and Light/Dark switching without route reloads, including localized units (`K/M/B` vs `rb/jt/miliar`) and date labels (`Aug 2026` vs `Agu 2026`). |
+| **Executive Print-to-PDF** | Dedicated `@media print` A4 landscape layout forcing crisp white paper, hiding UI chrome, and applying `break-inside: avoid` on KPIs, charts, and insights. |
+| **Quota Protection & BYOK** | Upstash Redis IP rate limiting (15 queries/day demo mode, safe in-memory fallback in dev) plus a **Bring Your Own Key** modal with a 3-step Google AI Studio guide (`sessionStorage` only). |
+| **Lumi — Interactive Data Duck** | Minimal geometric DuckDB mascot that autonomously waddles across the bottom floor, can be dragged horizontally, naps when idle, peeks down from the Topbar (`Peek on bar`), wears analyst glasses when SQL runs, and hides automatically when printing PDF. |
+
+---
 
 ## Privacy & Security Model
 
-- **Raw rows NEVER leave the browser.** `/api/ai/plan` receives only schema metadata + ≤5 sample values/column; `/api/ai/insight` receives only ≤20 aggregated result rows.
-- **Strict SQL Read-Only Guard:** Blocks multi-statement `;`, comments, DDL/DML, file/network functions, and enforces `active_dataset` + `LIMIT 500` on both server and client.
-- **Defense-in-Depth:** Self-hosted DuckDB-Wasm assets (`/duckdb/*`), per-request nonce CSP headers, Same-Origin checks, 50 KB payload caps, anti-prompt-injection XML framing, CSV formula-injection neutralization, zero `dangerouslySetInnerHTML`, and zero BYOK key logging.
+- **SQL Read-Only Guardrail** (server + client): Allows only single-statement `SELECT` / `WITH ... SELECT` referencing `active_dataset`; blocks `;`, `/*` comments, DDL/DML, `COPY`, `ATTACH`, `PRAGMA`, `read_csv`, `httpfs`; auto-appends/clamps `LIMIT 500`.
+- **Nonce CSP & Security Headers:** Per-request base64 nonce CSP (`script-src 'self' 'nonce-…' 'wasm-unsafe-eval'`, `worker-src 'self' blob:`, `connect-src 'self'`, `frame-ancestors 'none'`), `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy`, and `Permissions-Policy`.
+- **API Abuse Limits:** Same-Origin check, 50 KB max JSON body, 300-char question cap, max 100 columns / 5 samples per column / 6 history turns / 20 insight rows, and 20s upstream timeout.
+- **Anti-Prompt Injection & Anti-XSS:** Strict separation of `systemInstruction` and `<untrusted_data>` XML blocks, zero `dangerouslySetInnerHTML`/`eval`, and CSV formula-injection neutralization (`'=` / `'+` / `'-` / `'@`).
+- **Secrets & BYOK Isolation:** `GEMINI_API_KEY` and Upstash tokens are strictly server-side; optional BYOK keys stay in `sessionStorage` and are never logged.
+
+---
 
 ## Tech Stack
 
-- **Framework:** Next.js (App Router), React 19, TypeScript (`strict: true`)
-- **Styling & UI:** Tailwind CSS v4, `shadcn/ui`-style primitives, `lucide-react`
-- **Charts:** Recharts
-- **State:** Zustand
-- **In-Browser Data Engine:** `@duckdb/duckdb-wasm` (Web Worker), `xlsx` (SheetJS)
-- **AI:** `@google/genai` (`gemini-2.5-flash`, Structured JSON Output)
-- **Validation & Rate Limiting:** Zod, `@upstash/ratelimit`, `@upstash/redis`
-- **Testing:** Vitest, Playwright
+- **Framework:** Next.js 15 (App Router), React 19, TypeScript (`strict: true`)
+- **Styling & Motion:** Tailwind CSS v4, `Geist` + `Geist Mono`, `lucide-react`, `motion`
+- **Data & Charts:** `@duckdb/duckdb-wasm`, `xlsx` (SheetJS), Recharts, Zustand
+- **AI & Validation:** `@google/genai` (`gemini-2.5-flash`), Zod
+- **Rate Limiting:** `@upstash/ratelimit`, `@upstash/redis`
+- **Testing & CI:** Vitest, Playwright, GitHub Actions
+
+---
 
 ## Local Setup
 
-1. **Install dependencies** (automatically copies DuckDB-Wasm assets into `public/duckdb/`):
-   ```bash
-   npm install
-   ```
+```bash
+# 1. Install dependencies (automatically copies DuckDB-Wasm assets into public/duckdb/)
+npm install
 
-2. **Configure environment variables:**
-   ```bash
-   cp .env.example .env.local
-   ```
-   Fill in `GEMINI_API_KEY` (optional if using BYOK in the browser UI). `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` are optional in local dev (falls back to an in-memory rate limiter with a dev-only notice).
+# 2. Configure optional environment variables
+cp .env.example .env.local
+# Set GEMINI_API_KEY for server demo mode (optional if users supply their own key via BYOK)
 
-3. **Run locally:**
-   ```bash
-   npm run dev
-   ```
-   Open `http://localhost:3000`.
+# 3. Start development server
+npm run dev
+```
 
-## Scripts & Verification
+### Verification Commands
 
 ```bash
 npm run typecheck   # TypeScript strict check
 npm run lint        # ESLint
-npm test            # Vitest unit tests
-npm run build       # Production build (copies DuckDB assets + next build)
-npm run test:e2e    # Playwright E2E suite against production build
+npm test            # Vitest unit tests (26 tests)
+npm run build       # Production build
+npm run test:e2e    # Playwright E2E suite against production build (port 3005)
 ```
+
+---
 
 ## Documentation
 
-- [AGENTS.md](./AGENTS.md) — Engineering rules, invariants, and security guardrails
-- [PRD](./docs/PRD.md) — Product requirements, scope, and acceptance criteria
-- [Design System](./docs/DESIGN.md) — Color tokens, typography, layout, and print specs
-- [Architecture](./docs/ARCHITECTURE.md) — Data flow, API contracts, SQL guard, and CSP design
-- [Roadmap](./docs/ROADMAP.md) — Incremental Part-by-Part implementation progress
+- [AGENTS.md](./AGENTS.md) — Engineering invariants & security rules
+- [PRD](./docs/PRD.md) — Product scope, personas & acceptance criteria
+- [Design System](./docs/DESIGN.md) — Tokens, typography, logo, layout & Lumi specs
+- [Architecture](./docs/ARCHITECTURE.md) — System data flow, API contracts & CSP design
+- [Roadmap](./docs/ROADMAP.md) — Incremental implementation log
 
-## Demo & Screenshots (Portfolio Placeholders)
+---
 
-- Live Demo URL: _TBD (Vercel deployment)_
-- Demo Video / GIF: _TBD_
-- Screenshot — Landing & Demo Picker: `./docs/assets/screenshot-landing.png`
-- Screenshot — AI Analyst Split-Screen: `./docs/assets/screenshot-dashboard.png`
-- Screenshot — Executive PDF Export: `./docs/assets/screenshot-print.png`
+## License
+
+Licensed under the [MIT License](./LICENSE) © 2026 Gussunjaya.
