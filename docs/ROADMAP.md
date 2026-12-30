@@ -29,7 +29,7 @@ Incremental, self-planned implementation breakdown. Each **Part** is verified lo
   - Verify: `npm run typecheck`, `npm run lint`, `npm run build`.
   - Commit: `feat: build dataset picker landing page, topbar, and schema inspector`
 
-- [ ] **Part 5 — Dashboard Canvas, Interactive Recharts & Data Explorer**
+- [x] **Part 5 — Dashboard Canvas, Interactive Recharts & Data Explorer**
   - Scope: `ChartErrorBoundary.tsx`, `ChartRenderer.tsx`, `SqlInspectModal.tsx`, `DashboardCardItem.tsx`, `DashboardCanvas.tsx`, `DataExplorer.tsx`.
   - Verify: `npm run typecheck`, `npm run lint`, `npm run build`.
   - Commit: `feat: implement dashboard canvas, Recharts charts, and data explorer`
