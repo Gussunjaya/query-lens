@@ -44,7 +44,7 @@ Incremental, self-planned implementation breakdown. Each **Part** is verified lo
   - Verify: `npm run typecheck`, `npm run lint`, `npm run build`.
   - Commit: `feat: add executive print-to-PDF report layout and responsive polish`
 
-- [ ] **Part 8 — Playwright E2E Suite, Security Verification & Final DoD Sign-Off**
+- [x] **Part 8 — Playwright E2E Suite, Security Verification & Final DoD Sign-Off**
   - Scope: `tests/e2e/querylens.spec.ts` covering headers/CSP, all 3 demo datasets, Data Explorer, mocked AI flow + real DuckDB execution, Pin to Dashboard, BYOK `429` modal, ID/EN & Light/Dark toggles, Print-to-PDF layout; security grep audit; final doc sync.
   - Verify: `npm run typecheck`, `npm run lint`, `npm test`, `npm run build`, `npx playwright test`.
   - Commit: `test: add Playwright E2E suite and finalize verification`
