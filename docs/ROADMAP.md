@@ -24,7 +24,7 @@ Incremental, self-planned implementation breakdown. Each **Part** is verified lo
   - Verify: `npm test`, `npm run typecheck`, `npm run lint`, `npm run build`.
   - Commit: `feat: add SQL read-only guard, Upstash rate limiter, and Gemini AI API routes`
 
-- [ ] **Part 4 — Landing Dataset Picker, Topbar & Schema Inspector**
+- [x] **Part 4 — Landing Dataset Picker, Topbar & Schema Inspector**
   - Scope: `DatasetLanding.tsx`, `DataQualityBadge.tsx`, `SchemaInspectorModal.tsx`, `Topbar.tsx`, `WorkspaceShell.tsx`, `src/app/page.tsx`.
   - Verify: `npm run typecheck`, `npm run lint`, `npm run build`.
   - Commit: `feat: build dataset picker landing page, topbar, and schema inspector`
