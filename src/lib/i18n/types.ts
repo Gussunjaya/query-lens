@@ -117,6 +117,31 @@ export interface Translations {
     quotaRemaining: string;
     byokActiveBadge: string;
     clearChat: string;
+    shortcutHint: string;
+  };
+  toast: {
+    sqlCopied: string;
+    csvExported: string;
+    cardPinned: string;
+    cardUnpinned: string;
+    byokSaved: string;
+    byokCleared: string;
+  };
+  pet: {
+    name: string;
+    petAriaLabel: string;
+    hideAriaLabel: string;
+    showAriaLabel: string;
+    moodDragging: string;
+    moodLoading: string;
+    moodThinking: string;
+    moodError: string;
+    moodReady: string;
+    moodPinned: string;
+    moodCopied: string;
+    moodExported: string;
+    petCountLabel: string;
+    tips: string[];
   };
   byok: {
     title: string;

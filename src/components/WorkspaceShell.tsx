@@ -1,7 +1,10 @@
 'use client';
 
 import * as React from 'react';
+import { AnimatePresence, motion, MotionConfig } from 'motion/react';
 import { LayoutDashboard, Sparkles, Table2 } from 'lucide-react';
+import { DataDuckPet } from '@/components/DataDuckPet';
+import { ToastHost } from '@/components/ToastHost';
 import { Topbar } from '@/components/Topbar';
 import { Tabs } from '@/components/ui/tabs';
 import { AiAnalystPanel } from '@/features/ai-analyst/AiAnalystPanel';
@@ -57,6 +60,7 @@ export function WorkspaceShell() {
   const hasByokKey = useQueryLensStore((s) => s.hasByokKey);
 
   const setSession = useQueryLensStore((s) => s.setSession);
+  const setCards = useQueryLensStore((s) => s.setCards);
   const unpinCard = useQueryLensStore((s) => s.unpinCard);
   const setLocale = useQueryLensStore((s) => s.setLocale);
   const setTheme = useQueryLensStore((s) => s.setTheme);
@@ -67,6 +71,8 @@ export function WorkspaceShell() {
   const openByokModal = useQueryLensStore((s) => s.openByokModal);
   const closeByokModal = useQueryLensStore((s) => s.closeByokModal);
   const setHasByokKey = useQueryLensStore((s) => s.setHasByokKey);
+  const setIsLoadingDataset = useQueryLensStore((s) => s.setIsLoadingDataset);
+  const triggerPetEvent = useQueryLensStore((s) => s.triggerPetEvent);
   const resetForNewDataset = useQueryLensStore((s) => s.resetForNewDataset);
 
   const [isLoading, setIsLoading] = React.useState(false);
@@ -90,6 +96,22 @@ export function WorkspaceShell() {
   const handleToggleLocale = (nextLocale: Locale) => {
     setLocale(nextLocale);
     document.documentElement.lang = nextLocale;
+
+    // Re-translate Auto-KPI & Auto-Chart titles instantly without re-querying DuckDB
+    if (session && cards.length > 0) {
+      const specs = buildAutoDashboardSpecs(
+        session.columns,
+        session.currencyHint,
+        nextLocale,
+      );
+      const titleById = new Map(specs.map((spec) => [spec.id, spec.title]));
+      setCards(
+        cards.map((card) => {
+          const updatedTitle = titleById.get(card.id);
+          return updatedTitle ? { ...card, title: updatedTitle } : card;
+        }),
+      );
+    }
   };
 
   const computeInitialCards = async (newSession: DatasetSession, activeLocale: Locale) => {
@@ -145,16 +167,20 @@ export function WorkspaceShell() {
   const handleSelectFile = async (file: File) => {
     setErrorMessage(null);
     setIsLoading(true);
+    setIsLoadingDataset(true);
     setLoadingStage('parse');
     try {
       const nextSession = await ingestFile(file, (stage) => setLoadingStage(stage));
       setLoadingStage('charts');
       const initialCards = await computeInitialCards(nextSession, locale);
       setSession(nextSession, initialCards);
+      triggerPetEvent('happy', t.pet.moodReady);
     } catch (err) {
       setErrorMessage(mapValidationError(err));
+      triggerPetEvent('oops', t.landing.errorLoadFailed);
     } finally {
       setIsLoading(false);
+      setIsLoadingDataset(false);
       setLoadingStage(null);
     }
   };
@@ -162,47 +188,23 @@ export function WorkspaceShell() {
   const handleSelectDemo = async (demoId: DemoDatasetId) => {
     setErrorMessage(null);
     setIsLoading(true);
+    setIsLoadingDataset(true);
     setLoadingStage('parse');
     try {
       const nextSession = await ingestDemoDataset(demoId, (stage) => setLoadingStage(stage));
       setLoadingStage('charts');
       const initialCards = await computeInitialCards(nextSession, locale);
       setSession(nextSession, initialCards);
+      triggerPetEvent('happy', t.pet.moodReady);
     } catch (err) {
       setErrorMessage(mapValidationError(err));
+      triggerPetEvent('oops', t.landing.errorLoadFailed);
     } finally {
       setIsLoading(false);
+      setIsLoadingDataset(false);
       setLoadingStage(null);
     }
   };
-
-  if (!session) {
-    return (
-      <>
-        <DatasetLanding
-          locale={locale}
-          theme={theme}
-          hasByokKey={hasByokKey}
-          isLoading={isLoading}
-          loadingStage={loadingStage}
-          errorMessage={errorMessage}
-          onSelectFile={(file) => void handleSelectFile(file)}
-          onSelectDemo={(id) => void handleSelectDemo(id)}
-          onToggleLocale={handleToggleLocale}
-          onToggleTheme={handleToggleTheme}
-          onOpenByok={() => openByokModal('manual')}
-        />
-        <ByokModal
-          open={byokModalOpen}
-          reason={byokReason}
-          locale={locale}
-          hasByokKey={hasByokKey}
-          onClose={closeByokModal}
-          onKeyChanged={setHasByokKey}
-        />
-      </>
-    );
-  }
 
   const pinnedCount = cards.filter((c) => c.source === 'pinned_ai').length;
 
@@ -239,92 +241,127 @@ export function WorkspaceShell() {
   ];
 
   return (
-    <div className="flex min-h-dvh flex-col bg-[var(--bg-canvas)] lg:h-dvh lg:overflow-hidden">
-      <Topbar
-        session={session}
-        locale={locale}
-        theme={theme}
-        hasByokKey={hasByokKey}
-        isAiPanelOpen={isAiPanelOpen}
-        onOpenSchema={() => setSchemaModalOpen(true)}
-        onSwitchDataset={resetForNewDataset}
-        onPrintPdf={() => window.print()}
-        onOpenByok={() => openByokModal('manual')}
-        onToggleLocale={handleToggleLocale}
-        onToggleTheme={handleToggleTheme}
-        onToggleAiPanel={() => setAiPanelOpen(!isAiPanelOpen)}
-      />
-
-      {/* Mobile stacked tabs */}
-      <div className="no-print border-b border-[var(--border-default)] bg-[var(--bg-surface)] px-3 py-2 lg:hidden">
-        <Tabs
-          value={mobilePane}
-          onChange={(pane) => {
-            setMobilePane(pane);
-            if (pane === 'dashboard' || pane === 'explorer') {
-              setActiveTab(pane);
-            }
-          }}
-          options={mobileTabs}
-          ariaLabel="Workspace views"
-          className="w-full justify-between"
-        />
-      </div>
-
-      <div className="flex min-h-0 flex-1 flex-col lg:flex-row">
-        {/* Left main workspace (~65% when AI panel open) */}
-        <main
-          id="main-content"
-          className={`print-full-width min-w-0 flex-1 overflow-y-auto p-4 sm:p-5 ${
-            mobilePane === 'ai' ? 'hidden lg:block print:block' : 'block'
-          }`}
-        >
-          <PrintReportHeader session={session} locale={locale} />
-
-          <div className="no-print mb-4 hidden lg:block">
-            <Tabs
-              value={activeTab}
-              onChange={(tab) => {
-                setActiveTab(tab);
-                setMobilePane(tab);
-              }}
-              options={desktopTabs}
-              ariaLabel="Workspace tabs"
+    <MotionConfig reducedMotion="user">
+      <AnimatePresence mode="wait">
+        {!session ? (
+          <motion.div
+            key="view-landing"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0, y: -6 }}
+            transition={{ duration: 0.2 }}
+          >
+            <DatasetLanding
+              locale={locale}
+              theme={theme}
+              hasByokKey={hasByokKey}
+              isLoading={isLoading}
+              loadingStage={loadingStage}
+              errorMessage={errorMessage}
+              onSelectFile={(file) => void handleSelectFile(file)}
+              onSelectDemo={(id) => void handleSelectDemo(id)}
+              onToggleLocale={handleToggleLocale}
+              onToggleTheme={handleToggleTheme}
+              onOpenByok={() => openByokModal('manual')}
             />
-          </div>
+          </motion.div>
+        ) : (
+          <motion.div
+            key={`view-workspace-${session.id}`}
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
+            className="flex min-h-dvh flex-col bg-[var(--bg-canvas)] lg:h-dvh lg:overflow-hidden"
+          >
+            <Topbar
+              session={session}
+              locale={locale}
+              theme={theme}
+              hasByokKey={hasByokKey}
+              isAiPanelOpen={isAiPanelOpen}
+              onOpenSchema={() => setSchemaModalOpen(true)}
+              onSwitchDataset={resetForNewDataset}
+              onPrintPdf={() => window.print()}
+              onOpenByok={() => openByokModal('manual')}
+              onToggleLocale={handleToggleLocale}
+              onToggleTheme={handleToggleTheme}
+              onToggleAiPanel={() => setAiPanelOpen(!isAiPanelOpen)}
+            />
 
-          {activeTab === 'dashboard' ? (
-            <DashboardCanvas cards={cards} locale={locale} onUnpinCard={unpinCard} />
-          ) : (
-            <>
-              <div className="no-print">
-                <DataExplorer session={session} locale={locale} />
+            {/* Mobile stacked tabs */}
+            <div className="no-print border-b border-[var(--border-default)] bg-[var(--bg-surface)] px-3 py-2 lg:hidden">
+              <Tabs
+                value={mobilePane}
+                onChange={(pane) => {
+                  setMobilePane(pane);
+                  if (pane === 'dashboard' || pane === 'explorer') {
+                    setActiveTab(pane);
+                  }
+                }}
+                options={mobileTabs}
+                ariaLabel="Workspace views"
+                className="w-full justify-between"
+              />
+            </div>
+
+            <div className="flex min-h-0 flex-1 flex-col lg:flex-row">
+              {/* Left main workspace (~65% when AI panel open) */}
+              <main
+                id="main-content"
+                className={`print-full-width min-w-0 flex-1 overflow-y-auto p-4 pb-20 sm:p-5 sm:pb-20 ${
+                  mobilePane === 'ai' ? 'hidden lg:block print:block' : 'block'
+                }`}
+              >
+                <PrintReportHeader session={session} locale={locale} />
+
+                <div className="no-print mb-4 hidden lg:block">
+                  <Tabs
+                    value={activeTab}
+                    onChange={(tab) => {
+                      setActiveTab(tab);
+                      setMobilePane(tab);
+                    }}
+                    options={desktopTabs}
+                    ariaLabel="Workspace tabs"
+                  />
+                </div>
+
+                {activeTab === 'dashboard' ? (
+                  <DashboardCanvas cards={cards} locale={locale} onUnpinCard={unpinCard} />
+                ) : (
+                  <>
+                    <div className="no-print">
+                      <DataExplorer session={session} locale={locale} />
+                    </div>
+                    <div className="print-only hidden">
+                      <DashboardCanvas cards={cards} locale={locale} onUnpinCard={unpinCard} />
+                    </div>
+                  </>
+                )}
+              </main>
+
+              {/* Right AI Analyst drawer (~35% collapsible on desktop, full pane on mobile tab) */}
+              <div
+                className={`no-print min-h-0 border-t border-[var(--border-default)] lg:border-t-0 lg:border-l ${
+                  mobilePane === 'ai' ? 'flex flex-1 flex-col' : 'hidden'
+                } ${
+                  isAiPanelOpen ? 'lg:flex lg:w-[380px] lg:shrink-0 xl:w-[440px] lg:flex-col' : 'lg:hidden'
+                }`}
+              >
+                <AiAnalystPanel session={session} locale={locale} />
               </div>
-              <div className="print-only hidden">
-                <DashboardCanvas cards={cards} locale={locale} onUnpinCard={unpinCard} />
-              </div>
-            </>
-          )}
-        </main>
+            </div>
 
-        {/* Right AI Analyst drawer (~35% collapsible on desktop, full pane on mobile tab) */}
-        <div
-          className={`no-print min-h-0 border-t border-[var(--border-default)] lg:border-t-0 lg:border-l ${
-            mobilePane === 'ai' ? 'flex flex-1 flex-col' : 'hidden'
-          } ${
-            isAiPanelOpen ? 'lg:flex lg:w-[380px] lg:shrink-0 xl:w-[440px] lg:flex-col' : 'lg:hidden'
-          }`}
-        >
-          <AiAnalystPanel session={session} locale={locale} />
-        </div>
-      </div>
-
-      <SchemaInspectorModal
-        open={schemaModalOpen}
-        onClose={() => setSchemaModalOpen(false)}
-        session={session}
-        locale={locale}
-      />
+            <SchemaInspectorModal
+              open={schemaModalOpen}
+              onClose={() => setSchemaModalOpen(false)}
+              session={session}
+              locale={locale}
+            />
+          </motion.div>
+        )}
+      </AnimatePresence>
 
       <ByokModal
         open={byokModalOpen}
@@ -334,6 +371,9 @@ export function WorkspaceShell() {
         onClose={closeByokModal}
         onKeyChanged={setHasByokKey}
       />
-    </div>
+
+      <DataDuckPet />
+      <ToastHost />
+    </MotionConfig>
   );
 }

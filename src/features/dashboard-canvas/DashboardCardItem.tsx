@@ -11,6 +11,7 @@ import {
 } from '@/features/dataset-engine/csv-parser';
 import type { DashboardCard } from '@/features/dataset-engine/types';
 import { getTranslations, type Locale } from '@/lib/i18n';
+import { useQueryLensStore } from '@/lib/store';
 import { ChartErrorBoundary } from './ChartErrorBoundary';
 import { ChartRenderer } from './ChartRenderer';
 
@@ -28,6 +29,8 @@ export function DashboardCardItem({
   onUnpin,
 }: DashboardCardItemProps) {
   const t = getTranslations(locale);
+  const showToast = useQueryLensStore((s) => s.showToast);
+  const triggerPetEvent = useQueryLensStore((s) => s.triggerPetEvent);
   const [copied, setCopied] = React.useState(false);
 
   const isKpi = card.chartType === 'kpi';
@@ -37,6 +40,8 @@ export function DashboardCardItem({
     try {
       await navigator.clipboard.writeText(card.sql);
       setCopied(true);
+      showToast(t.toast.sqlCopied, 'success');
+      triggerPetEvent('happy', t.pet.moodCopied);
       window.setTimeout(() => setCopied(false), 1600);
     } catch {
       // ignore clipboard errors
@@ -47,10 +52,12 @@ export function DashboardCardItem({
     const csv = exportRowsToSafeCsv(card.rows);
     const slug = card.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
     triggerCsvDownload(`${slug || 'chart-data'}.csv`, csv);
+    showToast(t.toast.csvExported, 'success');
+    triggerPetEvent('happy', t.pet.moodExported);
   };
 
   return (
-    <Card className="print-avoid-break flex flex-col justify-between overflow-hidden">
+    <Card className="print-avoid-break flex flex-col justify-between overflow-hidden transition-[border-color,box-shadow] duration-150 hover:border-[var(--border-strong)]">
       <CardHeader className="flex flex-row items-start justify-between gap-2 pb-1">
         <div className="min-w-0">
           <CardTitle className="truncate" title={card.title}>

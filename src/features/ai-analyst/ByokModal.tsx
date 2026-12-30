@@ -6,7 +6,7 @@ import { Button } from '@/components/ui/button';
 import { Dialog } from '@/components/ui/dialog';
 import { Input } from '@/components/ui/input';
 import { getTranslations, type Locale } from '@/lib/i18n';
-import type { ByokReason } from '@/lib/store';
+import { useQueryLensStore, type ByokReason } from '@/lib/store';
 import { clearByokKey, readByokKey, saveByokKey } from './byok-storage';
 
 export interface ByokModalProps {
@@ -27,6 +27,7 @@ export function ByokModal({
   onKeyChanged,
 }: ByokModalProps) {
   const t = getTranslations(locale);
+  const showToast = useQueryLensStore((s) => s.showToast);
   const [value, setValue] = React.useState('');
   const [error, setError] = React.useState<string | null>(null);
   const inputId = React.useId();
@@ -61,6 +62,7 @@ export function ByokModal({
     }
     saveByokKey(trimmed);
     onKeyChanged(true);
+    showToast(t.toast.byokSaved, 'success');
     onClose();
   };
 
@@ -68,6 +70,7 @@ export function ByokModal({
     clearByokKey();
     setValue('');
     onKeyChanged(false);
+    showToast(t.toast.byokCleared, 'info');
     onClose();
   };
 

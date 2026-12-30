@@ -21,6 +21,7 @@ import {
 import type { CellValue, ChartType } from '@/features/dataset-engine/types';
 import { getTranslations, type Locale } from '@/lib/i18n';
 import { formatCompactNumber, formatMetricValue, formatPeriodLabel } from '@/lib/utils';
+import { AnimatedMetric } from './AnimatedMetric';
 
 const CHART_COLORS = [
   'var(--chart-1)',
@@ -215,10 +216,21 @@ export function ChartRenderer({
       ? (yKeys[0] as string)
       : (Object.keys(firstRow)[0] ?? 'value');
     const rawVal = firstRow[key];
+    const numericVal = typeof rawVal === 'number' ? rawVal : Number(rawVal);
     return (
       <div className="pt-1">
         <div className="font-mono-tabular text-2xl font-semibold tracking-tight text-[var(--text-primary)] sm:text-[26px]">
-          {formatMetricValue(rawVal, locale, { currencyHint, isPercentage, isRating })}
+          {rawVal !== null && rawVal !== undefined && rawVal !== '' && Number.isFinite(numericVal) ? (
+            <AnimatedMetric
+              value={numericVal}
+              locale={locale}
+              currencyHint={currencyHint}
+              isPercentage={isPercentage}
+              isRating={isRating}
+            />
+          ) : (
+            formatMetricValue(rawVal, locale, { currencyHint, isPercentage, isRating })
+          )}
         </div>
       </div>
     );

@@ -9,6 +9,7 @@ import {
   Printer,
   Sun,
 } from 'lucide-react';
+import { LocaleToggle } from '@/components/LocaleToggle';
 import { Button } from '@/components/ui/button';
 import { DataQualityBadge } from '@/features/dataset-engine/components/DataQualityBadge';
 import type { DatasetSession } from '@/features/dataset-engine/types';
@@ -92,27 +93,7 @@ export function Topbar({
           </span>
         </Button>
 
-        <div
-          className="inline-flex rounded-md border border-[var(--border-default)] bg-[var(--bg-subtle)] p-0.5"
-          role="group"
-          aria-label="Language"
-        >
-          {(['en', 'id'] as const).map((lang) => (
-            <button
-              key={lang}
-              type="button"
-              onClick={() => onToggleLocale(lang)}
-              className={cn(
-                'cursor-pointer rounded px-2 py-1 text-[11px] font-medium uppercase transition-[background-color,color] duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]',
-                locale === lang
-                  ? 'bg-[var(--bg-surface)] text-[var(--text-primary)] shadow-xs'
-                  : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]',
-              )}
-            >
-              {lang}
-            </button>
-          ))}
-        </div>
+        <LocaleToggle locale={locale} onChange={onToggleLocale} />
 
         <Button
           variant="outline"

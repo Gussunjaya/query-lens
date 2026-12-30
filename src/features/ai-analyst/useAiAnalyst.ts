@@ -108,6 +108,8 @@ export function useAiAnalyst(session: DatasetSession | null) {
   const setSuggestions = useQueryLensStore((s) => s.setSuggestions);
   const setQuotaRemaining = useQueryLensStore((s) => s.setQuotaRemaining);
   const openByokModal = useQueryLensStore((s) => s.openByokModal);
+  const setAiActiveStatus = useQueryLensStore((s) => s.setAiActiveStatus);
+  const triggerPetEvent = useQueryLensStore((s) => s.triggerPetEvent);
 
   const [isBusy, setIsBusy] = React.useState(false);
 
@@ -180,6 +182,7 @@ export function useAiAnalyst(session: DatasetSession | null) {
       });
 
       setIsBusy(true);
+      setAiActiveStatus('planning');
       try {
         let previousError: string | undefined;
         let failedSql: string | undefined;
@@ -188,8 +191,10 @@ export function useAiAnalyst(session: DatasetSession | null) {
         let queryRows: DashboardCard['rows'] = [];
 
         for (let attempt = 0; attempt <= MAX_SQL_RETRIES; attempt += 1) {
+          const nextStatus = attempt === 0 ? 'planning' : 'retrying';
+          setAiActiveStatus(nextStatus);
           updateMessage(assistantMsgId, {
-            status: attempt === 0 ? 'planning' : 'retrying',
+            status: nextStatus,
           });
 
           const planRes = await fetch('/api/ai/plan', {
@@ -214,6 +219,7 @@ export function useAiAnalyst(session: DatasetSession | null) {
 
           if (planRes.status === 429) {
             openByokModal('rate_limited');
+            triggerPetEvent('oops', t.byok.limitReachedTitle);
             updateMessage(assistantMsgId, {
               status: 'error',
               content: t.byok.limitReachedDesc,
@@ -224,6 +230,7 @@ export function useAiAnalyst(session: DatasetSession | null) {
 
           if (planRes.status === 503 && planData.error === 'API_KEY_MISSING') {
             openByokModal('missing_key');
+            triggerPetEvent('oops', t.byok.missingKeyTitle);
             updateMessage(assistantMsgId, {
               status: 'error',
               content: t.byok.missingKeyDesc,
@@ -279,6 +286,7 @@ export function useAiAnalyst(session: DatasetSession | null) {
             return;
           }
 
+          setAiActiveStatus('executing');
           updateMessage(assistantMsgId, { status: 'executing', sql: guard.sql });
           try {
             const result = await runQuery(guard.sql);
@@ -290,6 +298,7 @@ export function useAiAnalyst(session: DatasetSession | null) {
             previousError = execError instanceof Error ? execError.message : 'DuckDB query error';
             failedSql = guard.sql;
             if (attempt === MAX_SQL_RETRIES) {
+              triggerPetEvent('oops', t.pet.moodError);
               updateMessage(assistantMsgId, {
                 status: 'error',
                 sql: guard.sql,
@@ -343,17 +352,42 @@ export function useAiAnalyst(session: DatasetSession | null) {
             ? finalPlan.yKeys.filter((k) => firstRowKeys.includes(k))
             : firstRowKeys.filter((k) => k !== resolvedX);
 
+        const resolvedYKeys = resolvedY.length > 0 ? resolvedY : [resolvedX];
+        const metricHintText = `${resolvedYKeys.join(' ')} ${finalPlan.title ?? ''}`.toLowerCase();
+        const isPct = /(pct|percent|persen|discount|diskon|rate|ratio|rasio|margin)/.test(
+          metricHintText,
+        );
+        const isRating = /(rating|score|skor|review|ulasan|nps|csat)/.test(metricHintText);
+        const isCountOnly =
+          /\b(count|jumlah|total_rows|record_count|orders|bookings|transaksi|qty|units|nights|guests)\b/.test(
+            metricHintText,
+          ) &&
+          !/(revenue|pendapatan|sales|penjualan|price|harga|cogs|hpp|profit|laba|adr|value|nilai|amount|idr|usd|gmv|omzet)/.test(
+            metricHintText,
+          );
+        const isCurrency =
+          !isPct &&
+          !isRating &&
+          !isCountOnly &&
+          /(revenue|pendapatan|sales|penjualan|price|harga|cogs|hpp|profit|laba|adr|booking_value|value|nilai|amount|cost|biaya|fee|gmv|omzet|idr|usd)/.test(
+            metricHintText,
+          );
+
         const resultCard: DashboardCard = {
           id: `ai-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
           source: 'pinned_ai',
           title: finalPlan.title ?? question,
-          chartType: finalPlan.chartType ?? (queryRows.length === 1 && firstRowKeys.length === 1 ? 'kpi' : 'bar'),
+          chartType:
+            finalPlan.chartType ??
+            (queryRows.length === 1 && firstRowKeys.length === 1 ? 'kpi' : 'bar'),
           sql: finalSql,
           xKey: resolvedX,
-          yKeys: resolvedY.length > 0 ? resolvedY : [resolvedX],
+          yKeys: resolvedYKeys,
           rows: queryRows,
           insight: insightText || finalPlan.rationale,
-          currencyHint: session.currencyHint,
+          currencyHint: isCurrency ? session.currencyHint : null,
+          isPercentage: isPct,
+          isRating,
           order: 100,
         };
 
@@ -364,15 +398,28 @@ export function useAiAnalyst(session: DatasetSession | null) {
           resultCard,
         });
       } catch {
+        triggerPetEvent('oops', t.pet.moodError);
         updateMessage(assistantMsgId, {
           status: 'error',
           content: t.ai.genericError,
         });
       } finally {
+        setAiActiveStatus('idle');
         setIsBusy(false);
       }
     },
-    [session, isBusy, locale, messages, addMessage, updateMessage, setQuotaRemaining, openByokModal],
+    [
+      session,
+      isBusy,
+      locale,
+      messages,
+      addMessage,
+      updateMessage,
+      setQuotaRemaining,
+      openByokModal,
+      setAiActiveStatus,
+      triggerPetEvent,
+    ],
   );
 
   return { isBusy, askQuestion };

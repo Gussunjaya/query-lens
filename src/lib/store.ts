@@ -8,6 +8,23 @@ export type ThemeMode = 'light' | 'dark';
 export type WorkspaceTab = 'dashboard' | 'explorer';
 export type MobilePane = 'dashboard' | 'explorer' | 'ai';
 export type ByokReason = 'manual' | 'rate_limited' | 'missing_key';
+export type ToastTone = 'success' | 'info' | 'warning';
+export type AiActiveStatus = 'idle' | 'planning' | 'executing' | 'retrying';
+
+export interface ToastMessage {
+  id: number;
+  message: string;
+  tone: ToastTone;
+}
+
+export interface PetEvent {
+  id: number;
+  mood: 'happy' | 'oops';
+  text?: string;
+}
+
+let toastSeq = 1;
+let petEventSeq = 1;
 
 interface QueryLensState {
   session: DatasetSession | null;
@@ -24,6 +41,11 @@ interface QueryLensState {
   byokReason: ByokReason;
   hasByokKey: boolean;
   quotaRemaining: number | null;
+  toast: ToastMessage | null;
+  petEvent: PetEvent | null;
+  isDraggingFile: boolean;
+  isLoadingDataset: boolean;
+  aiActiveStatus: AiActiveStatus;
   setSession: (session: DatasetSession | null, initialCards?: DashboardCard[]) => void;
   setCards: (cards: DashboardCard[]) => void;
   pinCard: (card: DashboardCard) => void;
@@ -42,6 +64,12 @@ interface QueryLensState {
   closeByokModal: () => void;
   setHasByokKey: (hasKey: boolean) => void;
   setQuotaRemaining: (remaining: number | null) => void;
+  showToast: (message: string, tone?: ToastTone) => void;
+  clearToast: () => void;
+  triggerPetEvent: (mood: 'happy' | 'oops', text?: string) => void;
+  setIsDraggingFile: (dragging: boolean) => void;
+  setIsLoadingDataset: (loading: boolean) => void;
+  setAiActiveStatus: (status: AiActiveStatus) => void;
   resetForNewDataset: () => void;
 }
 
@@ -60,6 +88,11 @@ export const useQueryLensStore = create<QueryLensState>((set) => ({
   byokReason: 'manual',
   hasByokKey: false,
   quotaRemaining: null,
+  toast: null,
+  petEvent: null,
+  isDraggingFile: false,
+  isLoadingDataset: false,
+  aiActiveStatus: 'idle',
 
   setSession: (session, initialCards = []) =>
     set({
@@ -70,6 +103,7 @@ export const useQueryLensStore = create<QueryLensState>((set) => ({
       activeTab: 'dashboard',
       mobilePane: 'dashboard',
       schemaModalOpen: false,
+      aiActiveStatus: 'idle',
     }),
 
   setCards: (cards) => set({ cards }),
@@ -124,6 +158,20 @@ export const useQueryLensStore = create<QueryLensState>((set) => ({
 
   setQuotaRemaining: (quotaRemaining) => set({ quotaRemaining }),
 
+  showToast: (message, tone = 'success') =>
+    set({ toast: { id: toastSeq++, message, tone } }),
+
+  clearToast: () => set({ toast: null }),
+
+  triggerPetEvent: (mood, text) =>
+    set({ petEvent: { id: petEventSeq++, mood, text } }),
+
+  setIsDraggingFile: (isDraggingFile) => set({ isDraggingFile }),
+
+  setIsLoadingDataset: (isLoadingDataset) => set({ isLoadingDataset }),
+
+  setAiActiveStatus: (aiActiveStatus) => set({ aiActiveStatus }),
+
   resetForNewDataset: () =>
     set({
       session: null,
@@ -133,5 +181,7 @@ export const useQueryLensStore = create<QueryLensState>((set) => ({
       activeTab: 'dashboard',
       mobilePane: 'dashboard',
       schemaModalOpen: false,
+      aiActiveStatus: 'idle',
+      isDraggingFile: false,
     }),
 }));

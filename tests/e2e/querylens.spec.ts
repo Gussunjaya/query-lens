@@ -100,9 +100,14 @@ test.describe('QueryLens E2E', () => {
       });
     });
 
-    // 1. Landing page & Cafe Retail ID demo load
+    // 1. Landing page & Lumi Data Duck companion
     await page.goto('/');
     await expect(page.getByText('100% processed in your browser')).toBeVisible();
+    const petButton = page.getByRole('button', { name: /Click Lumi the Data Duck/i });
+    await expect(petButton).toBeVisible();
+    await petButton.click();
+    await expect(page.getByText(/Lumi · 1 pats/i)).toBeVisible();
+
     await page.getByRole('button', { name: /Indonesian Cafe & Retail/i }).click();
 
     await expect(page.getByRole('banner').getByText('cafe-retail-id.csv')).toBeVisible({
@@ -172,6 +177,7 @@ test.describe('QueryLens E2E', () => {
     await expect(page.getByText('Executive Data Report')).toBeVisible();
     const aiPanelVisible = await page.locator('aside[aria-label="AI Analyst"]').isVisible();
     expect(aiPanelVisible).toBe(false);
+    await expect(page.getByRole('button', { name: /Click Lumi the Data Duck/i })).toBeHidden();
     const bodyBg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
     expect(bodyBg).toBe('rgb(255, 255, 255)');
     await page.emulateMedia({ media: 'screen' });

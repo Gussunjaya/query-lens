@@ -1,6 +1,7 @@
 'use client';
 
 import * as React from 'react';
+import { motion, useReducedMotion } from 'motion/react';
 import {
   AlertCircle,
   Check,
@@ -41,12 +42,28 @@ export function AiAnalystPanel({ session, locale }: AiAnalystPanelProps) {
   const clearMessages = useQueryLensStore((s) => s.clearMessages);
   const hasByokKey = useQueryLensStore((s) => s.hasByokKey);
   const quotaRemaining = useQueryLensStore((s) => s.quotaRemaining);
+  const showToast = useQueryLensStore((s) => s.showToast);
+  const triggerPetEvent = useQueryLensStore((s) => s.triggerPetEvent);
+  const prefersReduced = useReducedMotion();
 
   const { isBusy, askQuestion } = useAiAnalyst(session);
   const [draft, setDraft] = React.useState('');
   const [inspectCard, setInspectCard] = React.useState<DashboardCard | null>(null);
   const [copiedId, setCopiedId] = React.useState<string | null>(null);
   const scrollEndRef = React.useRef<HTMLDivElement | null>(null);
+  const composerRef = React.useRef<HTMLTextAreaElement | null>(null);
+
+  // Global Ctrl+K / Cmd+K shortcut to focus AI composer
+  React.useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
+        event.preventDefault();
+        composerRef.current?.focus();
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
 
   const lastMessageStatus = messages[messages.length - 1]?.status;
   React.useEffect(() => {
@@ -65,6 +82,8 @@ export function AiAnalystPanel({ session, locale }: AiAnalystPanelProps) {
     try {
       await navigator.clipboard.writeText(sql);
       setCopiedId(id);
+      showToast(t.toast.sqlCopied, 'success');
+      triggerPetEvent('happy', t.pet.moodCopied);
       window.setTimeout(() => setCopiedId(null), 1600);
     } catch {
       // ignore clipboard errors
@@ -75,6 +94,14 @@ export function AiAnalystPanel({ session, locale }: AiAnalystPanelProps) {
     const csv = exportRowsToSafeCsv(card.rows);
     const slug = card.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
     triggerCsvDownload(`${slug || 'ai-result'}.csv`, csv);
+    showToast(t.toast.csvExported, 'success');
+    triggerPetEvent('happy', t.pet.moodExported);
+  };
+
+  const handlePin = (card: DashboardCard) => {
+    pinCard(card);
+    showToast(t.toast.cardPinned, 'success');
+    triggerPetEvent('happy', t.pet.moodPinned);
   };
 
   return (
@@ -173,7 +200,13 @@ export function AiAnalystPanel({ session, locale }: AiAnalystPanelProps) {
               : false;
 
             return (
-              <div key={msg.id} className="space-y-2.5">
+              <motion.div
+                key={msg.id}
+                initial={prefersReduced ? false : { opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
+                className="space-y-2.5"
+              >
                 {isPending ? (
                   <div
                     role="status"
@@ -232,6 +265,8 @@ export function AiAnalystPanel({ session, locale }: AiAnalystPanelProps) {
                           yKeys={msg.resultCard.yKeys}
                           locale={locale}
                           currencyHint={msg.resultCard.currencyHint}
+                          isPercentage={msg.resultCard.isPercentage}
+                          isRating={msg.resultCard.isRating}
                           height={200}
                         />
                       </ChartErrorBoundary>
@@ -248,7 +283,7 @@ export function AiAnalystPanel({ session, locale }: AiAnalystPanelProps) {
                         variant={isPinned ? 'secondary' : 'primary'}
                         size="sm"
                         disabled={isPinned}
-                        onClick={() => msg.resultCard && pinCard(msg.resultCard)}
+                        onClick={() => msg.resultCard && handlePin(msg.resultCard)}
                         className="h-7 px-2.5 text-[11px]"
                       >
                         <Pin className="h-3 w-3" aria-hidden="true" />
@@ -293,7 +328,7 @@ export function AiAnalystPanel({ session, locale }: AiAnalystPanelProps) {
                     </div>
                   </div>
                 ) : null}
-              </div>
+              </motion.div>
             );
           })
         )}
@@ -306,6 +341,7 @@ export function AiAnalystPanel({ session, locale }: AiAnalystPanelProps) {
       >
         <div className="flex items-end gap-2">
           <textarea
+            ref={composerRef}
             value={draft}
             maxLength={300}
             rows={2}
@@ -341,7 +377,13 @@ export function AiAnalystPanel({ session, locale }: AiAnalystPanelProps) {
           </Button>
         </div>
         <div className="mt-1.5 flex items-center justify-between text-[10px] text-[var(--text-muted)]">
-          <span>Enter to send · Shift+Enter for newline</span>
+          <span className="inline-flex items-center gap-1.5">
+            <span>Enter ↵</span>
+            <span aria-hidden="true">·</span>
+            <kbd className="rounded border border-[var(--border-default)] bg-[var(--bg-subtle)] px-1 py-0.2 font-mono text-[9px] text-[var(--text-secondary)]">
+              Ctrl K
+            </kbd>
+          </span>
           <span className="font-mono-tabular">{draft.length}/300</span>
         </div>
       </form>
