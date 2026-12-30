@@ -34,7 +34,7 @@ Incremental, self-planned implementation breakdown. Each **Part** is verified lo
   - Verify: `npm run typecheck`, `npm run lint`, `npm run build`.
   - Commit: `feat: implement dashboard canvas, Recharts charts, and data explorer`
 
-- [ ] **Part 6 — Split-Screen AI Analyst Drawer, Auto-Retry & BYOK Modal**
+- [x] **Part 6 — Split-Screen AI Analyst Drawer, Auto-Retry & BYOK Modal**
   - Scope: `byok-storage.ts`, `useAiAnalyst.ts`, `AiAnalystPanel.tsx`, `ByokModal.tsx`, full dataset-switch reset integration.
   - Verify: `npm run typecheck`, `npm run lint`, `npm run build`.
   - Commit: `feat: add split-screen AI Analyst drawer, auto-retry loop, and BYOK modal`
