@@ -14,7 +14,7 @@ Incremental, self-planned implementation breakdown. Each **Part** is verified lo
   - Verify: `npm run typecheck`, `npm run lint`, `npm run build`.
   - Commit: `chore: scaffold Next.js TypeScript app with security headers, Tailwind, and i18n`
 
-- [ ] **Part 2 — Demo Datasets, Auto-Clean Profiler & DuckDB-Wasm Engine**
+- [x] **Part 2 — Demo Datasets, Auto-Clean Profiler & DuckDB-Wasm Engine**
   - Scope: 3 realistic demo CSVs (`cafe-retail-id.csv`, `ecommerce-global.csv`, `bali-tourism-ops.csv`), `src/features/dataset-engine/` (`types.ts`, `demos.ts`, `csv-parser.ts`, `auto-clean.ts`, `normalize.ts`, `duckdb-client.ts`, `auto-dashboard.ts`), unit tests.
   - Verify: `npm test`, `npm run typecheck`, `npm run lint`.
   - Commit: `feat: implement DuckDB-Wasm engine, auto-clean profiler, and 3 demo datasets`

@@ -1,0 +1,321 @@
+Order Date,Branch,City,Category,Menu Item,Payment Method,Qty,Unit Price (IDR),Total Revenue (IDR),COGS (IDR),Customer Rating
+2026-06-28,Menteng Corner,Jakarta,Retail Beans,Gayo Arabica 250g,QRIS,4,"Rp 115.000","Rp 460.000","Rp 252.000",4.8
+2026-09-29,Senopati Flagship,Jakarta,Non-Coffee,Lychee Earl Grey,QRIS,2,"Rp 36.000","Rp 72.000","Rp 22.000",4.4
+2026-06-27,Menteng Corner,Jakarta,Espresso Coffee,Iced Oat Latte,QRIS,3,"Rp 48.000","Rp 144.000","Rp 57.500",4.2
+2026-07-23,Menteng Corner,Jakarta,Espresso Coffee,Cold Brew Tonic,QRIS,1,"Rp 44.000","Rp 44.000","Rp 13.000",4.3
+2026-08-04,Braga Terrace,Bandung,Espresso Coffee,Kopi Susu Aren,QRIS,3,"Rp 32.000","Rp 96.000","Rp 32.000",4.9
+2026-09-09,Braga Terrace,Bandung,Non-Coffee,Lychee Earl Grey,GoPay,1,"Rp 36.000","Rp 36.000","Rp 11.000",4.3
+2026-06-18,Menteng Corner,Jakarta,Espresso Coffee,Kopi Susu Aren,Credit Card,4,"Rp 32.000","Rp 128.000","Rp 41.500",4.7
+2026-06-13,Menteng Corner,Jakarta,Non-Coffee,Lychee Earl Grey,GoPay,1,"Rp 36.000","Rp 36.000","Rp 9.500",4.7
+2026-06-16,Braga Terrace,Bandung,Espresso Coffee,Iced Oat Latte,Cash,1,"Rp 48.000","Rp 48.000","Rp 18.500",4.8
+2026-04-08,Canggu Beach House,Bali,Espresso Coffee,Kopi Susu Aren,QRIS,4,"Rp 32.000","Rp 128.000","Rp 42.000",4.8
+2026-10-24,Menteng Corner,Jakarta,Retail Beans,Gayo Arabica 250g,GoPay,3,"Rp 115.000","Rp 345.000","Rp 189.000",5.0
+2026-08-29,Canggu Beach House,Bali,Espresso Coffee,Kopi Susu Aren,QRIS,6,"Rp 32.000","Rp 192.000","Rp 62.500",
+2026-10-08,Canggu Beach House,Bali,Espresso Coffee,Kopi Susu Aren,QRIS,3,"Rp 32.000","Rp 96.000","Rp 31.000",3.9
+2026-05-16,Dago Roastery,Bandung,Retail Beans,Gayo Arabica 250g,Cash,2,"Rp 115.000","Rp 230.000","Rp 125.500",4.7
+2026-11-26,Braga Terrace,Bandung,Pastry & Bakery,Butter Croissant,QRIS,1,"Rp 34.000","Rp 34.000","Rp 14.000",4.3
+2026-08-17,Senopati Flagship,Jakarta,Pastry & Bakery,Cinnamon Roll,QRIS,5,"Rp 38.000","Rp 190.000","Rp 78.500",4.5
+2026-09-19,Menteng Corner,Jakarta,Espresso Coffee,Cold Brew Tonic,QRIS,5,"Rp 44.000","Rp 220.000","Rp 72.500",4.0
+2026-05-10,Canggu Beach House,Bali,Espresso Coffee,Iced Oat Latte,GoPay,6,"Rp 48.000","Rp 288.000","Rp 110.000",4.1
+2026-08-23,Senopati Flagship,Jakarta,Pastry & Bakery,Cinnamon Roll,GoPay,1,"Rp 38.000","Rp 38.000","Rp 15.000",4.5
+2026-11-26,Menteng Corner,Jakarta,Retail Beans,Gayo Arabica 250g,QRIS,4,"Rp 115.000","Rp 460.000","Rp 264.500",4.0
+2026-09-13,Menteng Corner,Jakarta,Retail Beans,Gayo Arabica 250g,QRIS,2,"Rp 115.000","Rp 230.000","Rp 132.000",4.2
+2026-09-30,Dago Roastery,Bandung,Non-Coffee,Matcha Cream Latte,Credit Card,3,"Rp 46.000","Rp 138.000","Rp 59.500",4.7
+2026-06-28,Senopati Flagship,Jakarta,Espresso Coffee,Cold Brew Tonic,Cash,3,"Rp 44.000","Rp 132.000","Rp 45.000",3.9
+2026-07-09,Tunjungan Express,Surabaya,Non-Coffee,Lychee Earl Grey,Cash,4,"Rp 36.000","Rp 144.000","Rp 39.500",4.1
+2026-08-30,Canggu Beach House,Bali,Non-Coffee,Matcha Cream Latte,Cash,5,"Rp 46.000","Rp 230.000","Rp 100.500",4.7
+2026-09-19,Senopati Flagship,Jakarta,Retail Beans,Gayo Arabica 250g,QRIS,1,"Rp 115.000","Rp 115.000","Rp 66.000",4.6
+2026-06-24,Braga Terrace,Bandung,Non-Coffee,Lychee Earl Grey,Cash,3,"Rp 36.000","Rp 108.000","Rp 32.500",4.6
+2026-08-07,Canggu Beach House,Bali,Espresso Coffee,Kopi Susu Aren,QRIS,6,"Rp 32.000","Rp 192.000","Rp 66.000",4.7
+2026-08-22,Menteng Corner,Jakarta,Espresso Coffee,Kopi Susu Aren,QRIS,3,"Rp 32.000","Rp 96.000","Rp 31.000",4.6
+2026-07-24,Tunjungan Express,Surabaya,Non-Coffee,Matcha Cream Latte,Credit Card,3,"Rp 46.000","Rp 138.000","Rp 59.000",4.3
+2026-08-29,Senopati Flagship,Jakarta,Pastry & Bakery,Cinnamon Roll,QRIS,3,"Rp 38.000","Rp 114.000","Rp 44.000",4.2
+2026-07-19,Canggu Beach House,Bali,Pastry & Bakery,Butter Croissant,GoPay,4,"Rp 34.000","Rp 136.000","Rp 53.000",4.2
+2026-06-07,Canggu Beach House,Bali,Pastry & Bakery,Butter Croissant,Debit Card,5,"Rp 34.000","Rp 170.000","Rp 71.500",5.0
+2026-07-24,Menteng Corner,Jakarta,Non-Coffee,Lychee Earl Grey,Credit Card,2,"Rp 36.000","Rp 72.000","Rp 20.500",4.0
+2026-07-27,Braga Terrace,Bandung,Pastry & Bakery,Butter Croissant,Credit Card,2,"Rp 34.000","Rp 68.000","Rp 28.000",4.8
+2026-05-08,Tunjungan Express,Surabaya,Espresso Coffee,Cold Brew Tonic,QRIS,1,"Rp 44.000","Rp 44.000","Rp 15.000",4.8
+2026-11-13,Dago Roastery,Bandung,Espresso Coffee,Kopi Susu Aren,QRIS,4,"Rp 32.000","Rp 128.000","Rp 44.500",4.2
+2026-09-14,Dago Roastery,Bandung,Pastry & Bakery,Cinnamon Roll,QRIS,2,"Rp 38.000","Rp 76.000","Rp 31.000",4.0
+2026-06-05,Canggu Beach House,Bali,Retail Beans,Gayo Arabica 250g,Credit Card,1,"Rp 115.000","Rp 115.000","Rp 63.000",4.1
+2026-11-02,Senopati Flagship,Jakarta,Pastry & Bakery,Butter Croissant,Debit Card,2,"Rp 34.000","Rp 68.000","Rp 25.500",4.9
+2026-11-06,Menteng Corner,Jakarta,Pastry & Bakery,Butter Croissant,QRIS,4,"Rp 34.000","Rp 136.000","Rp 56.000",4.6
+2026-10-24,Menteng Corner,Jakarta,Non-Coffee,Matcha Cream Latte,QRIS,2,"Rp 46.000","Rp 92.000","Rp 37.000",4.7
+2026-08-06,Senopati Flagship,Jakarta,Non-Coffee,Lychee Earl Grey,GoPay,3,"Rp 36.000","Rp 108.000","Rp 27.500",4.6
+2026-04-18,Menteng Corner,Jakarta,Espresso Coffee,Cold Brew Tonic,QRIS,2,"Rp 44.000","Rp 88.000","Rp 27.500",
+2026-11-08,Tunjungan Express,Surabaya,Espresso Coffee,Cold Brew Tonic,QRIS,2,"Rp 44.000","Rp 88.000","Rp 27.000",4.5
+2026-04-14,Tunjungan Express,Surabaya,Retail Beans,Kintamani Natural 250g,GoPay,1,"Rp 125.000","Rp 125.000","Rp 66.500",4.2
+2026-11-07,Canggu Beach House,Bali,Non-Coffee,Matcha Cream Latte,Credit Card,2,"Rp 46.000","Rp 92.000","Rp 40.000",4.5
+2026-06-25,Canggu Beach House,Bali,Pastry & Bakery,Cinnamon Roll,Cash,1,"Rp 38.000","Rp 38.000","Rp 14.500",4.7
+2026-04-03,Canggu Beach House,Bali,Espresso Coffee,Cold Brew Tonic,QRIS,2,"Rp 44.000","Rp 88.000","Rp 30.000",4.8
+2026-07-05,Dago Roastery,Bandung,Pastry & Bakery,Cinnamon Roll,QRIS,3,"Rp 38.000","Rp 114.000","Rp 42.000",
+2026-10-13,Menteng Corner,Jakarta,Espresso Coffee,Cold Brew Tonic,QRIS,5,"Rp 44.000","Rp 220.000","Rp 72.500",
+2026-06-08,Tunjungan Express,Surabaya,Pastry & Bakery,Cinnamon Roll,Credit Card,3,"Rp 38.000","Rp 114.000","Rp 42.000",4.8
+2026-06-10,Senopati Flagship,Jakarta,Pastry & Bakery,Cinnamon Roll,QRIS,3,"Rp 38.000","Rp 114.000","Rp 42.500",4.6
+2026-09-30,Braga Terrace,Bandung,Espresso Coffee,Iced Oat Latte,Credit Card,1,"Rp 48.000","Rp 48.000","Rp 18.000",
+2026-04-09,Senopati Flagship,Jakarta,Retail Beans,Kintamani Natural 250g,Credit Card,1,"Rp 125.000","Rp 125.000","Rp 64.500",
+2026-08-03,Senopati Flagship,Jakarta,Retail Beans,Kintamani Natural 250g,Debit Card,3,"Rp 125.000","Rp 375.000","Rp 194.000",4.5
+2026-04-16,Tunjungan Express,Surabaya,Non-Coffee,Matcha Cream Latte,Debit Card,3,"Rp 46.000","Rp 138.000","Rp 57.000",4.0
+2026-11-05,Senopati Flagship,Jakarta,Retail Beans,Gayo Arabica 250g,Cash,3,"Rp 115.000","Rp 345.000","Rp 201.500",4.1
+2026-04-08,Braga Terrace,Bandung,Retail Beans,Kintamani Natural 250g,QRIS,2,"Rp 125.000","Rp 250.000","Rp 130.500",4.4
+2026-08-20,Menteng Corner,Jakarta,Espresso Coffee,Iced Oat Latte,GoPay,3,"Rp 48.000","Rp 144.000","Rp 58.500",4.8
+2026-09-23,Dago Roastery,Bandung,Retail Beans,Kintamani Natural 250g,Debit Card,4,"Rp 125.000","Rp 500.000","Rp 268.000",4.0
+2026-05-21,Dago Roastery,Bandung,Retail Beans,Gayo Arabica 250g,Debit Card,2,"Rp 115.000","Rp 230.000","Rp 126.500",4.4
+2026-06-01,Tunjungan Express,Surabaya,Pastry & Bakery,Cinnamon Roll,GoPay,3,"Rp 38.000","Rp 114.000","Rp 47.000",4.2
+2026-06-17,Menteng Corner,Jakarta,Retail Beans,Gayo Arabica 250g,Cash,2,"Rp 115.000","Rp 230.000","Rp 125.500",4.6
+2026-09-12,Tunjungan Express,Surabaya,Espresso Coffee,Kopi Susu Aren,QRIS,5,"Rp 32.000","Rp 160.000","Rp 58.000",4.5
+2026-08-02,Menteng Corner,Jakarta,Espresso Coffee,Kopi Susu Aren,Debit Card,1,"Rp 32.000","Rp 32.000","Rp 11.000",4.4
+2026-06-27,Tunjungan Express,Surabaya,Espresso Coffee,Cold Brew Tonic,QRIS,3,"Rp 44.000","Rp 132.000","Rp 42.000",4.5
+2026-09-03,Tunjungan Express,Surabaya,Non-Coffee,Matcha Cream Latte,GoPay,4,"Rp 46.000","Rp 184.000","Rp 79.500",4.8
+2026-08-30,Canggu Beach House,Bali,Non-Coffee,Lychee Earl Grey,QRIS,2,"Rp 36.000","Rp 72.000","Rp 20.000",4.9
+2026-10-10,Tunjungan Express,Surabaya,Retail Beans,Gayo Arabica 250g,Debit Card,4,"Rp 115.000","Rp 460.000","Rp 255.000",4.7
+2026-09-28,Senopati Flagship,Jakarta,Non-Coffee,Lychee Earl Grey,GoPay,5,"Rp 36.000","Rp 180.000","Rp 53.000",4.4
+2026-10-14,Canggu Beach House,Bali,Pastry & Bakery,Cinnamon Roll,Credit Card,3,"Rp 38.000","Rp 114.000","Rp 45.000",4.6
+2026-10-28,Canggu Beach House,Bali,Espresso Coffee,Cold Brew Tonic,QRIS,6,"Rp 44.000","Rp 264.000","Rp 86.500",4.4
+2026-07-17,Dago Roastery,Bandung,Pastry & Bakery,Cinnamon Roll,Credit Card,2,"Rp 38.000","Rp 76.000","Rp 29.000",4.7
+2026-10-19,Senopati Flagship,Jakarta,Retail Beans,Gayo Arabica 250g,QRIS,2,"Rp 115.000","Rp 230.000","Rp 124.500",4.8
+2026-08-04,Braga Terrace,Bandung,Non-Coffee,Lychee Earl Grey,Cash,2,"Rp 36.000","Rp 72.000","Rp 19.000",4.6
+2026-07-15,Canggu Beach House,Bali,Non-Coffee,Matcha Cream Latte,QRIS,2,"Rp 46.000","Rp 92.000","Rp 39.000",4.7
+2026-08-19,Senopati Flagship,Jakarta,Retail Beans,Kintamani Natural 250g,QRIS,5,"Rp 125.000","Rp 625.000","Rp 348.500",4.9
+2026-10-13,Canggu Beach House,Bali,Pastry & Bakery,Cinnamon Roll,GoPay,1,"Rp 38.000","Rp 38.000","Rp 14.000",4.2
+2026-06-22,Senopati Flagship,Jakarta,Retail Beans,Kintamani Natural 250g,Credit Card,5,"Rp 125.000","Rp 625.000","Rp 350.500",5.0
+2026-07-08,Canggu Beach House,Bali,Retail Beans,Kintamani Natural 250g,Debit Card,3,"Rp 125.000","Rp 375.000","Rp 205.000",4.8
+2026-09-02,Senopati Flagship,Jakarta,Retail Beans,Gayo Arabica 250g,QRIS,1,"Rp 115.000","Rp 115.000","Rp 64.000",4.0
+2026-08-22,Braga Terrace,Bandung,Non-Coffee,Lychee Earl Grey,Cash,1,"Rp 36.000","Rp 36.000","Rp 10.500",4.9
+2026-09-22,Senopati Flagship,Jakarta,Non-Coffee,Matcha Cream Latte,Credit Card,5,"Rp 46.000","Rp 230.000","Rp 98.500",4.7
+2026-05-14,Braga Terrace,Bandung,Pastry & Bakery,Cinnamon Roll,QRIS,2,"Rp 38.000","Rp 76.000","Rp 30.000",4.8
+2026-09-02,Canggu Beach House,Bali,Retail Beans,Kintamani Natural 250g,Credit Card,3,"Rp 125.000","Rp 375.000","Rp 211.000",4.9
+2026-10-04,Canggu Beach House,Bali,Espresso Coffee,Cold Brew Tonic,GoPay,6,"Rp 44.000","Rp 264.000","Rp 87.500",
+2026-11-24,Senopati Flagship,Jakarta,Non-Coffee,Lychee Earl Grey,Debit Card,3,"Rp 36.000","Rp 108.000","Rp 32.000",4.2
+2026-10-18,Dago Roastery,Bandung,Espresso Coffee,Cold Brew Tonic,QRIS,3,"Rp 44.000","Rp 132.000","Rp 40.500",4.6
+2026-09-10,Menteng Corner,Jakarta,Retail Beans,Kintamani Natural 250g,QRIS,4,"Rp 125.000","Rp 500.000","Rp 261.500",4.0
+2026-06-17,Menteng Corner,Jakarta,Non-Coffee,Matcha Cream Latte,GoPay,3,"Rp 46.000","Rp 138.000","Rp 58.500",4.7
+2026-06-16,Senopati Flagship,Jakarta,Retail Beans,Gayo Arabica 250g,Credit Card,3,"Rp 115.000","Rp 345.000","Rp 199.500",4.3
+2026-06-06,Braga Terrace,Bandung,Retail Beans,Kintamani Natural 250g,QRIS,2,"Rp 125.000","Rp 250.000","Rp 131.000",4.3
+2026-10-17,Tunjungan Express,Surabaya,Espresso Coffee,Kopi Susu Aren,QRIS,2,"Rp 32.000","Rp 64.000","Rp 21.000",4.6
+2026-06-29,Braga Terrace,Bandung,Retail Beans,Gayo Arabica 250g,Debit Card,1,"Rp 115.000","Rp 115.000","Rp 63.500",
+2026-08-18,Canggu Beach House,Bali,Espresso Coffee,Kopi Susu Aren,QRIS,5,"Rp 32.000","Rp 160.000","Rp 54.000",4.9
+2026-11-11,Tunjungan Express,Surabaya,Non-Coffee,Matcha Cream Latte,Debit Card,3,"Rp 46.000","Rp 138.000","Rp 55.000",4.4
+2026-06-09,Senopati Flagship,Jakarta,Pastry & Bakery,Cinnamon Roll,Cash,4,"Rp 38.000","Rp 152.000","Rp 56.500",4.7
+2026-07-30,Braga Terrace,Bandung,Espresso Coffee,Iced Oat Latte,QRIS,2,"Rp 48.000","Rp 96.000","Rp 36.000",4.9
+2026-04-14,Dago Roastery,Bandung,Pastry & Bakery,Butter Croissant,QRIS,1,"Rp 34.000","Rp 34.000","Rp 13.500",4.0
+2026-10-07,Tunjungan Express,Surabaya,Retail Beans,Kintamani Natural 250g,QRIS,2,"Rp 125.000","Rp 250.000","Rp 138.000",4.0
+2026-08-19,Canggu Beach House,Bali,Retail Beans,Kintamani Natural 250g,QRIS,3,"Rp 125.000","Rp 375.000","Rp 205.000",4.8
+2026-09-02,Braga Terrace,Bandung,Retail Beans,Kintamani Natural 250g,QRIS,4,"Rp 125.000","Rp 500.000","Rp 269.500",4.8
+2026-08-01,Dago Roastery,Bandung,Non-Coffee,Matcha Cream Latte,QRIS,2,"Rp 46.000","Rp 92.000","Rp 39.500",4.2
+2026-08-20,Canggu Beach House,Bali,Non-Coffee,Lychee Earl Grey,QRIS,2,"Rp 36.000","Rp 72.000","Rp 20.500",4.3
+2026-07-11,Canggu Beach House,Bali,Non-Coffee,Matcha Cream Latte,QRIS,3,"Rp 46.000","Rp 138.000","Rp 55.500",3.9
+2026-09-23,Braga Terrace,Bandung,Non-Coffee,Lychee Earl Grey,Cash,2,"Rp 36.000","Rp 72.000","Rp 22.000",5.0
+2026-04-15,Braga Terrace,Bandung,Retail Beans,Kintamani Natural 250g,Credit Card,3,"Rp 125.000","Rp 375.000","Rp 194.000",4.0
+2026-04-03,Canggu Beach House,Bali,Retail Beans,Kintamani Natural 250g,Cash,4,"Rp 125.000","Rp 500.000","Rp 272.500",4.5
+2026-06-01,Senopati Flagship,Jakarta,Espresso Coffee,Kopi Susu Aren,QRIS,2,"Rp 32.000","Rp 64.000","Rp 20.500",5.0
+2026-08-06,Tunjungan Express,Surabaya,Non-Coffee,Matcha Cream Latte,Cash,2,"Rp 46.000","Rp 92.000","Rp 38.500",4.2
+2026-10-28,Braga Terrace,Bandung,Pastry & Bakery,Butter Croissant,Debit Card,1,"Rp 34.000","Rp 34.000","Rp 13.000",4.3
+2026-08-09,Menteng Corner,Jakarta,Espresso Coffee,Cold Brew Tonic,Debit Card,3,"Rp 44.000","Rp 132.000","Rp 42.500",4.3
+2026-11-09,Menteng Corner,Jakarta,Espresso Coffee,Kopi Susu Aren,GoPay,4,"Rp 32.000","Rp 128.000","Rp 41.500",4.8
+2026-11-26,Menteng Corner,Jakarta,Espresso Coffee,Kopi Susu Aren,QRIS,2,"Rp 32.000","Rp 64.000","Rp 22.500",5.0
+2026-07-13,Senopati Flagship,Jakarta,Espresso Coffee,Cold Brew Tonic,QRIS,1,"Rp 44.000","Rp 44.000","Rp 14.500",4.5
+2026-08-13,Braga Terrace,Bandung,Espresso Coffee,Cold Brew Tonic,Cash,2,"Rp 44.000","Rp 88.000","Rp 27.000",4.2
+2026-11-15,Tunjungan Express,Surabaya,Pastry & Bakery,Butter Croissant,Debit Card,5,"Rp 34.000","Rp 170.000","Rp 67.500",4.8
+2026-05-18,Menteng Corner,Jakarta,Espresso Coffee,Cold Brew Tonic,GoPay,1,"Rp 44.000","Rp 44.000","Rp 13.000",4.9
+2026-05-03,Braga Terrace,Bandung,Espresso Coffee,Cold Brew Tonic,QRIS,3,"Rp 44.000","Rp 132.000","Rp 42.000",4.6
+2026-05-26,Canggu Beach House,Bali,Pastry & Bakery,Butter Croissant,Cash,5,"Rp 34.000","Rp 170.000","Rp 69.000",4.5
+2026-08-10,Braga Terrace,Bandung,Pastry & Bakery,Butter Croissant,QRIS,1,"Rp 34.000","Rp 34.000","Rp 13.500",4.1
+2026-08-11,Braga Terrace,Bandung,Non-Coffee,Matcha Cream Latte,Debit Card,1,"Rp 46.000","Rp 46.000","Rp 19.500",4.6
+2026-04-07,Menteng Corner,Jakarta,Espresso Coffee,Cold Brew Tonic,QRIS,3,"Rp 44.000","Rp 132.000","Rp 40.000",4.1
+2026-10-28,Canggu Beach House,Bali,Espresso Coffee,Cold Brew Tonic,Debit Card,6,"Rp 44.000","Rp 264.000","Rp 80.000",4.4
+2026-10-06,Braga Terrace,Bandung,Pastry & Bakery,Cinnamon Roll,QRIS,4,"Rp 38.000","Rp 152.000","Rp 59.000",4.2
+2026-07-26,Dago Roastery,Bandung,Espresso Coffee,Cold Brew Tonic,Cash,1,"Rp 44.000","Rp 44.000","Rp 13.500",4.0
+2026-04-22,Braga Terrace,Bandung,Espresso Coffee,Kopi Susu Aren,QRIS,2,"Rp 32.000","Rp 64.000","Rp 22.000",4.2
+2026-07-12,Menteng Corner,Jakarta,Espresso Coffee,Iced Oat Latte,Debit Card,2,"Rp 48.000","Rp 96.000","Rp 38.000",4.0
+2026-06-03,Dago Roastery,Bandung,Retail Beans,Kintamani Natural 250g,Credit Card,1,"Rp 125.000","Rp 125.000","Rp 68.000",4.0
+2026-11-02,Braga Terrace,Bandung,Espresso Coffee,Kopi Susu Aren,GoPay,3,"Rp 32.000","Rp 96.000","Rp 34.500",4.9
+2026-08-27,Braga Terrace,Bandung,Espresso Coffee,Kopi Susu Aren,QRIS,3,"Rp 32.000","Rp 96.000","Rp 32.500",3.9
+2026-04-19,Menteng Corner,Jakarta,Espresso Coffee,Kopi Susu Aren,QRIS,4,"Rp 32.000","Rp 128.000","Rp 46.500",4.2
+2026-06-22,Tunjungan Express,Surabaya,Espresso Coffee,Iced Oat Latte,QRIS,3,"Rp 48.000","Rp 144.000","Rp 56.000",4.6
+2026-05-22,Menteng Corner,Jakarta,Non-Coffee,Lychee Earl Grey,Debit Card,1,"Rp 36.000","Rp 36.000","Rp 9.500",4.3
+2026-07-15,Senopati Flagship,Jakarta,Espresso Coffee,Cold Brew Tonic,GoPay,4,"Rp 44.000","Rp 176.000","Rp 54.500",3.9
+2026-06-11,Braga Terrace,Bandung,Espresso Coffee,Iced Oat Latte,Debit Card,3,"Rp 48.000","Rp 144.000","Rp 54.500",5.0
+2026-06-15,Braga Terrace,Bandung,Pastry & Bakery,Butter Croissant,Debit Card,3,"Rp 34.000","Rp 102.000","Rp 39.500",4.6
+2026-04-30,Dago Roastery,Bandung,Espresso Coffee,Iced Oat Latte,QRIS,2,"Rp 48.000","Rp 96.000","Rp 37.500",4.3
+2026-09-16,Braga Terrace,Bandung,Non-Coffee,Lychee Earl Grey,Credit Card,3,"Rp 36.000","Rp 108.000","Rp 28.000",3.9
+2026-09-17,Canggu Beach House,Bali,Retail Beans,Kintamani Natural 250g,Debit Card,4,"Rp 125.000","Rp 500.000","Rp 257.500",4.0
+2026-10-10,Dago Roastery,Bandung,Retail Beans,Gayo Arabica 250g,Credit Card,2,"Rp 115.000","Rp 230.000","Rp 126.500",4.8
+2026-05-26,Menteng Corner,Jakarta,Espresso Coffee,Kopi Susu Aren,QRIS,3,"Rp 32.000","Rp 96.000","Rp 32.000",4.9
+2026-04-04,Dago Roastery,Bandung,Espresso Coffee,Cold Brew Tonic,QRIS,1,"Rp 44.000","Rp 44.000","Rp 13.500",4.1
+2026-04-06,Braga Terrace,Bandung,Espresso Coffee,Cold Brew Tonic,QRIS,1,"Rp 44.000","Rp 44.000","Rp 13.500",
+2026-10-21,Menteng Corner,Jakarta,Pastry & Bakery,Cinnamon Roll,GoPay,2,"Rp 38.000","Rp 76.000","Rp 29.000",4.3
+2026-07-08,Tunjungan Express,Surabaya,Non-Coffee,Matcha Cream Latte,Debit Card,2,"Rp 46.000","Rp 92.000","Rp 40.500",4.6
+2026-07-16,Senopati Flagship,Jakarta,Pastry & Bakery,Butter Croissant,Debit Card,5,"Rp 34.000","Rp 170.000","Rp 72.000",4.3
+2026-09-18,Tunjungan Express,Surabaya,Retail Beans,Kintamani Natural 250g,Debit Card,3,"Rp 125.000","Rp 375.000","Rp 206.500",4.4
+2026-08-09,Menteng Corner,Jakarta,Espresso Coffee,Cold Brew Tonic,GoPay,1,"Rp 44.000","Rp 44.000","Rp 14.000",4.5
+2026-09-08,Menteng Corner,Jakarta,Non-Coffee,Lychee Earl Grey,GoPay,1,"Rp 36.000","Rp 36.000","Rp 9.500",4.7
+2026-05-29,Dago Roastery,Bandung,Espresso Coffee,Cold Brew Tonic,QRIS,1,"Rp 44.000","Rp 44.000","Rp 13.000",4.4
+2026-07-10,Menteng Corner,Jakarta,Pastry & Bakery,Butter Croissant,Cash,3,"Rp 34.000","Rp 102.000","Rp 40.500",4.1
+2026-11-19,Menteng Corner,Jakarta,Non-Coffee,Matcha Cream Latte,Debit Card,1,"Rp 46.000","Rp 46.000","Rp 19.000",4.0
+2026-04-24,Tunjungan Express,Surabaya,Retail Beans,Kintamani Natural 250g,QRIS,2,"Rp 125.000","Rp 250.000","Rp 140.500",4.2
+2026-09-29,Tunjungan Express,Surabaya,Retail Beans,Gayo Arabica 250g,Cash,1,"Rp 115.000","Rp 115.000","Rp 62.000",4.5
+2026-05-15,Canggu Beach House,Bali,Espresso Coffee,Cold Brew Tonic,Debit Card,3,"Rp 44.000","Rp 132.000","Rp 39.500",3.9
+2026-05-02,Dago Roastery,Bandung,Non-Coffee,Lychee Earl Grey,QRIS,1,"Rp 36.000","Rp 36.000","Rp 11.000",4.2
+2026-04-29,Braga Terrace,Bandung,Espresso Coffee,Cold Brew Tonic,Debit Card,2,"Rp 44.000","Rp 88.000","Rp 27.500",4.6
+2026-10-14,Senopati Flagship,Jakarta,Espresso Coffee,Cold Brew Tonic,Credit Card,4,"Rp 44.000","Rp 176.000","Rp 54.000",4.3
+2026-10-31,Canggu Beach House,Bali,Pastry & Bakery,Cinnamon Roll,QRIS,5,"Rp 38.000","Rp 190.000","Rp 70.500",5.0
+2026-05-09,Menteng Corner,Jakarta,Espresso Coffee,Iced Oat Latte,GoPay,3,"Rp 48.000","Rp 144.000","Rp 58.000",4.0
+2026-08-01,Tunjungan Express,Surabaya,Pastry & Bakery,Cinnamon Roll,QRIS,3,"Rp 38.000","Rp 114.000","Rp 42.500",4.1
+2026-04-24,Senopati Flagship,Jakarta,Pastry & Bakery,Butter Croissant,Credit Card,1,"Rp 34.000","Rp 34.000","Rp 13.000",4.1
+2026-08-28,Menteng Corner,Jakarta,Pastry & Bakery,Butter Croissant,Credit Card,2,"Rp 34.000","Rp 68.000","Rp 25.500",4.6
+2026-04-14,Dago Roastery,Bandung,Espresso Coffee,Kopi Susu Aren,QRIS,3,"Rp 32.000","Rp 96.000","Rp 32.000",4.0
+2026-06-01,Braga Terrace,Bandung,Retail Beans,Gayo Arabica 250g,Cash,2,"Rp 115.000","Rp 230.000","Rp 129.500",4.8
+2026-05-08,Braga Terrace,Bandung,Non-Coffee,Matcha Cream Latte,Cash,1,"Rp 46.000","Rp 46.000","Rp 18.000",4.3
+2026-08-08,Senopati Flagship,Jakarta,Pastry & Bakery,Cinnamon Roll,QRIS,1,"Rp 38.000","Rp 38.000","Rp 14.000",4.7
+2026-09-01,Tunjungan Express,Surabaya,Pastry & Bakery,Cinnamon Roll,Debit Card,1,"Rp 38.000","Rp 38.000","Rp 15.000",4.9
+2026-08-28,Senopati Flagship,Jakarta,Pastry & Bakery,Butter Croissant,QRIS,2,"Rp 34.000","Rp 68.000","Rp 26.000",
+2026-05-01,Menteng Corner,Jakarta,Espresso Coffee,Iced Oat Latte,Debit Card,4,"Rp 48.000","Rp 192.000","Rp 71.000",4.4
+2026-07-29,Canggu Beach House,Bali,Espresso Coffee,Kopi Susu Aren,Cash,3,"Rp 32.000","Rp 96.000","Rp 32.000",4.9
+2026-05-01,Canggu Beach House,Bali,Retail Beans,Gayo Arabica 250g,Cash,4,"Rp 115.000","Rp 460.000","Rp 262.500",4.8
+2026-09-14,Braga Terrace,Bandung,Pastry & Bakery,Butter Croissant,QRIS,2,"Rp 34.000","Rp 68.000","Rp 25.500",4.1
+2026-04-03,Braga Terrace,Bandung,Non-Coffee,Lychee Earl Grey,Credit Card,3,"Rp 36.000","Rp 108.000","Rp 32.500",4.2
+2026-07-27,Menteng Corner,Jakarta,Non-Coffee,Lychee Earl Grey,Credit Card,2,"Rp 36.000","Rp 72.000","Rp 21.000",4.6
+2026-06-02,Canggu Beach House,Bali,Espresso Coffee,Kopi Susu Aren,Credit Card,3,"Rp 32.000","Rp 96.000","Rp 34.500",4.9
+2026-04-06,Menteng Corner,Jakarta,Non-Coffee,Matcha Cream Latte,Debit Card,1,"Rp 46.000","Rp 46.000","Rp 19.000",4.7
+2026-04-10,Canggu Beach House,Bali,Non-Coffee,Lychee Earl Grey,Credit Card,2,"Rp 36.000","Rp 72.000","Rp 20.500",4.0
+2026-07-23,Dago Roastery,Bandung,Retail Beans,Kintamani Natural 250g,QRIS,2,"Rp 125.000","Rp 250.000","Rp 138.500",3.9
+2026-05-27,Braga Terrace,Bandung,Pastry & Bakery,Butter Croissant,QRIS,3,"Rp 34.000","Rp 102.000","Rp 41.500",4.1
+2026-11-06,Braga Terrace,Bandung,Pastry & Bakery,Cinnamon Roll,QRIS,1,"Rp 38.000","Rp 38.000","Rp 14.500",4.6
+2026-07-13,Senopati Flagship,Jakarta,Non-Coffee,Matcha Cream Latte,QRIS,2,"Rp 46.000","Rp 92.000","Rp 37.000",4.8
+2026-11-17,Tunjungan Express,Surabaya,Pastry & Bakery,Butter Croissant,QRIS,4,"Rp 34.000","Rp 136.000","Rp 54.000",4.7
+2026-11-14,Tunjungan Express,Surabaya,Non-Coffee,Matcha Cream Latte,Cash,2,"Rp 46.000","Rp 92.000","Rp 38.000",4.0
+2026-10-17,Braga Terrace,Bandung,Non-Coffee,Lychee Earl Grey,Cash,1,"Rp 36.000","Rp 36.000","Rp 11.000",3.9
+2026-10-23,Dago Roastery,Bandung,Espresso Coffee,Cold Brew Tonic,Credit Card,1,"Rp 44.000","Rp 44.000","Rp 14.000",4.9
+2026-08-20,Senopati Flagship,Jakarta,Espresso Coffee,Iced Oat Latte,Credit Card,5,"Rp 48.000","Rp 240.000","Rp 93.000",5.0
+2026-06-11,Canggu Beach House,Bali,Espresso Coffee,Cold Brew Tonic,QRIS,5,"Rp 44.000","Rp 220.000","Rp 65.500",4.7
+2026-11-23,Menteng Corner,Jakarta,Non-Coffee,Matcha Cream Latte,QRIS,3,"Rp 46.000","Rp 138.000","Rp 55.000",4.0
+2026-08-13,Senopati Flagship,Jakarta,Retail Beans,Kintamani Natural 250g,Debit Card,3,"Rp 125.000","Rp 375.000","Rp 206.000",4.0
+2026-11-05,Tunjungan Express,Surabaya,Non-Coffee,Lychee Earl Grey,Debit Card,5,"Rp 36.000","Rp 180.000","Rp 53.500",4.1
+2026-09-26,Senopati Flagship,Jakarta,Espresso Coffee,Cold Brew Tonic,GoPay,2,"Rp 44.000","Rp 88.000","Rp 27.500",4.5
+2026-07-26,Dago Roastery,Bandung,Pastry & Bakery,Cinnamon Roll,QRIS,4,"Rp 38.000","Rp 152.000","Rp 60.500",4.5
+2026-07-06,Braga Terrace,Bandung,Non-Coffee,Matcha Cream Latte,QRIS,3,"Rp 46.000","Rp 138.000","Rp 61.500",4.2
+2026-08-18,Tunjungan Express,Surabaya,Espresso Coffee,Cold Brew Tonic,QRIS,3,"Rp 44.000","Rp 132.000","Rp 42.500",4.9
+2026-09-25,Tunjungan Express,Surabaya,Non-Coffee,Lychee Earl Grey,QRIS,4,"Rp 36.000","Rp 144.000","Rp 42.000",4.0
+2026-10-10,Dago Roastery,Bandung,Pastry & Bakery,Cinnamon Roll,QRIS,3,"Rp 38.000","Rp 114.000","Rp 46.500",4.9
+2026-06-06,Menteng Corner,Jakarta,Retail Beans,Gayo Arabica 250g,QRIS,5,"Rp 115.000","Rp 575.000","Rp 330.500",4.7
+2026-05-07,Braga Terrace,Bandung,Espresso Coffee,Iced Oat Latte,Debit Card,3,"Rp 48.000","Rp 144.000","Rp 53.500",4.5
+2026-06-03,Senopati Flagship,Jakarta,Espresso Coffee,Cold Brew Tonic,QRIS,5,"Rp 44.000","Rp 220.000","Rp 69.500",4.5
+2026-04-14,Canggu Beach House,Bali,Espresso Coffee,Iced Oat Latte,Debit Card,4,"Rp 48.000","Rp 192.000","Rp 77.000",4.5
+2026-08-14,Dago Roastery,Bandung,Non-Coffee,Matcha Cream Latte,Debit Card,3,"Rp 46.000","Rp 138.000","Rp 56.500",4.7
+2026-05-23,Dago Roastery,Bandung,Espresso Coffee,Iced Oat Latte,QRIS,2,"Rp 48.000","Rp 96.000","Rp 37.000",4.4
+2026-09-22,Tunjungan Express,Surabaya,Non-Coffee,Lychee Earl Grey,Debit Card,3,"Rp 36.000","Rp 108.000","Rp 32.000",4.5
+2026-10-10,Dago Roastery,Bandung,Retail Beans,Kintamani Natural 250g,Credit Card,3,"Rp 125.000","Rp 375.000","Rp 194.500",4.4
+2026-07-26,Dago Roastery,Bandung,Pastry & Bakery,Butter Croissant,QRIS,3,"Rp 34.000","Rp 102.000","Rp 42.500",4.4
+2026-06-30,Canggu Beach House,Bali,Non-Coffee,Matcha Cream Latte,QRIS,2,"Rp 46.000","Rp 92.000","Rp 37.500",4.8
+2026-07-28,Canggu Beach House,Bali,Retail Beans,Kintamani Natural 250g,Debit Card,5,"Rp 125.000","Rp 625.000","Rp 351.000",4.6
+2026-10-14,Braga Terrace,Bandung,Non-Coffee,Lychee Earl Grey,Credit Card,2,"Rp 36.000","Rp 72.000","Rp 19.500",4.6
+2026-07-21,Braga Terrace,Bandung,Retail Beans,Kintamani Natural 250g,QRIS,1,"Rp 125.000","Rp 125.000","Rp 68.500",3.9
+2026-09-28,Dago Roastery,Bandung,Espresso Coffee,Cold Brew Tonic,Cash,2,"Rp 44.000","Rp 88.000","Rp 30.000",4.2
+2026-09-18,Braga Terrace,Bandung,Pastry & Bakery,Butter Croissant,Cash,4,"Rp 34.000","Rp 136.000","Rp 52.500",
+2026-08-21,Senopati Flagship,Jakarta,Pastry & Bakery,Butter Croissant,QRIS,2,"Rp 34.000","Rp 68.000","Rp 28.000",4.1
+2026-11-01,Tunjungan Express,Surabaya,Pastry & Bakery,Cinnamon Roll,QRIS,3,"Rp 38.000","Rp 114.000","Rp 43.500",4.8
+2026-05-05,Menteng Corner,Jakarta,Retail Beans,Kintamani Natural 250g,QRIS,1,"Rp 125.000","Rp 125.000","Rp 67.000",4.8
+2026-04-25,Dago Roastery,Bandung,Pastry & Bakery,Cinnamon Roll,GoPay,3,"Rp 38.000","Rp 114.000","Rp 43.000",4.9
+2026-04-28,Senopati Flagship,Jakarta,Non-Coffee,Matcha Cream Latte,QRIS,1,"Rp 46.000","Rp 46.000","Rp 20.000",4.9
+2026-09-10,Braga Terrace,Bandung,Non-Coffee,Lychee Earl Grey,Cash,2,"Rp 36.000","Rp 72.000","Rp 21.500",
+2026-05-13,Tunjungan Express,Surabaya,Retail Beans,Gayo Arabica 250g,Debit Card,2,"Rp 115.000","Rp 230.000","Rp 125.000",4.1
+2026-04-23,Dago Roastery,Bandung,Retail Beans,Kintamani Natural 250g,Debit Card,2,"Rp 125.000","Rp 250.000","Rp 129.000",4.7
+2026-09-22,Dago Roastery,Bandung,Espresso Coffee,Iced Oat Latte,Credit Card,1,"Rp 48.000","Rp 48.000","Rp 19.000",4.0
+2026-11-26,Tunjungan Express,Surabaya,Espresso Coffee,Cold Brew Tonic,Credit Card,3,"Rp 44.000","Rp 132.000","Rp 40.500",4.3
+2026-08-14,Canggu Beach House,Bali,Retail Beans,Kintamani Natural 250g,QRIS,4,"Rp 125.000","Rp 500.000","Rp 281.000",5.0
+2026-11-19,Braga Terrace,Bandung,Espresso Coffee,Kopi Susu Aren,Debit Card,3,"Rp 32.000","Rp 96.000","Rp 33.000",4.4
+2026-06-02,Dago Roastery,Bandung,Pastry & Bakery,Butter Croissant,Cash,2,"Rp 34.000","Rp 68.000","Rp 25.500",4.7
+2026-07-13,Senopati Flagship,Jakarta,Non-Coffee,Lychee Earl Grey,Cash,2,"Rp 36.000","Rp 72.000","Rp 21.500",4.8
+2026-10-11,Tunjungan Express,Surabaya,Non-Coffee,Lychee Earl Grey,GoPay,1,"Rp 36.000","Rp 36.000","Rp 9.000",4.7
+2026-10-30,Senopati Flagship,Jakarta,Non-Coffee,Matcha Cream Latte,GoPay,2,"Rp 46.000","Rp 92.000","Rp 40.000",4.0
+2026-05-31,Dago Roastery,Bandung,Espresso Coffee,Kopi Susu Aren,Credit Card,3,"Rp 32.000","Rp 96.000","Rp 35.000",4.8
+2026-09-01,Menteng Corner,Jakarta,Retail Beans,Kintamani Natural 250g,QRIS,3,"Rp 125.000","Rp 375.000","Rp 204.500",4.3
+2026-04-03,Dago Roastery,Bandung,Pastry & Bakery,Butter Croissant,QRIS,2,"Rp 34.000","Rp 68.000","Rp 27.000",
+2026-05-05,Canggu Beach House,Bali,Non-Coffee,Lychee Earl Grey,QRIS,3,"Rp 36.000","Rp 108.000","Rp 32.000",4.0
+2026-07-23,Tunjungan Express,Surabaya,Espresso Coffee,Kopi Susu Aren,QRIS,2,"Rp 32.000","Rp 64.000","Rp 21.000",4.8
+2026-08-22,Menteng Corner,Jakarta,Espresso Coffee,Iced Oat Latte,QRIS,3,"Rp 48.000","Rp 144.000","Rp 56.500",4.8
+2026-04-08,Menteng Corner,Jakarta,Retail Beans,Kintamani Natural 250g,QRIS,3,"Rp 125.000","Rp 375.000","Rp 194.000",
+2026-06-18,Dago Roastery,Bandung,Espresso Coffee,Iced Oat Latte,Debit Card,1,"Rp 48.000","Rp 48.000","Rp 19.500",4.4
+2026-04-16,Menteng Corner,Jakarta,Non-Coffee,Matcha Cream Latte,QRIS,3,"Rp 46.000","Rp 138.000","Rp 58.000",4.0
+2026-11-25,Braga Terrace,Bandung,Pastry & Bakery,Cinnamon Roll,Debit Card,4,"Rp 38.000","Rp 152.000","Rp 63.000",4.7
+2026-09-04,Tunjungan Express,Surabaya,Non-Coffee,Lychee Earl Grey,Cash,2,"Rp 36.000","Rp 72.000","Rp 19.500",4.9
+2026-07-19,Canggu Beach House,Bali,Espresso Coffee,Cold Brew Tonic,QRIS,5,"Rp 44.000","Rp 220.000","Rp 74.500",4.1
+2026-06-03,Tunjungan Express,Surabaya,Retail Beans,Gayo Arabica 250g,GoPay,3,"Rp 115.000","Rp 345.000","Rp 188.000",4.3
+2026-07-31,Braga Terrace,Bandung,Retail Beans,Kintamani Natural 250g,Debit Card,1,"Rp 125.000","Rp 125.000","Rp 67.000",4.3
+2026-10-31,Menteng Corner,Jakarta,Pastry & Bakery,Cinnamon Roll,Debit Card,1,"Rp 38.000","Rp 38.000","Rp 15.000",3.9
+2026-05-11,Senopati Flagship,Jakarta,Pastry & Bakery,Butter Croissant,Cash,1,"Rp 34.000","Rp 34.000","Rp 13.500",
+2026-09-08,Dago Roastery,Bandung,Espresso Coffee,Kopi Susu Aren,QRIS,2,"Rp 32.000","Rp 64.000","Rp 20.000",3.9
+2026-07-05,Dago Roastery,Bandung,Espresso Coffee,Kopi Susu Aren,Credit Card,4,"Rp 32.000","Rp 128.000","Rp 45.000",4.0
+2026-04-12,Dago Roastery,Bandung,Non-Coffee,Matcha Cream Latte,Cash,2,"Rp 46.000","Rp 92.000","Rp 36.500",4.5
+2026-04-27,Dago Roastery,Bandung,Pastry & Bakery,Cinnamon Roll,Cash,3,"Rp 38.000","Rp 114.000","Rp 43.000",4.6
+2026-11-08,Braga Terrace,Bandung,Pastry & Bakery,Butter Croissant,QRIS,1,"Rp 34.000","Rp 34.000","Rp 13.000",4.1
+2026-05-10,Dago Roastery,Bandung,Espresso Coffee,Kopi Susu Aren,QRIS,3,"Rp 32.000","Rp 96.000","Rp 31.500",4.7
+2026-08-10,Tunjungan Express,Surabaya,Retail Beans,Gayo Arabica 250g,Debit Card,2,"Rp 115.000","Rp 230.000","Rp 129.000",4.5
+2026-05-01,Canggu Beach House,Bali,Retail Beans,Gayo Arabica 250g,QRIS,4,"Rp 115.000","Rp 460.000","Rp 252.000",4.1
+2026-05-13,Canggu Beach House,Bali,Espresso Coffee,Kopi Susu Aren,GoPay,5,"Rp 32.000","Rp 160.000","Rp 57.500",4.7
+2026-05-04,Canggu Beach House,Bali,Pastry & Bakery,Butter Croissant,QRIS,5,"Rp 34.000","Rp 170.000","Rp 66.000",4.1
+2026-07-12,Braga Terrace,Bandung,Pastry & Bakery,Butter Croissant,GoPay,3,"Rp 34.000","Rp 102.000","Rp 43.500",4.4
+2026-09-16,Menteng Corner,Jakarta,Espresso Coffee,Cold Brew Tonic,GoPay,2,"Rp 44.000","Rp 88.000","Rp 27.000",4.6
+2026-07-22,Tunjungan Express,Surabaya,Pastry & Bakery,Cinnamon Roll,GoPay,4,"Rp 38.000","Rp 152.000","Rp 59.000",4.0
+2026-05-09,Senopati Flagship,Jakarta,Retail Beans,Gayo Arabica 250g,QRIS,4,"Rp 115.000","Rp 460.000","Rp 247.000",5.0
+2026-05-12,Menteng Corner,Jakarta,Espresso Coffee,Iced Oat Latte,Debit Card,2,"Rp 48.000","Rp 96.000","Rp 35.000",3.9
+2026-06-11,Dago Roastery,Bandung,Pastry & Bakery,Cinnamon Roll,Cash,2,"Rp 38.000","Rp 76.000","Rp 29.500",4.4
+2026-07-29,Dago Roastery,Bandung,Pastry & Bakery,Cinnamon Roll,Cash,1,"Rp 38.000","Rp 38.000","Rp 15.000",4.8
+2026-11-06,Canggu Beach House,Bali,Non-Coffee,Lychee Earl Grey,QRIS,1,"Rp 36.000","Rp 36.000","Rp 9.500",4.5
+2026-10-02,Canggu Beach House,Bali,Espresso Coffee,Cold Brew Tonic,QRIS,2,"Rp 44.000","Rp 88.000","Rp 27.000",4.3
+2026-06-13,Tunjungan Express,Surabaya,Non-Coffee,Matcha Cream Latte,Debit Card,1,"Rp 46.000","Rp 46.000","Rp 18.000",4.8
+2026-09-18,Senopati Flagship,Jakarta,Espresso Coffee,Iced Oat Latte,QRIS,6,"Rp 48.000","Rp 288.000","Rp 111.500",4.4
+2026-04-25,Canggu Beach House,Bali,Espresso Coffee,Iced Oat Latte,Credit Card,2,"Rp 48.000","Rp 96.000","Rp 37.000",4.0
+2026-09-14,Senopati Flagship,Jakarta,Retail Beans,Kintamani Natural 250g,Credit Card,5,"Rp 125.000","Rp 625.000","Rp 324.000",4.9
+2026-04-12,Senopati Flagship,Jakarta,Non-Coffee,Matcha Cream Latte,QRIS,5,"Rp 46.000","Rp 230.000","Rp 95.500",4.4
+2026-11-03,Menteng Corner,Jakarta,Non-Coffee,Lychee Earl Grey,Cash,3,"Rp 36.000","Rp 108.000","Rp 29.500",5.0
+2026-06-01,Menteng Corner,Jakarta,Espresso Coffee,Kopi Susu Aren,QRIS,3,"Rp 32.000","Rp 96.000","Rp 34.500",4.9
+2026-05-23,Menteng Corner,Jakarta,Espresso Coffee,Cold Brew Tonic,QRIS,2,"Rp 44.000","Rp 88.000","Rp 27.500",4.4
+2026-10-24,Tunjungan Express,Surabaya,Non-Coffee,Lychee Earl Grey,QRIS,1,"Rp 36.000","Rp 36.000","Rp 10.500",5.0
+2026-05-08,Menteng Corner,Jakarta,Espresso Coffee,Iced Oat Latte,Credit Card,2,"Rp 48.000","Rp 96.000","Rp 37.000",4.3
+2026-07-02,Braga Terrace,Bandung,Retail Beans,Gayo Arabica 250g,QRIS,1,"Rp 115.000","Rp 115.000","Rp 62.000",4.1
+2026-08-02,Menteng Corner,Jakarta,Espresso Coffee,Cold Brew Tonic,QRIS,3,"Rp 44.000","Rp 132.000","Rp 41.500",4.2
+2026-11-12,Dago Roastery,Bandung,Non-Coffee,Lychee Earl Grey,Debit Card,1,"Rp 36.000","Rp 36.000","Rp 11.000",4.6
+2026-07-02,Menteng Corner,Jakarta,Espresso Coffee,Iced Oat Latte,Debit Card,3,"Rp 48.000","Rp 144.000","Rp 55.500",5.0
+2026-07-14,Senopati Flagship,Jakarta,Retail Beans,Kintamani Natural 250g,Credit Card,3,"Rp 125.000","Rp 375.000","Rp 211.000",
+2026-11-08,Tunjungan Express,Surabaya,Retail Beans,Kintamani Natural 250g,Credit Card,2,"Rp 125.000","Rp 250.000","Rp 131.000",
+2026-09-05,Canggu Beach House,Bali,Espresso Coffee,Iced Oat Latte,GoPay,2,"Rp 48.000","Rp 96.000","Rp 38.500",4.3
+2026-09-06,Tunjungan Express,Surabaya,Pastry & Bakery,Cinnamon Roll,QRIS,3,"Rp 38.000","Rp 114.000","Rp 47.000",5.0
+2026-08-05,Senopati Flagship,Jakarta,Pastry & Bakery,Butter Croissant,Debit Card,2,"Rp 34.000","Rp 68.000","Rp 27.000",4.4
+2026-04-11,Dago Roastery,Bandung,Espresso Coffee,Cold Brew Tonic,Debit Card,2,"Rp 44.000","Rp 88.000","Rp 30.000",4.4
+2026-09-13,Braga Terrace,Bandung,Espresso Coffee,Cold Brew Tonic,GoPay,2,"Rp 44.000","Rp 88.000","Rp 26.500",4.3
+2026-10-17,Menteng Corner,Jakarta,Espresso Coffee,Iced Oat Latte,QRIS,4,"Rp 48.000","Rp 192.000","Rp 76.500",4.3
+2026-08-15,Braga Terrace,Bandung,Pastry & Bakery,Butter Croissant,Debit Card,1,"Rp 34.000","Rp 34.000","Rp 14.000",5.0
+2026-10-26,Senopati Flagship,Jakarta,Espresso Coffee,Kopi Susu Aren,QRIS,3,"Rp 32.000","Rp 96.000","Rp 33.000",4.8
+2026-08-17,Dago Roastery,Bandung,Espresso Coffee,Cold Brew Tonic,GoPay,1,"Rp 44.000","Rp 44.000","Rp 14.500",4.5
+2026-09-22,Dago Roastery,Bandung,Non-Coffee,Matcha Cream Latte,Debit Card,2,"Rp 46.000","Rp 92.000","Rp 39.000",
+2026-11-26,Menteng Corner,Jakarta,Espresso Coffee,Iced Oat Latte,GoPay,3,"Rp 48.000","Rp 144.000","Rp 54.000",4.9
+2026-10-19,Dago Roastery,Bandung,Retail Beans,Gayo Arabica 250g,Cash,1,"Rp 115.000","Rp 115.000","Rp 65.000",4.7
+2026-11-19,Canggu Beach House,Bali,Non-Coffee,Matcha Cream Latte,QRIS,2,"Rp 46.000","Rp 92.000","Rp 39.500",4.6
+2026-11-20,Menteng Corner,Jakarta,Espresso Coffee,Iced Oat Latte,Credit Card,2,"Rp 48.000","Rp 96.000","Rp 38.500",4.4
+2026-10-27,Tunjungan Express,Surabaya,Non-Coffee,Lychee Earl Grey,Credit Card,3,"Rp 36.000","Rp 108.000","Rp 31.000",4.5
+2026-05-26,Canggu Beach House,Bali,Pastry & Bakery,Butter Croissant,GoPay,4,"Rp 34.000","Rp 136.000","Rp 54.500",4.4
+2026-04-19,Menteng Corner,Jakarta,Retail Beans,Gayo Arabica 250g,QRIS,4,"Rp 115.000","Rp 460.000","Rp 248.000",4.4
+2026-09-25,Senopati Flagship,Jakarta,Espresso Coffee,Iced Oat Latte,Cash,1,"Rp 48.000","Rp 48.000","Rp 18.500",4.8
+2026-05-21,Dago Roastery,Bandung,Espresso Coffee,Iced Oat Latte,Debit Card,2,"Rp 48.000","Rp 96.000","Rp 37.500",4.3
+2026-10-21,Senopati Flagship,Jakarta,Retail Beans,Gayo Arabica 250g,QRIS,4,"Rp 115.000","Rp 460.000","Rp 259.500",4.2
+2026-05-17,Senopati Flagship,Jakarta,Espresso Coffee,Iced Oat Latte,QRIS,3,"Rp 48.000","Rp 144.000","Rp 54.000",4.1
+2026-04-01,Canggu Beach House,Bali,Espresso Coffee,Iced Oat Latte,QRIS,4,"Rp 48.000","Rp 192.000","Rp 70.500",4.1
+2026-09-23,Canggu Beach House,Bali,Espresso Coffee,Iced Oat Latte,Debit Card,6,"Rp 48.000","Rp 288.000","Rp 109.500",4.4
+2026-10-16,Menteng Corner,Jakarta,Retail Beans,Kintamani Natural 250g,Cash,4,"Rp 125.000","Rp 500.000","Rp 276.000",4.5
+2026-10-30,Senopati Flagship,Jakarta,Non-Coffee,Matcha Cream Latte,GoPay,2,"Rp 46.000","Rp 92.000","Rp 37.500",4.3
+2026-09-27,Menteng Corner,Jakarta,Espresso Coffee,Iced Oat Latte,Debit Card,4,"Rp 48.000","Rp 192.000","Rp 71.500",
+2026-09-23,Senopati Flagship,Jakarta,Pastry & Bakery,Butter Croissant,Credit Card,2,"Rp 34.000","Rp 68.000","Rp 28.500",4.7
+2026-09-27,Menteng Corner,Jakarta,Pastry & Bakery,Butter Croissant,Debit Card,4,"Rp 34.000","Rp 136.000","Rp 54.500",4.7
+2026-05-17,Braga Terrace,Bandung,Non-Coffee,Lychee Earl Grey,Debit Card,2,"Rp 36.000","Rp 72.000","Rp 20.000",4.8
+2026-05-30,Menteng Corner,Jakarta,Pastry & Bakery,Butter Croissant,Cash,2,"Rp 34.000","Rp 68.000","Rp 27.000",3.9
+2026-09-15,Menteng Corner,Jakarta,Pastry & Bakery,Cinnamon Roll,QRIS,5,"Rp 38.000","Rp 190.000","Rp 75.500",4.2
+2026-05-12,Canggu Beach House,Bali,Espresso Coffee,Kopi Susu Aren,QRIS,4,"Rp 32.000","Rp 128.000","Rp 46.000",4.6
+2026-06-23,Menteng Corner,Jakarta,Retail Beans,Kintamani Natural 250g,GoPay,1,"Rp 125.000","Rp 125.000","Rp 68.500",4.7
+2026-08-22,Senopati Flagship,Jakarta,Espresso Coffee,Kopi Susu Aren,Cash,2,"Rp 32.000","Rp 64.000","Rp 22.000",4.8
+2026-09-01,Menteng Corner,Jakarta,Retail Beans,Kintamani Natural 250g,QRIS,3,"Rp 125.000","Rp 375.000","Rp 204.000",3.9
+2026-04-01,Dago Roastery,Bandung,Non-Coffee,Matcha Cream Latte,Debit Card,1,"Rp 46.000","Rp 46.000","Rp 20.000",4.3
+2026-07-10,Canggu Beach House,Bali,Non-Coffee,Matcha Cream Latte,QRIS,5,"Rp 46.000","Rp 230.000","Rp 99.500",5.0
+2026-09-10,Braga Terrace,Bandung,Retail Beans,Kintamani Natural 250g,Debit Card,3,"Rp 125.000","Rp 375.000","Rp 210.000",4.3
+2026-05-18,Dago Roastery,Bandung,Pastry & Bakery,Cinnamon Roll,QRIS,2,"Rp 38.000","Rp 76.000","Rp 29.000",4.2

@@ -1,0 +1,301 @@
+Booking ID,Check-in Date,Area,Property Type,Guest Nationality,Booking Channel,Nights,Guests,ADR (IDR),Total Booking Value (IDR),Occupancy Status,Review Score
+BAL-5001,2026-08-09,Canggu,Pool Suite,Australia,Booking.com,4,2,"Rp 3.663.500","Rp 14.654.000",Confirmed,4.5
+BAL-5002,2026-06-19,Seminyak,Private Villa,Indonesia,Booking.com,5,5,"Rp 4.010.000","Rp 20.050.000",Confirmed,4.5
+BAL-5003,2026-03-11,Ubud,Eco Lodge,Singapore,Airbnb,3,2,"Rp 1.665.500","Rp 4.996.000",Confirmed,4.9
+BAL-5004,2026-06-13,Uluwatu,Pool Suite,Singapore,Booking.com,1,4,"Rp 3.337.000","Rp 3.337.000",Checked Out,4.9
+BAL-5005,2026-02-21,Seminyak,Boutique Resort,Australia,Agoda,2,2,"Rp 3.107.000","Rp 6.213.500",Confirmed,4.1
+BAL-5006,2026-10-17,Seminyak,Private Villa,United States,Airbnb,2,5,"Rp 4.184.000","Rp 8.368.000",Checked Out,4.1
+BAL-5007,2026-05-28,Canggu,Boutique Resort,Germany,Travel Agent,3,4,"Rp 2.850.000","Rp 8.549.500",Checked Out,4.7
+BAL-5008,2026-07-25,Sanur,Eco Lodge,Singapore,Airbnb,2,3,"Rp 1.525.000","Rp 3.050.500",Checked Out,4.3
+BAL-5009,2026-11-07,Sanur,Pool Suite,South Korea,Travel Agent,2,4,"Rp 1.803.000","Rp 3.606.000",Checked Out,4.5
+BAL-5010,2026-03-02,Canggu,Boutique Resort,Australia,Airbnb,6,2,"Rp 2.653.500","Rp 15.920.000",Confirmed,4.5
+BAL-5011,2026-11-12,Ubud,Private Villa,South Korea,Direct Website,1,3,"Rp 3.138.000","Rp 3.138.000",Checked Out,4.7
+BAL-5012,2026-11-21,Uluwatu,Boutique Resort,United States,Airbnb,3,4,"Rp 3.699.000","Rp 11.097.000",Checked Out,4.5
+BAL-5013,2026-10-25,Seminyak,Private Villa,United States,Travel Agent,5,3,"Rp 3.507.000","Rp 17.536.000",Checked Out,4.6
+BAL-5014,2026-05-12,Seminyak,Pool Suite,South Korea,Airbnb,5,4,"Rp 3.193.500","Rp 0",Cancelled,
+BAL-5015,2026-03-18,Sanur,Pool Suite,United Kingdom,Booking.com,5,2,"Rp 1.693.000","Rp 8.465.000",In-House,
+BAL-5016,2026-06-19,Sanur,Boutique Resort,Australia,Airbnb,5,2,"Rp 1.811.000","Rp 9.055.500",Checked Out,4.5
+BAL-5017,2026-02-28,Sanur,Boutique Resort,Australia,Agoda,4,3,"Rp 1.555.000","Rp 6.220.500",Checked Out,4.5
+BAL-5018,2026-11-05,Nusa Dua,Eco Lodge,Indonesia,Travel Agent,2,2,"Rp 2.272.500","Rp 4.545.000",In-House,
+BAL-5019,2026-11-20,Uluwatu,Eco Lodge,United Kingdom,Agoda,3,3,"Rp 2.597.500","Rp 7.792.000",Checked Out,4.8
+BAL-5020,2026-10-07,Sanur,Boutique Resort,Indonesia,Agoda,1,2,"Rp 1.473.000","Rp 0",Cancelled,
+BAL-5021,2026-09-17,Seminyak,Pool Suite,Germany,Direct Website,2,2,"Rp 2.759.000","Rp 5.518.500",Confirmed,4.2
+BAL-5022,2026-02-28,Uluwatu,Pool Suite,France,Travel Agent,6,4,"Rp 3.443.500","Rp 20.661.500",Checked Out,4.7
+BAL-5023,2026-08-19,Uluwatu,Private Villa,South Korea,Travel Agent,5,3,"Rp 5.923.000","Rp 29.615.000",Checked Out,4.2
+BAL-5024,2026-11-17,Ubud,Eco Lodge,Germany,Booking.com,3,2,"Rp 1.692.000","Rp 5.076.000",Confirmed,4.5
+BAL-5025,2026-09-19,Sanur,Boutique Resort,Indonesia,Agoda,1,2,"Rp 1.678.000","Rp 1.678.000",Checked Out,
+BAL-5026,2026-05-22,Nusa Dua,Pool Suite,Indonesia,Agoda,7,4,"Rp 3.479.000","Rp 24.352.000",Checked Out,4.3
+BAL-5027,2026-06-19,Sanur,Eco Lodge,Australia,Direct Website,4,2,"Rp 1.360.000","Rp 5.439.500",Confirmed,4.3
+BAL-5028,2026-06-05,Canggu,Eco Lodge,Indonesia,Agoda,2,2,"Rp 2.235.500","Rp 4.470.500",In-House,4.8
+BAL-5029,2026-07-07,Uluwatu,Pool Suite,Indonesia,Direct Website,5,3,"Rp 5.280.000","Rp 26.400.500",In-House,4.1
+BAL-5030,2026-07-30,Canggu,Private Villa,South Korea,Booking.com,3,5,"Rp 4.124.000","Rp 12.372.500",Confirmed,4.4
+BAL-5031,2026-07-08,Uluwatu,Boutique Resort,Indonesia,Travel Agent,5,3,"Rp 4.208.500","Rp 21.041.500",Checked Out,4.4
+BAL-5032,2026-04-17,Sanur,Pool Suite,Australia,Booking.com,2,4,"Rp 1.921.000","Rp 3.842.000",In-House,4.8
+BAL-5033,2026-07-31,Ubud,Pool Suite,France,Agoda,5,2,"Rp 3.282.500","Rp 16.412.500",Confirmed,4.3
+BAL-5034,2026-03-05,Ubud,Private Villa,Germany,Direct Website,5,2,"Rp 2.873.500","Rp 0",Cancelled,
+BAL-5035,2026-03-09,Canggu,Eco Lodge,Indonesia,Direct Website,6,4,"Rp 1.911.000","Rp 11.466.500",Confirmed,
+BAL-5036,2026-03-16,Nusa Dua,Boutique Resort,Indonesia,Booking.com,3,3,"Rp 3.057.500","Rp 9.173.000",In-House,4.3
+BAL-5037,2026-11-18,Nusa Dua,Eco Lodge,United Kingdom,Airbnb,5,4,"Rp 2.649.500","Rp 0",Cancelled,
+BAL-5038,2026-05-30,Uluwatu,Boutique Resort,Indonesia,Travel Agent,3,3,"Rp 3.216.000","Rp 9.648.000",Confirmed,4.9
+BAL-5039,2026-04-11,Nusa Dua,Pool Suite,Singapore,Direct Website,4,4,"Rp 3.524.000","Rp 14.096.500",Checked Out,4.8
+BAL-5040,2026-06-12,Nusa Dua,Pool Suite,Indonesia,Travel Agent,4,3,"Rp 3.410.000","Rp 13.639.500",Confirmed,4.7
+BAL-5041,2026-03-31,Nusa Dua,Pool Suite,South Korea,Travel Agent,5,4,"Rp 3.338.500","Rp 16.691.500",In-House,4.1
+BAL-5042,2026-03-14,Nusa Dua,Private Villa,United Kingdom,Travel Agent,6,5,"Rp 4.401.500","Rp 26.409.500",Checked Out,4.3
+BAL-5043,2026-10-03,Ubud,Boutique Resort,United States,Booking.com,5,2,"Rp 2.426.500","Rp 12.133.500",Checked Out,4.5
+BAL-5044,2026-03-12,Ubud,Pool Suite,Japan,Booking.com,2,2,"Rp 2.481.500","Rp 4.963.000",Checked Out,4.7
+BAL-5045,2026-03-10,Seminyak,Private Villa,South Korea,Agoda,1,4,"Rp 4.394.000","Rp 0",Cancelled,
+BAL-5046,2026-04-05,Ubud,Private Villa,Japan,Travel Agent,4,3,"Rp 2.710.500","Rp 10.841.500",Confirmed,4.5
+BAL-5047,2026-03-30,Sanur,Pool Suite,United Kingdom,Booking.com,2,2,"Rp 1.799.000","Rp 3.598.500",In-House,4.4
+BAL-5048,2026-11-18,Nusa Dua,Boutique Resort,Australia,Airbnb,2,4,"Rp 3.515.000","Rp 7.030.500",In-House,4.4
+BAL-5049,2026-08-11,Seminyak,Private Villa,Indonesia,Travel Agent,2,5,"Rp 5.002.500","Rp 10.004.500",In-House,4.9
+BAL-5050,2026-02-19,Uluwatu,Eco Lodge,Singapore,Booking.com,2,2,"Rp 2.721.500","Rp 0",Cancelled,
+BAL-5051,2026-08-12,Ubud,Boutique Resort,Australia,Direct Website,3,3,"Rp 3.183.500","Rp 9.551.000",Checked Out,4.0
+BAL-5052,2026-04-02,Uluwatu,Private Villa,Indonesia,Agoda,3,3,"Rp 5.097.500","Rp 15.292.000",Checked Out,4.3
+BAL-5053,2026-04-28,Nusa Dua,Boutique Resort,France,Travel Agent,3,4,"Rp 3.116.000","Rp 9.348.000",Confirmed,4.9
+BAL-5054,2026-02-17,Ubud,Private Villa,France,Travel Agent,2,2,"Rp 2.688.000","Rp 5.375.500",Confirmed,4.7
+BAL-5055,2026-05-04,Uluwatu,Pool Suite,Japan,Agoda,7,4,"Rp 3.314.500","Rp 0",Cancelled,
+BAL-5056,2026-02-27,Canggu,Eco Lodge,France,Travel Agent,1,3,"Rp 2.242.000","Rp 2.242.000",Confirmed,4.2
+BAL-5057,2026-10-10,Nusa Dua,Boutique Resort,United Kingdom,Agoda,4,4,"Rp 2.892.500","Rp 11.571.000",In-House,4.6
+BAL-5058,2026-08-22,Uluwatu,Eco Lodge,Australia,Booking.com,1,4,"Rp 3.770.000","Rp 3.770.000",Confirmed,4.9
+BAL-5059,2026-03-22,Ubud,Private Villa,Australia,Airbnb,4,5,"Rp 3.286.000","Rp 13.144.500",Checked Out,4.3
+BAL-5060,2026-06-13,Ubud,Private Villa,Australia,Airbnb,2,4,"Rp 2.806.000","Rp 0",Cancelled,
+BAL-5061,2026-07-25,Uluwatu,Pool Suite,Australia,Agoda,4,2,"Rp 5.253.000","Rp 21.012.000",Checked Out,4.9
+BAL-5062,2026-04-18,Sanur,Pool Suite,United Kingdom,Direct Website,6,4,"Rp 1.839.500","Rp 11.037.500",Checked Out,4.1
+BAL-5063,2026-10-20,Nusa Dua,Pool Suite,South Korea,Travel Agent,6,4,"Rp 3.035.500","Rp 0",Cancelled,
+BAL-5064,2026-07-02,Seminyak,Private Villa,United Kingdom,Agoda,3,2,"Rp 5.360.500","Rp 0",Cancelled,
+BAL-5065,2026-07-22,Seminyak,Pool Suite,Indonesia,Direct Website,6,2,"Rp 3.822.000","Rp 22.931.000",In-House,4.1
+BAL-5066,2026-04-14,Ubud,Pool Suite,Singapore,Agoda,2,4,"Rp 2.449.500","Rp 4.898.500",In-House,4.1
+BAL-5067,2026-05-13,Nusa Dua,Pool Suite,Australia,Direct Website,2,4,"Rp 3.265.000","Rp 0",Cancelled,
+BAL-5068,2026-04-12,Uluwatu,Boutique Resort,Australia,Agoda,7,4,"Rp 3.533.500","Rp 24.733.000",In-House,4.9
+BAL-5069,2026-08-01,Uluwatu,Eco Lodge,France,Agoda,6,2,"Rp 3.192.000","Rp 19.151.000",Checked Out,5.0
+BAL-5070,2026-05-24,Nusa Dua,Eco Lodge,Australia,Direct Website,5,2,"Rp 2.354.000","Rp 11.771.000",In-House,4.1
+BAL-5071,2026-07-22,Sanur,Private Villa,Australia,Travel Agent,5,5,"Rp 2.862.500","Rp 14.311.500",Confirmed,5.0
+BAL-5072,2026-04-08,Nusa Dua,Boutique Resort,United Kingdom,Airbnb,5,2,"Rp 3.129.500","Rp 15.646.500",In-House,4.1
+BAL-5073,2026-09-25,Sanur,Pool Suite,United Kingdom,Direct Website,6,2,"Rp 1.646.000","Rp 9.875.000",Checked Out,4.0
+BAL-5074,2026-04-11,Canggu,Pool Suite,South Korea,Airbnb,3,4,"Rp 2.696.000","Rp 8.088.500",Checked Out,4.5
+BAL-5075,2026-04-15,Canggu,Boutique Resort,Germany,Travel Agent,4,3,"Rp 2.464.500","Rp 9.857.500",In-House,4.5
+BAL-5076,2026-04-20,Nusa Dua,Pool Suite,United States,Airbnb,1,4,"Rp 3.232.000","Rp 3.232.000",In-House,4.2
+BAL-5077,2026-09-29,Canggu,Eco Lodge,United States,Booking.com,2,4,"Rp 1.939.000","Rp 3.878.000",Confirmed,4.5
+BAL-5078,2026-03-19,Uluwatu,Private Villa,United States,Agoda,5,6,"Rp 4.703.000","Rp 23.516.000",Checked Out,4.5
+BAL-5079,2026-03-31,Uluwatu,Boutique Resort,United Kingdom,Travel Agent,6,4,"Rp 3.265.000","Rp 19.590.000",Confirmed,4.7
+BAL-5080,2026-02-05,Uluwatu,Boutique Resort,Germany,Travel Agent,2,4,"Rp 3.609.500","Rp 7.219.500",Confirmed,4.2
+BAL-5081,2026-06-02,Sanur,Private Villa,Australia,Agoda,3,2,"Rp 1.984.500","Rp 5.953.000",Confirmed,4.9
+BAL-5082,2026-11-02,Canggu,Eco Lodge,Japan,Travel Agent,6,2,"Rp 2.019.000","Rp 12.113.000",In-House,
+BAL-5083,2026-06-06,Sanur,Eco Lodge,Singapore,Travel Agent,2,4,"Rp 1.300.500","Rp 2.600.500",Checked Out,
+BAL-5084,2026-08-03,Ubud,Private Villa,Australia,Booking.com,3,4,"Rp 4.070.000","Rp 12.210.000",Confirmed,4.4
+BAL-5085,2026-07-24,Ubud,Pool Suite,Japan,Agoda,4,3,"Rp 3.288.000","Rp 13.152.000",Confirmed,4.2
+BAL-5086,2026-05-09,Nusa Dua,Boutique Resort,United Kingdom,Airbnb,1,3,"Rp 3.038.000","Rp 3.038.000",Checked Out,4.9
+BAL-5087,2026-04-02,Ubud,Private Villa,United States,Agoda,4,3,"Rp 3.336.000","Rp 13.344.500",Checked Out,4.2
+BAL-5088,2026-04-15,Ubud,Boutique Resort,Indonesia,Agoda,4,2,"Rp 2.354.500","Rp 9.418.500",Checked Out,4.2
+BAL-5089,2026-07-28,Ubud,Boutique Resort,Indonesia,Travel Agent,7,4,"Rp 2.689.500","Rp 18.828.000",Checked Out,4.7
+BAL-5090,2026-04-24,Nusa Dua,Eco Lodge,United States,Airbnb,4,4,"Rp 2.379.500","Rp 9.517.000",Confirmed,4.1
+BAL-5091,2026-05-27,Sanur,Private Villa,Indonesia,Direct Website,2,3,"Rp 2.275.500","Rp 4.551.000",Checked Out,4.9
+BAL-5092,2026-09-09,Nusa Dua,Pool Suite,Australia,Travel Agent,3,4,"Rp 3.560.000","Rp 10.680.500",Checked Out,4.6
+BAL-5093,2026-06-15,Ubud,Pool Suite,France,Direct Website,4,2,"Rp 2.246.500","Rp 8.986.500",Checked Out,4.9
+BAL-5094,2026-11-16,Sanur,Eco Lodge,Australia,Booking.com,7,3,"Rp 1.203.000","Rp 8.420.000",Checked Out,4.5
+BAL-5095,2026-07-13,Canggu,Boutique Resort,Japan,Airbnb,2,4,"Rp 3.747.000","Rp 7.494.000",Confirmed,
+BAL-5096,2026-07-09,Uluwatu,Eco Lodge,United States,Direct Website,2,3,"Rp 3.390.000","Rp 6.779.500",Checked Out,
+BAL-5097,2026-10-28,Uluwatu,Eco Lodge,South Korea,Booking.com,4,2,"Rp 3.035.000","Rp 12.140.500",Checked Out,4.9
+BAL-5098,2026-05-10,Canggu,Private Villa,Australia,Direct Website,6,6,"Rp 3.503.500","Rp 21.020.500",Confirmed,4.5
+BAL-5099,2026-05-26,Ubud,Private Villa,South Korea,Airbnb,4,6,"Rp 2.806.500","Rp 11.227.000",Confirmed,4.5
+BAL-5100,2026-05-27,Nusa Dua,Boutique Resort,Indonesia,Airbnb,3,3,"Rp 3.474.500","Rp 10.424.000",Confirmed,4.3
+BAL-5101,2026-07-18,Sanur,Private Villa,South Korea,Travel Agent,3,2,"Rp 2.953.500","Rp 8.861.000",Checked Out,4.4
+BAL-5102,2026-11-04,Uluwatu,Boutique Resort,Australia,Travel Agent,4,4,"Rp 3.808.000","Rp 15.232.500",Confirmed,4.6
+BAL-5103,2026-02-26,Ubud,Eco Lodge,Indonesia,Agoda,6,2,"Rp 1.831.000","Rp 10.986.000",In-House,4.1
+BAL-5104,2026-09-20,Ubud,Pool Suite,Japan,Travel Agent,6,3,"Rp 2.367.000","Rp 14.202.000",Checked Out,4.8
+BAL-5105,2026-02-26,Ubud,Pool Suite,Japan,Travel Agent,2,3,"Rp 2.061.000","Rp 4.122.000",Checked Out,4.1
+BAL-5106,2026-08-14,Ubud,Pool Suite,South Korea,Agoda,4,2,"Rp 3.037.500","Rp 12.150.500",In-House,4.0
+BAL-5107,2026-11-02,Uluwatu,Eco Lodge,France,Travel Agent,3,4,"Rp 2.808.000","Rp 0",Cancelled,
+BAL-5108,2026-09-06,Canggu,Boutique Resort,Australia,Travel Agent,3,4,"Rp 2.546.500","Rp 7.639.500",Confirmed,4.4
+BAL-5109,2026-08-24,Ubud,Pool Suite,France,Direct Website,5,2,"Rp 3.179.500","Rp 15.896.500",Confirmed,4.7
+BAL-5110,2026-06-18,Seminyak,Boutique Resort,Australia,Travel Agent,2,3,"Rp 2.815.500","Rp 5.631.500",In-House,4.8
+BAL-5111,2026-02-28,Ubud,Eco Lodge,Australia,Booking.com,1,3,"Rp 1.643.000","Rp 1.643.000",Checked Out,5.0
+BAL-5112,2026-10-27,Ubud,Pool Suite,United States,Agoda,2,3,"Rp 2.323.000","Rp 4.646.000",Checked Out,4.6
+BAL-5113,2026-10-18,Sanur,Eco Lodge,France,Booking.com,3,3,"Rp 1.399.000","Rp 4.197.000",Checked Out,4.5
+BAL-5114,2026-06-20,Canggu,Boutique Resort,Singapore,Booking.com,3,3,"Rp 2.449.000","Rp 0",Cancelled,
+BAL-5115,2026-07-12,Nusa Dua,Boutique Resort,France,Agoda,4,4,"Rp 3.712.500","Rp 14.851.000",Checked Out,4.8
+BAL-5116,2026-09-23,Nusa Dua,Pool Suite,Indonesia,Agoda,2,2,"Rp 3.603.500","Rp 7.207.500",Confirmed,4.6
+BAL-5117,2026-02-27,Ubud,Private Villa,Japan,Airbnb,6,6,"Rp 2.771.000","Rp 16.625.000",In-House,4.5
+BAL-5118,2026-06-07,Seminyak,Boutique Resort,Germany,Booking.com,5,4,"Rp 2.948.500","Rp 14.743.000",Confirmed,4.2
+BAL-5119,2026-02-19,Sanur,Eco Lodge,Singapore,Travel Agent,2,2,"Rp 1.168.000","Rp 2.336.000",In-House,4.6
+BAL-5120,2026-10-15,Sanur,Boutique Resort,Japan,Direct Website,3,2,"Rp 1.469.000","Rp 4.407.500",Checked Out,4.7
+BAL-5121,2026-09-26,Uluwatu,Private Villa,Germany,Travel Agent,3,3,"Rp 4.292.500","Rp 0",Cancelled,
+BAL-5122,2026-10-30,Ubud,Private Villa,South Korea,Direct Website,5,2,"Rp 3.372.000","Rp 16.860.500",Confirmed,4.6
+BAL-5123,2026-11-10,Ubud,Eco Lodge,South Korea,Agoda,2,4,"Rp 1.578.500","Rp 3.157.000",Confirmed,4.9
+BAL-5124,2026-05-26,Seminyak,Private Villa,United States,Agoda,6,5,"Rp 4.217.000","Rp 0",Cancelled,
+BAL-5125,2026-03-05,Sanur,Boutique Resort,United Kingdom,Direct Website,4,4,"Rp 1.622.000","Rp 0",Cancelled,
+BAL-5126,2026-09-09,Canggu,Eco Lodge,United Kingdom,Airbnb,5,3,"Rp 1.862.500","Rp 9.312.000",Checked Out,4.0
+BAL-5127,2026-03-31,Seminyak,Eco Lodge,France,Airbnb,5,4,"Rp 2.173.000","Rp 10.864.500",In-House,4.6
+BAL-5128,2026-03-20,Uluwatu,Boutique Resort,United Kingdom,Travel Agent,2,4,"Rp 3.395.000","Rp 6.789.500",Confirmed,4.8
+BAL-5129,2026-04-06,Seminyak,Pool Suite,United States,Agoda,1,2,"Rp 3.146.000","Rp 3.146.000",Confirmed,4.5
+BAL-5130,2026-02-19,Sanur,Pool Suite,Indonesia,Airbnb,5,2,"Rp 1.549.500","Rp 7.748.500",Checked Out,4.5
+BAL-5131,2026-11-20,Uluwatu,Pool Suite,Singapore,Travel Agent,5,4,"Rp 4.003.500","Rp 20.016.500",Checked Out,4.3
+BAL-5132,2026-06-03,Seminyak,Private Villa,Australia,Agoda,3,4,"Rp 4.221.500","Rp 12.664.500",Checked Out,4.0
+BAL-5133,2026-09-21,Nusa Dua,Eco Lodge,South Korea,Agoda,3,3,"Rp 2.236.000","Rp 6.708.000",In-House,4.6
+BAL-5134,2026-02-26,Canggu,Private Villa,United Kingdom,Direct Website,2,3,"Rp 4.011.000","Rp 8.022.500",Confirmed,4.8
+BAL-5135,2026-08-08,Uluwatu,Private Villa,Australia,Airbnb,4,6,"Rp 6.724.500","Rp 26.897.500",Confirmed,4.3
+BAL-5136,2026-10-31,Seminyak,Private Villa,Australia,Booking.com,4,4,"Rp 3.995.000","Rp 15.981.000",Confirmed,4.8
+BAL-5137,2026-11-14,Canggu,Private Villa,Indonesia,Direct Website,2,5,"Rp 3.691.500","Rp 7.383.000",Checked Out,4.7
+BAL-5138,2026-09-27,Canggu,Boutique Resort,France,Travel Agent,6,4,"Rp 2.625.500","Rp 15.752.000",Confirmed,4.6
+BAL-5139,2026-07-01,Nusa Dua,Pool Suite,Indonesia,Booking.com,6,2,"Rp 3.915.500","Rp 23.493.500",Checked Out,5.0
+BAL-5140,2026-04-13,Seminyak,Private Villa,Indonesia,Booking.com,5,6,"Rp 3.520.500","Rp 0",Cancelled,
+BAL-5141,2026-02-27,Canggu,Boutique Resort,Australia,Booking.com,7,3,"Rp 2.580.500","Rp 18.062.000",Checked Out,4.6
+BAL-5142,2026-03-15,Uluwatu,Private Villa,Singapore,Agoda,6,4,"Rp 4.879.500","Rp 29.278.000",Confirmed,5.0
+BAL-5143,2026-02-05,Sanur,Eco Lodge,United Kingdom,Travel Agent,2,2,"Rp 1.258.000","Rp 2.516.500",Checked Out,
+BAL-5144,2026-08-29,Ubud,Eco Lodge,United Kingdom,Agoda,6,4,"Rp 2.122.500","Rp 12.735.500",Checked Out,4.8
+BAL-5145,2026-06-25,Uluwatu,Private Villa,United States,Agoda,6,2,"Rp 4.257.000","Rp 0",Cancelled,
+BAL-5146,2026-07-20,Canggu,Private Villa,Japan,Agoda,2,2,"Rp 4.471.500","Rp 8.943.500",Confirmed,4.1
+BAL-5147,2026-02-03,Seminyak,Boutique Resort,United States,Airbnb,2,3,"Rp 3.213.500","Rp 6.426.500",Checked Out,
+BAL-5148,2026-07-04,Ubud,Boutique Resort,Indonesia,Airbnb,3,3,"Rp 2.758.500","Rp 8.275.000",Confirmed,4.3
+BAL-5149,2026-04-10,Canggu,Boutique Resort,Australia,Travel Agent,2,3,"Rp 2.712.500","Rp 5.425.500",Checked Out,4.8
+BAL-5150,2026-10-10,Seminyak,Private Villa,United States,Travel Agent,5,5,"Rp 3.555.000","Rp 17.775.000",Checked Out,4.5
+BAL-5151,2026-04-01,Uluwatu,Eco Lodge,Japan,Travel Agent,1,3,"Rp 2.881.000","Rp 2.881.000",Checked Out,4.3
+BAL-5152,2026-02-28,Seminyak,Private Villa,South Korea,Travel Agent,4,4,"Rp 4.282.500","Rp 17.130.000",Checked Out,4.8
+BAL-5153,2026-04-04,Ubud,Boutique Resort,Japan,Booking.com,3,4,"Rp 2.389.000","Rp 7.167.500",Confirmed,5.0
+BAL-5154,2026-02-27,Sanur,Pool Suite,Japan,Agoda,5,3,"Rp 1.655.500","Rp 8.277.500",Confirmed,
+BAL-5155,2026-05-29,Uluwatu,Pool Suite,France,Travel Agent,6,4,"Rp 3.442.500","Rp 20.656.000",In-House,4.5
+BAL-5156,2026-06-23,Sanur,Pool Suite,France,Agoda,2,2,"Rp 1.916.000","Rp 3.832.000",In-House,4.1
+BAL-5157,2026-03-26,Nusa Dua,Private Villa,Indonesia,Airbnb,2,4,"Rp 4.176.500","Rp 8.353.000",Confirmed,4.7
+BAL-5158,2026-06-19,Seminyak,Pool Suite,Australia,Travel Agent,7,2,"Rp 2.921.000","Rp 20.447.000",Confirmed,4.1
+BAL-5159,2026-09-13,Uluwatu,Private Villa,United States,Travel Agent,2,4,"Rp 5.302.000","Rp 10.604.000",Confirmed,4.2
+BAL-5160,2026-04-27,Uluwatu,Boutique Resort,France,Agoda,4,4,"Rp 3.824.000","Rp 15.296.500",Checked Out,4.0
+BAL-5161,2026-03-01,Seminyak,Eco Lodge,United Kingdom,Airbnb,5,2,"Rp 2.425.500","Rp 12.126.500",Checked Out,4.9
+BAL-5162,2026-03-02,Uluwatu,Private Villa,Australia,Agoda,4,6,"Rp 4.956.000","Rp 0",Cancelled,
+BAL-5163,2026-06-11,Seminyak,Eco Lodge,South Korea,Agoda,4,2,"Rp 2.277.500","Rp 9.110.000",Confirmed,4.9
+BAL-5164,2026-11-27,Nusa Dua,Private Villa,Germany,Agoda,2,6,"Rp 3.887.500","Rp 7.774.500",Checked Out,4.8
+BAL-5165,2026-02-02,Ubud,Pool Suite,Singapore,Agoda,4,2,"Rp 2.299.500","Rp 0",Cancelled,
+BAL-5166,2026-03-18,Nusa Dua,Eco Lodge,United Kingdom,Direct Website,3,4,"Rp 2.255.000","Rp 6.765.000",Confirmed,4.8
+BAL-5167,2026-08-19,Uluwatu,Pool Suite,United Kingdom,Travel Agent,7,3,"Rp 4.714.500","Rp 33.001.000",Checked Out,4.7
+BAL-5168,2026-09-22,Sanur,Boutique Resort,Singapore,Airbnb,6,2,"Rp 1.666.500","Rp 9.999.500",Checked Out,4.3
+BAL-5169,2026-04-10,Seminyak,Private Villa,Indonesia,Airbnb,3,6,"Rp 3.737.000","Rp 11.210.500",Confirmed,4.6
+BAL-5170,2026-05-25,Nusa Dua,Private Villa,Indonesia,Agoda,7,5,"Rp 4.309.500","Rp 0",Cancelled,
+BAL-5171,2026-08-02,Seminyak,Private Villa,Indonesia,Travel Agent,6,6,"Rp 4.863.000","Rp 29.177.000",Checked Out,4.1
+BAL-5172,2026-07-09,Uluwatu,Boutique Resort,Australia,Booking.com,5,2,"Rp 4.505.500","Rp 0",Cancelled,
+BAL-5173,2026-06-26,Nusa Dua,Private Villa,United States,Agoda,1,6,"Rp 4.510.000","Rp 4.510.000",Checked Out,4.5
+BAL-5174,2026-05-14,Canggu,Boutique Resort,United States,Travel Agent,4,2,"Rp 2.588.000","Rp 10.352.500",Confirmed,4.5
+BAL-5175,2026-05-22,Nusa Dua,Pool Suite,Australia,Direct Website,1,3,"Rp 3.361.000","Rp 3.361.000",Confirmed,4.3
+BAL-5176,2026-11-17,Canggu,Private Villa,South Korea,Booking.com,3,2,"Rp 3.509.000","Rp 10.527.500",In-House,4.8
+BAL-5177,2026-06-03,Canggu,Boutique Resort,Singapore,Agoda,4,3,"Rp 2.948.000","Rp 11.792.500",In-House,4.4
+BAL-5178,2026-11-17,Nusa Dua,Boutique Resort,Australia,Airbnb,6,4,"Rp 3.122.000","Rp 0",Cancelled,
+BAL-5179,2026-07-05,Ubud,Boutique Resort,United Kingdom,Agoda,7,2,"Rp 2.630.500","Rp 18.414.000",In-House,4.0
+BAL-5180,2026-07-31,Nusa Dua,Pool Suite,South Korea,Direct Website,2,2,"Rp 3.930.500","Rp 7.861.000",In-House,4.0
+BAL-5181,2026-02-08,Seminyak,Eco Lodge,United States,Agoda,2,2,"Rp 2.377.000","Rp 4.754.000",Checked Out,4.3
+BAL-5182,2026-08-08,Ubud,Boutique Resort,Japan,Agoda,2,2,"Rp 2.950.500","Rp 5.900.500",Confirmed,4.1
+BAL-5183,2026-05-10,Seminyak,Boutique Resort,Indonesia,Direct Website,6,2,"Rp 2.758.000","Rp 16.549.000",Confirmed,4.9
+BAL-5184,2026-10-08,Sanur,Boutique Resort,United States,Direct Website,5,3,"Rp 1.671.000","Rp 0",Cancelled,
+BAL-5185,2026-02-04,Nusa Dua,Private Villa,Singapore,Agoda,5,2,"Rp 4.116.000","Rp 20.579.500",Confirmed,4.7
+BAL-5186,2026-05-29,Seminyak,Boutique Resort,Germany,Booking.com,1,3,"Rp 3.124.500","Rp 3.124.500",Confirmed,4.3
+BAL-5187,2026-02-05,Canggu,Pool Suite,United States,Booking.com,3,4,"Rp 2.830.000","Rp 8.490.000",Confirmed,4.2
+BAL-5188,2026-09-17,Seminyak,Private Villa,Germany,Direct Website,1,3,"Rp 3.499.000","Rp 0",Cancelled,
+BAL-5189,2026-10-09,Nusa Dua,Private Villa,Indonesia,Agoda,3,2,"Rp 3.842.500","Rp 11.527.000",Checked Out,4.7
+BAL-5190,2026-06-17,Seminyak,Boutique Resort,South Korea,Direct Website,4,3,"Rp 3.020.000","Rp 12.079.500",In-House,4.8
+BAL-5191,2026-03-06,Seminyak,Eco Lodge,United Kingdom,Airbnb,3,2,"Rp 2.397.500","Rp 7.192.000",Checked Out,4.2
+BAL-5192,2026-02-23,Canggu,Private Villa,South Korea,Travel Agent,3,2,"Rp 3.346.500","Rp 10.039.000",Checked Out,4.3
+BAL-5193,2026-04-20,Canggu,Eco Lodge,United Kingdom,Agoda,7,2,"Rp 2.349.000","Rp 16.441.500",Checked Out,4.4
+BAL-5194,2026-08-21,Canggu,Pool Suite,Japan,Booking.com,3,3,"Rp 3.847.500","Rp 11.543.000",Checked Out,4.0
+BAL-5195,2026-04-20,Sanur,Pool Suite,Australia,Booking.com,6,3,"Rp 1.727.500","Rp 0",Cancelled,
+BAL-5196,2026-03-06,Seminyak,Pool Suite,Indonesia,Travel Agent,5,4,"Rp 3.387.000","Rp 0",Cancelled,
+BAL-5197,2026-04-16,Uluwatu,Private Villa,Australia,Travel Agent,1,4,"Rp 4.578.000","Rp 4.578.000",Checked Out,5.0
+BAL-5198,2026-07-05,Nusa Dua,Pool Suite,Australia,Direct Website,7,2,"Rp 4.478.500","Rp 31.349.500",In-House,4.4
+BAL-5199,2026-09-23,Nusa Dua,Eco Lodge,France,Travel Agent,5,4,"Rp 2.416.500","Rp 12.082.500",Checked Out,4.0
+BAL-5200,2026-09-07,Uluwatu,Eco Lodge,United Kingdom,Booking.com,3,3,"Rp 2.558.500","Rp 7.676.000",Confirmed,4.3
+BAL-5201,2026-05-23,Sanur,Eco Lodge,Australia,Travel Agent,2,2,"Rp 1.149.500","Rp 2.298.500",In-House,4.5
+BAL-5202,2026-09-22,Uluwatu,Boutique Resort,Germany,Booking.com,6,3,"Rp 3.581.500","Rp 21.490.000",Confirmed,4.7
+BAL-5203,2026-08-13,Canggu,Pool Suite,United Kingdom,Agoda,4,2,"Rp 3.688.000","Rp 14.751.000",Checked Out,4.5
+BAL-5204,2026-02-08,Nusa Dua,Private Villa,United States,Travel Agent,1,3,"Rp 3.884.500","Rp 3.884.500",Confirmed,4.9
+BAL-5205,2026-11-09,Canggu,Pool Suite,United Kingdom,Airbnb,6,3,"Rp 2.642.000","Rp 15.853.000",Checked Out,4.8
+BAL-5206,2026-06-11,Sanur,Boutique Resort,United Kingdom,Travel Agent,4,2,"Rp 1.744.000","Rp 6.976.500",Confirmed,4.4
+BAL-5207,2026-09-25,Uluwatu,Boutique Resort,South Korea,Direct Website,1,2,"Rp 3.980.500","Rp 3.980.500",In-House,4.1
+BAL-5208,2026-02-08,Ubud,Pool Suite,United States,Booking.com,4,3,"Rp 2.433.500","Rp 9.735.000",Checked Out,
+BAL-5209,2026-05-20,Seminyak,Pool Suite,Australia,Airbnb,3,3,"Rp 2.902.500","Rp 0",Cancelled,
+BAL-5210,2026-06-24,Sanur,Private Villa,Indonesia,Agoda,6,5,"Rp 2.482.000","Rp 14.891.000",Checked Out,4.8
+BAL-5211,2026-05-03,Nusa Dua,Private Villa,United Kingdom,Booking.com,4,5,"Rp 4.275.500","Rp 17.102.500",Confirmed,4.7
+BAL-5212,2026-10-13,Seminyak,Boutique Resort,Australia,Airbnb,6,2,"Rp 3.138.000","Rp 18.827.500",Confirmed,4.0
+BAL-5213,2026-10-09,Ubud,Boutique Resort,France,Direct Website,6,3,"Rp 2.425.000","Rp 14.549.000",In-House,4.4
+BAL-5214,2026-07-11,Ubud,Private Villa,Germany,Direct Website,7,2,"Rp 3.433.000","Rp 24.031.000",Confirmed,4.5
+BAL-5215,2026-05-19,Nusa Dua,Boutique Resort,France,Travel Agent,5,3,"Rp 3.002.000","Rp 0",Cancelled,
+BAL-5216,2026-11-13,Nusa Dua,Pool Suite,Australia,Booking.com,1,2,"Rp 2.993.500","Rp 2.993.500",Confirmed,4.7
+BAL-5217,2026-02-28,Sanur,Eco Lodge,Australia,Airbnb,1,3,"Rp 1.440.500","Rp 1.440.500",Checked Out,4.3
+BAL-5218,2026-05-15,Ubud,Boutique Resort,Japan,Booking.com,3,4,"Rp 2.507.000","Rp 7.521.000",Checked Out,4.5
+BAL-5219,2026-04-30,Seminyak,Eco Lodge,Indonesia,Agoda,5,4,"Rp 2.040.000","Rp 10.200.000",Checked Out,4.4
+BAL-5220,2026-10-17,Sanur,Boutique Resort,Germany,Travel Agent,1,2,"Rp 1.527.000","Rp 1.527.000",Checked Out,4.9
+BAL-5221,2026-02-15,Nusa Dua,Pool Suite,Australia,Booking.com,2,3,"Rp 3.040.000","Rp 6.079.500",Checked Out,4.8
+BAL-5222,2026-06-27,Ubud,Boutique Resort,Germany,Direct Website,1,2,"Rp 2.206.500","Rp 2.206.500",Confirmed,4.8
+BAL-5223,2026-05-21,Ubud,Boutique Resort,Australia,Agoda,3,2,"Rp 1.990.500","Rp 5.972.000",Checked Out,4.6
+BAL-5224,2026-04-05,Seminyak,Boutique Resort,United Kingdom,Direct Website,5,3,"Rp 2.674.000","Rp 13.370.000",In-House,4.3
+BAL-5225,2026-04-11,Ubud,Eco Lodge,Germany,Agoda,4,4,"Rp 1.742.000","Rp 6.968.000",Confirmed,4.8
+BAL-5226,2026-08-30,Sanur,Pool Suite,Germany,Agoda,5,2,"Rp 2.271.500","Rp 11.356.500",Checked Out,
+BAL-5227,2026-04-02,Canggu,Eco Lodge,United Kingdom,Travel Agent,3,4,"Rp 2.197.500","Rp 0",Cancelled,
+BAL-5228,2026-02-16,Canggu,Boutique Resort,Indonesia,Airbnb,3,3,"Rp 2.476.000","Rp 7.428.000",Confirmed,4.2
+BAL-5229,2026-02-19,Seminyak,Pool Suite,Indonesia,Airbnb,2,3,"Rp 3.343.500","Rp 6.687.500",Checked Out,4.5
+BAL-5230,2026-11-05,Sanur,Private Villa,Singapore,Airbnb,4,2,"Rp 2.382.000","Rp 9.527.500",Checked Out,4.8
+BAL-5231,2026-09-10,Ubud,Pool Suite,Indonesia,Airbnb,5,3,"Rp 2.487.000","Rp 12.434.000",Checked Out,4.8
+BAL-5232,2026-04-12,Ubud,Boutique Resort,United Kingdom,Airbnb,6,3,"Rp 2.315.500","Rp 13.893.500",Checked Out,4.5
+BAL-5233,2026-09-06,Canggu,Pool Suite,Germany,Direct Website,5,4,"Rp 2.739.500","Rp 13.698.500",Confirmed,4.5
+BAL-5234,2026-03-09,Uluwatu,Eco Lodge,United Kingdom,Direct Website,3,2,"Rp 2.741.000","Rp 8.222.500",Confirmed,4.8
+BAL-5235,2026-09-08,Uluwatu,Boutique Resort,Japan,Direct Website,3,4,"Rp 3.958.000","Rp 11.873.500",In-House,
+BAL-5236,2026-10-12,Canggu,Eco Lodge,United States,Travel Agent,6,2,"Rp 2.065.500","Rp 12.392.500",Checked Out,
+BAL-5237,2026-05-19,Uluwatu,Private Villa,France,Airbnb,5,6,"Rp 4.771.500","Rp 23.858.500",Confirmed,4.1
+BAL-5238,2026-05-10,Nusa Dua,Boutique Resort,South Korea,Travel Agent,7,4,"Rp 2.920.500","Rp 20.444.000",Checked Out,4.5
+BAL-5239,2026-04-29,Ubud,Private Villa,Japan,Travel Agent,1,2,"Rp 3.001.000","Rp 3.001.000",Confirmed,
+BAL-5240,2026-04-01,Ubud,Private Villa,Singapore,Travel Agent,2,3,"Rp 2.803.500","Rp 5.607.500",Confirmed,4.4
+BAL-5241,2026-10-09,Seminyak,Boutique Resort,South Korea,Airbnb,6,3,"Rp 2.942.000","Rp 17.651.500",Confirmed,4.0
+BAL-5242,2026-09-02,Nusa Dua,Private Villa,Singapore,Travel Agent,7,4,"Rp 4.338.500","Rp 30.369.000",Checked Out,4.9
+BAL-5243,2026-05-30,Canggu,Pool Suite,France,Agoda,3,2,"Rp 2.552.500","Rp 7.657.500",Confirmed,4.1
+BAL-5244,2026-02-10,Seminyak,Eco Lodge,Singapore,Booking.com,6,3,"Rp 2.394.000","Rp 14.365.000",Confirmed,
+BAL-5245,2026-03-25,Nusa Dua,Eco Lodge,Indonesia,Agoda,2,3,"Rp 2.281.000","Rp 4.562.500",Confirmed,4.7
+BAL-5246,2026-09-26,Seminyak,Boutique Resort,United Kingdom,Agoda,6,3,"Rp 2.960.000","Rp 17.759.500",Confirmed,
+BAL-5247,2026-02-28,Ubud,Boutique Resort,Indonesia,Booking.com,6,4,"Rp 2.499.500","Rp 14.998.500",Checked Out,4.8
+BAL-5248,2026-11-11,Sanur,Eco Lodge,Germany,Airbnb,6,3,"Rp 1.235.000","Rp 7.410.500",Confirmed,4.4
+BAL-5249,2026-03-29,Sanur,Pool Suite,South Korea,Booking.com,4,4,"Rp 1.805.500","Rp 7.222.000",Confirmed,4.3
+BAL-5250,2026-10-31,Uluwatu,Pool Suite,Australia,Airbnb,4,4,"Rp 4.117.500","Rp 16.469.500",Checked Out,4.7
+BAL-5251,2026-04-22,Nusa Dua,Boutique Resort,Indonesia,Travel Agent,5,2,"Rp 3.593.500","Rp 17.966.500",Confirmed,4.0
+BAL-5252,2026-10-30,Canggu,Private Villa,France,Travel Agent,6,3,"Rp 3.943.500","Rp 0",Cancelled,
+BAL-5253,2026-02-17,Ubud,Private Villa,Indonesia,Travel Agent,1,3,"Rp 2.981.500","Rp 2.981.500",Confirmed,4.1
+BAL-5254,2026-02-17,Nusa Dua,Pool Suite,Australia,Agoda,1,2,"Rp 3.716.000","Rp 3.716.000",Confirmed,
+BAL-5255,2026-11-13,Nusa Dua,Eco Lodge,South Korea,Booking.com,4,3,"Rp 2.702.500","Rp 10.809.500",Checked Out,4.9
+BAL-5256,2026-07-04,Ubud,Pool Suite,Japan,Airbnb,2,3,"Rp 3.242.500","Rp 6.485.000",Confirmed,4.6
+BAL-5257,2026-05-30,Ubud,Pool Suite,France,Booking.com,4,4,"Rp 2.262.000","Rp 9.047.500",Confirmed,4.2
+BAL-5258,2026-05-28,Ubud,Pool Suite,Australia,Booking.com,6,4,"Rp 2.336.500","Rp 14.018.000",Confirmed,4.4
+BAL-5259,2026-02-14,Sanur,Boutique Resort,United States,Direct Website,3,3,"Rp 1.508.000","Rp 4.524.000",Checked Out,
+BAL-5260,2026-02-04,Ubud,Pool Suite,United States,Agoda,2,3,"Rp 2.098.500","Rp 0",Cancelled,
+BAL-5261,2026-03-08,Nusa Dua,Eco Lodge,Japan,Airbnb,2,2,"Rp 2.339.000","Rp 0",Cancelled,
+BAL-5262,2026-06-06,Canggu,Boutique Resort,Australia,Direct Website,5,2,"Rp 2.607.500","Rp 13.036.500",In-House,4.7
+BAL-5263,2026-05-03,Sanur,Private Villa,Singapore,Booking.com,3,2,"Rp 2.201.000","Rp 6.603.500",In-House,5.0
+BAL-5264,2026-10-15,Canggu,Eco Lodge,South Korea,Agoda,4,2,"Rp 1.987.000","Rp 0",Cancelled,
+BAL-5265,2026-10-06,Canggu,Eco Lodge,Indonesia,Travel Agent,3,3,"Rp 2.042.000","Rp 6.126.000",Confirmed,4.7
+BAL-5266,2026-08-15,Canggu,Private Villa,United Kingdom,Travel Agent,6,4,"Rp 4.828.500","Rp 28.971.500",Checked Out,4.8
+BAL-5267,2026-04-03,Nusa Dua,Private Villa,Singapore,Airbnb,1,3,"Rp 4.551.500","Rp 0",Cancelled,
+BAL-5268,2026-04-04,Seminyak,Pool Suite,Japan,Direct Website,6,2,"Rp 2.809.500","Rp 16.858.000",Confirmed,4.4
+BAL-5269,2026-11-20,Canggu,Pool Suite,Singapore,Agoda,6,2,"Rp 2.512.000","Rp 15.071.500",In-House,4.4
+BAL-5270,2026-04-03,Uluwatu,Private Villa,Singapore,Travel Agent,4,4,"Rp 5.060.500","Rp 20.241.500",Confirmed,4.5
+BAL-5271,2026-05-15,Ubud,Eco Lodge,Germany,Agoda,3,4,"Rp 1.909.000","Rp 5.727.500",Checked Out,5.0
+BAL-5272,2026-03-26,Uluwatu,Eco Lodge,Japan,Travel Agent,1,3,"Rp 2.680.500","Rp 2.680.500",Confirmed,5.0
+BAL-5273,2026-05-27,Uluwatu,Pool Suite,Australia,Booking.com,1,2,"Rp 3.308.500","Rp 3.308.500",In-House,4.9
+BAL-5274,2026-04-12,Canggu,Private Villa,Indonesia,Agoda,4,2,"Rp 3.510.500","Rp 14.043.000",Checked Out,4.5
+BAL-5275,2026-07-27,Uluwatu,Eco Lodge,Australia,Direct Website,2,4,"Rp 3.597.500","Rp 7.195.000",Checked Out,4.1
+BAL-5276,2026-04-28,Seminyak,Private Villa,United States,Agoda,5,5,"Rp 3.856.500","Rp 19.282.000",Confirmed,4.9
+BAL-5277,2026-02-07,Seminyak,Eco Lodge,Singapore,Agoda,5,4,"Rp 2.548.000","Rp 0",Cancelled,
+BAL-5278,2026-02-09,Canggu,Boutique Resort,South Korea,Travel Agent,5,2,"Rp 2.865.000","Rp 0",Cancelled,
+BAL-5279,2026-02-25,Seminyak,Boutique Resort,Japan,Airbnb,6,2,"Rp 2.770.000","Rp 16.621.500",Confirmed,4.8
+BAL-5280,2026-07-19,Sanur,Boutique Resort,Germany,Travel Agent,5,4,"Rp 2.356.500","Rp 11.783.500",Checked Out,4.8
+BAL-5281,2026-05-03,Sanur,Pool Suite,United States,Booking.com,4,2,"Rp 1.547.500","Rp 6.191.000",Checked Out,4.5
+BAL-5282,2026-09-10,Seminyak,Eco Lodge,Singapore,Booking.com,1,3,"Rp 2.020.500","Rp 2.020.500",Confirmed,4.5
+BAL-5283,2026-07-09,Canggu,Pool Suite,France,Booking.com,2,3,"Rp 3.286.500","Rp 6.573.000",In-House,4.3
+BAL-5284,2026-05-21,Ubud,Pool Suite,Germany,Agoda,2,3,"Rp 2.224.500","Rp 0",Cancelled,
+BAL-5285,2026-05-19,Canggu,Boutique Resort,Australia,Airbnb,4,3,"Rp 2.580.000","Rp 10.319.500",In-House,4.7
+BAL-5286,2026-07-19,Nusa Dua,Private Villa,Germany,Direct Website,4,6,"Rp 6.191.500","Rp 24.765.000",Checked Out,4.8
+BAL-5287,2026-03-04,Seminyak,Private Villa,Australia,Direct Website,5,5,"Rp 3.589.000","Rp 17.945.500",In-House,4.5
+BAL-5288,2026-05-12,Nusa Dua,Eco Lodge,Japan,Airbnb,3,2,"Rp 2.534.000","Rp 7.602.500",Checked Out,4.2
+BAL-5289,2026-05-02,Nusa Dua,Pool Suite,Indonesia,Booking.com,5,2,"Rp 3.179.000","Rp 15.896.000",Checked Out,4.2
+BAL-5290,2026-11-03,Canggu,Private Villa,Australia,Agoda,7,6,"Rp 3.522.000","Rp 0",Cancelled,
+BAL-5291,2026-11-04,Seminyak,Pool Suite,United Kingdom,Airbnb,6,2,"Rp 3.018.000","Rp 0",Cancelled,
+BAL-5292,2026-10-01,Ubud,Eco Lodge,South Korea,Agoda,4,4,"Rp 1.823.000","Rp 7.293.000",Checked Out,4.7
+BAL-5293,2026-10-20,Nusa Dua,Private Villa,Indonesia,Direct Website,4,2,"Rp 4.747.500","Rp 18.989.500",Confirmed,
+BAL-5294,2026-10-02,Ubud,Eco Lodge,Indonesia,Travel Agent,1,2,"Rp 1.617.000","Rp 1.617.000",Confirmed,4.9
+BAL-5295,2026-08-18,Ubud,Private Villa,Japan,Direct Website,4,5,"Rp 3.765.000","Rp 15.059.000",Checked Out,4.4
+BAL-5296,2026-06-24,Seminyak,Boutique Resort,Australia,Direct Website,2,2,"Rp 2.776.500","Rp 0",Cancelled,
+BAL-5297,2026-03-03,Nusa Dua,Pool Suite,Germany,Booking.com,7,2,"Rp 3.130.500","Rp 21.915.000",Checked Out,4.1
+BAL-5298,2026-06-22,Uluwatu,Boutique Resort,Australia,Airbnb,6,3,"Rp 3.977.000","Rp 0",Cancelled,
+BAL-5299,2026-02-10,Sanur,Boutique Resort,Japan,Booking.com,6,4,"Rp 1.684.000","Rp 0",Cancelled,
+BAL-5300,2026-04-06,Sanur,Boutique Resort,Japan,Booking.com,3,3,"Rp 1.479.500","Rp 4.438.000",Confirmed,4.1

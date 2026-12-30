@@ -1,0 +1,321 @@
+Order ID,Order Date,Region,Country,Product Category,Channel,Units Sold,Revenue (USD),Discount (%),Profit (USD),Order Status
+ORD-10401,2026-10-06,APAC,Indonesia,Audio Gear,Organic Search,2,"$406.20",0%,"$170.60",Delivered
+ORD-10402,2026-04-02,APAC,Indonesia,Audio Gear,Affiliate,2,"$370.19",0%,"$155.48",Delivered
+ORD-10403,2026-05-18,Europe,United Kingdom,Audio Gear,Paid Social,1,"$186.87",5%,"$74.75",Shipped
+ORD-10404,2026-07-31,Europe,United Kingdom,Desk Accessories,Direct Web,2,"$112.32",20%,"$48.30",Processing
+ORD-10405,2026-06-13,Europe,Germany,Mechanical Keyboards,Affiliate,1,"$135.66",5%,"$58.34",Delivered
+ORD-10406,2026-03-17,Europe,Netherlands,Smart Lighting,Email Campaign,3,"$223.83",20%,"$89.53",Processing
+ORD-10407,2026-03-26,North America,United States,Audio Gear,Organic Search,2,"$301.17",20%,"-$54.21",Refunded
+ORD-10408,2026-05-05,APAC,Australia,Desk Accessories,Organic Search,3,"$161.81",20%,"-$29.13",Refunded
+ORD-10409,2026-09-21,Europe,Germany,Travel Carry,Affiliate,1,"$132.21",0%,"$58.17",Delivered
+ORD-10410,2026-09-22,APAC,Australia,Smart Lighting,Organic Search,2,"$152.59",15%,"-$27.47",Refunded
+ORD-10411,2026-08-23,APAC,Singapore,Mechanical Keyboards,Organic Search,3,"$441.33",10%,"-$79.44",Refunded
+ORD-10412,2026-07-17,APAC,Indonesia,Audio Gear,Email Campaign,4,"$592.79",15%,"$213.41",Delivered
+ORD-10413,2026-08-01,North America,Canada,Smart Lighting,Paid Social,3,"$258.53",0%,"$124.10",Delivered
+ORD-10414,2026-06-14,APAC,Indonesia,Mechanical Keyboards,Direct Web,1,"$138.61",0%,"$62.37",Processing
+ORD-10415,2026-10-06,Europe,United Kingdom,Mechanical Keyboards,Paid Social,1,"$137.13",5%,"-$24.68",Refunded
+ORD-10416,2026-10-26,Europe,Germany,Audio Gear,Paid Social,1,"$201.15",0%,"$84.48",Delivered
+ORD-10417,2026-07-08,Europe,United Kingdom,Smart Lighting,Email Campaign,4,"$354.33",5%,"$162.99",Delivered
+ORD-10418,2026-04-07,APAC,Japan,Smart Lighting,Email Campaign,2,"$163.91",10%,"$72.12",Delivered
+ORD-10419,2026-03-07,APAC,Australia,Mechanical Keyboards,Paid Social,2,"$294.25",,"-$52.97",Refunded
+ORD-10420,2026-11-01,Europe,Netherlands,Travel Carry,Organic Search,3,"$357.53",10%,"-$64.35",Refunded
+ORD-10421,2026-04-25,Europe,Germany,Smart Lighting,Direct Web,3,"$262.27",0%,"$125.89",Delivered
+ORD-10422,2026-07-01,Europe,United Kingdom,Smart Lighting,Organic Search,2,"$165.22",5%,"$76.00",Delivered
+ORD-10423,2026-10-19,North America,Canada,Audio Gear,Email Campaign,4,"$600.04",20%,"$204.01",Delivered
+ORD-10424,2026-03-29,APAC,Japan,Mechanical Keyboards,Email Campaign,4,"$591.66",0%,"$266.25",Delivered
+ORD-10425,2026-09-17,APAC,Singapore,Desk Accessories,Direct Web,1,"$61.13",5%,"$29.95",Delivered
+ORD-10426,2026-10-23,Europe,Germany,Desk Accessories,Email Campaign,1,"$78.03",0%,"$39.79",Processing
+ORD-10427,2026-10-04,APAC,Japan,Desk Accessories,Organic Search,1,"$71.23",0%,"$36.33",Shipped
+ORD-10428,2026-05-11,Europe,Germany,Travel Carry,Direct Web,5,"$522.55",10%,"$209.02",Delivered
+ORD-10429,2026-05-23,North America,Canada,Smart Lighting,Affiliate,2,"$186.04",0%,"$89.30",Delivered
+ORD-10430,2026-09-22,Europe,Germany,Desk Accessories,Email Campaign,1,"$56.34",20%,"$24.23",Shipped
+ORD-10431,2026-06-19,APAC,Australia,Travel Carry,Email Campaign,4,"$432.26",5%,"$181.55",Shipped
+ORD-10432,2026-11-07,Europe,United Kingdom,Mechanical Keyboards,Direct Web,4,"$549.07",,"$247.08",Delivered
+ORD-10433,2026-07-26,APAC,Singapore,Audio Gear,Email Campaign,4,"$702.05",15%,"$252.74",Processing
+ORD-10434,2026-10-18,North America,Canada,Desk Accessories,Organic Search,4,"$232.63",20%,"$100.03",Delivered
+ORD-10435,2026-07-27,North America,United States,Desk Accessories,Email Campaign,2,"$156.04",0%,"$79.58",Delivered
+ORD-10436,2026-10-30,APAC,Japan,Mechanical Keyboards,Affiliate,2,"$279.61",10%,"$114.64",Shipped
+ORD-10437,2026-06-25,Europe,United Kingdom,Desk Accessories,Paid Social,2,"$149.89",0%,"$76.44",Delivered
+ORD-10438,2026-11-12,APAC,Indonesia,Audio Gear,Direct Web,3,"$517.46",15%,"$186.29",Delivered
+ORD-10439,2026-05-30,APAC,Indonesia,Smart Lighting,Organic Search,3,"$241.13",10%,"$106.10",Delivered
+ORD-10440,2026-05-21,APAC,Japan,Desk Accessories,Affiliate,5,"$351.71",10%,"$165.30",Delivered
+ORD-10441,2026-11-08,Europe,Germany,Travel Carry,Paid Social,3,"$345.75",,"$152.13",Processing
+ORD-10442,2026-09-25,APAC,Singapore,Smart Lighting,Affiliate,5,"$412.81",10%,"$181.64",Processing
+ORD-10443,2026-03-25,APAC,Indonesia,Travel Carry,Email Campaign,2,"$283.28",0%,"-$50.99",Refunded
+ORD-10444,2026-09-14,Europe,Netherlands,Travel Carry,Direct Web,3,"$378.19",0%,"$166.40",Delivered
+ORD-10445,2026-08-08,Europe,Germany,Mechanical Keyboards,Email Campaign,4,"$615.63",5%,"$264.72",Delivered
+ORD-10446,2026-07-06,North America,United States,Smart Lighting,Paid Social,5,"$444.97",15%,"$186.89",Processing
+ORD-10447,2026-03-26,Europe,United Kingdom,Audio Gear,Email Campaign,2,"$420.27",0%,"$176.51",Delivered
+ORD-10448,2026-04-02,APAC,Singapore,Desk Accessories,Affiliate,3,"$216.92",,"$110.63",Delivered
+ORD-10449,2026-08-12,Europe,United Kingdom,Smart Lighting,Direct Web,1,"$91.50",10%,"-$16.47",Refunded
+ORD-10450,2026-07-19,Europe,Germany,Mechanical Keyboards,Email Campaign,3,"$458.73",0%,"$206.43",Delivered
+ORD-10451,2026-06-27,Europe,United Kingdom,Audio Gear,Organic Search,3,"$500.19",10%,"$190.07",Delivered
+ORD-10452,2026-10-24,Europe,Netherlands,Audio Gear,Organic Search,2,"$311.06",10%,"$118.20",Shipped
+ORD-10453,2026-07-24,APAC,Australia,Desk Accessories,Email Campaign,1,"$65.06",15%,"$29.28",Processing
+ORD-10454,2026-09-28,APAC,Australia,Desk Accessories,Paid Social,2,"$127.08",10%,"$59.73",Delivered
+ORD-10455,2026-11-10,North America,United States,Desk Accessories,Affiliate,1,"$56.93",15%,"$25.62",Delivered
+ORD-10456,2026-04-12,APAC,Indonesia,Travel Carry,Email Campaign,3,"$345.61",10%,"-$62.21",Refunded
+ORD-10457,2026-10-15,APAC,Indonesia,Mechanical Keyboards,Paid Social,1,"$146.01",0%,"$65.71",Shipped
+ORD-10458,2026-09-14,APAC,Singapore,Audio Gear,Direct Web,5,"$854.34",0%,"$358.82",Shipped
+ORD-10459,2026-11-02,North America,Canada,Mechanical Keyboards,Affiliate,2,"$222.88",15%,"$86.92",Delivered
+ORD-10460,2026-09-05,North America,United States,Audio Gear,Affiliate,2,"$430.06",0%,"-$77.41",Refunded
+ORD-10461,2026-06-02,APAC,Australia,Travel Carry,Paid Social,2,"$219.54",20%,"-$39.52",Refunded
+ORD-10462,2026-03-24,North America,Canada,Travel Carry,Paid Social,3,"$295.57",20%,"$106.40",Shipped
+ORD-10463,2026-03-28,Europe,Germany,Audio Gear,Organic Search,2,"$336.76",20%,"$114.50",Delivered
+ORD-10464,2026-10-13,North America,United States,Smart Lighting,Affiliate,6,"$608.11",0%,"$291.89",Shipped
+ORD-10465,2026-06-28,Europe,United Kingdom,Audio Gear,Affiliate,4,"$798.66",0%,"$335.44",Shipped
+ORD-10466,2026-03-30,APAC,Singapore,Audio Gear,Email Campaign,1,"$191.24",0%,"$80.32",Delivered
+ORD-10467,2026-06-13,North America,United States,Audio Gear,Direct Web,5,"$892.85",5%,"$357.14",Delivered
+ORD-10468,2026-10-20,APAC,Indonesia,Desk Accessories,Organic Search,2,"$139.68",5%,"$68.44",Processing
+ORD-10469,2026-07-24,North America,Canada,Desk Accessories,Affiliate,3,"$196.60",10%,"$92.40",Delivered
+ORD-10470,2026-09-03,APAC,Australia,Travel Carry,Organic Search,2,"$259.07",5%,"$108.81",Delivered
+ORD-10471,2026-08-26,Europe,Germany,Desk Accessories,Affiliate,2,"$119.92",10%,"-$21.59",Refunded
+ORD-10472,2026-07-12,Europe,United Kingdom,Audio Gear,Organic Search,2,"$401.95",5%,"$160.78",Delivered
+ORD-10473,2026-06-03,APAC,Australia,Audio Gear,Email Campaign,4,"$726.35",,"$305.07",Shipped
+ORD-10474,2026-10-13,Europe,Germany,Smart Lighting,Direct Web,4,"$387.26",0%,"$185.89",Delivered
+ORD-10475,2026-04-14,APAC,Indonesia,Audio Gear,Email Campaign,4,"$722.70",,"$303.53",Delivered
+ORD-10476,2026-04-25,APAC,Japan,Desk Accessories,Direct Web,5,"$310.33",,"$158.27",Delivered
+ORD-10477,2026-08-30,APAC,Singapore,Desk Accessories,Affiliate,5,"$346.05",10%,"$162.64",Processing
+ORD-10478,2026-03-10,Europe,Netherlands,Desk Accessories,Direct Web,1,"$68.37",0%,"$34.87",Delivered
+ORD-10479,2026-07-13,APAC,Japan,Mechanical Keyboards,Paid Social,2,"$283.28",10%,"$116.14",Delivered
+ORD-10480,2026-08-18,APAC,Singapore,Travel Carry,Affiliate,3,"$360.20",10%,"$144.08",Delivered
+ORD-10481,2026-08-30,APAC,Indonesia,Desk Accessories,Direct Web,3,"$167.36",20%,"$71.97",Processing
+ORD-10482,2026-09-17,APAC,Indonesia,Desk Accessories,Paid Social,2,"$135.81",10%,"$63.83",Delivered
+ORD-10483,2026-05-19,Europe,Netherlands,Mechanical Keyboards,Email Campaign,1,"$117.53",20%,"$43.49",Delivered
+ORD-10484,2026-06-25,APAC,Japan,Smart Lighting,Email Campaign,1,"$82.74",15%,"$34.75",Processing
+ORD-10485,2026-10-05,APAC,Singapore,Mechanical Keyboards,Organic Search,2,"$305.76",0%,"$137.59",Shipped
+ORD-10486,2026-03-11,APAC,Australia,Smart Lighting,Email Campaign,4,"$306.31",10%,"$134.78",Delivered
+ORD-10487,2026-04-15,APAC,Japan,Smart Lighting,Paid Social,2,"$149.17",10%,"$65.64",Delivered
+ORD-10488,2026-07-16,APAC,Indonesia,Audio Gear,Direct Web,3,"$539.86",10%,"$205.15",Delivered
+ORD-10489,2026-07-04,APAC,Indonesia,Mechanical Keyboards,Organic Search,3,"$326.88",20%,"$120.95",Processing
+ORD-10490,2026-07-16,Europe,Germany,Audio Gear,Organic Search,3,"$552.09",,"$231.88",Shipped
+ORD-10491,2026-06-14,APAC,Japan,Desk Accessories,Paid Social,1,"$65.27",0%,"$33.29",Shipped
+ORD-10492,2026-04-17,APAC,Indonesia,Travel Carry,Direct Web,2,"$226.53",0%,"$99.67",Processing
+ORD-10493,2026-05-11,APAC,Singapore,Desk Accessories,Direct Web,5,"$323.02",10%,"$151.82",Delivered
+ORD-10494,2026-09-18,Europe,Netherlands,Mechanical Keyboards,Direct Web,1,"$165.10",0%,"$74.30",Delivered
+ORD-10495,2026-07-24,North America,Canada,Travel Carry,Affiliate,2,"$190.97",20%,"$68.75",Delivered
+ORD-10496,2026-10-25,North America,United States,Desk Accessories,Affiliate,3,"$210.29",0%,"-$37.85",Refunded
+ORD-10497,2026-10-03,Europe,Germany,Mechanical Keyboards,Email Campaign,2,"$269.52",10%,"$110.50",Delivered
+ORD-10498,2026-09-24,Europe,Germany,Audio Gear,Paid Social,5,"$794.57",10%,"-$143.02",Refunded
+ORD-10499,2026-06-04,Europe,Germany,Desk Accessories,Direct Web,4,"$245.14",0%,"$125.02",Processing
+ORD-10500,2026-04-14,Europe,United Kingdom,Mechanical Keyboards,Organic Search,2,"$327.71",0%,"$147.47",Delivered
+ORD-10501,2026-03-28,Europe,United Kingdom,Audio Gear,Affiliate,2,"$375.20",0%,"$157.58",Delivered
+ORD-10502,2026-07-06,North America,Canada,Travel Carry,Direct Web,4,"$536.87",5%,"$225.48",Shipped
+ORD-10503,2026-06-22,APAC,Australia,Audio Gear,Email Campaign,2,"$429.00",0%,"$180.18",Delivered
+ORD-10504,2026-05-28,North America,United States,Travel Carry,Organic Search,5,"$540.28",5%,"$226.92",Delivered
+ORD-10505,2026-10-09,Europe,Netherlands,Desk Accessories,Affiliate,2,"$145.48",,"$74.20",Processing
+ORD-10506,2026-04-14,Europe,Netherlands,Audio Gear,Direct Web,3,"$516.78",20%,"$175.70",Delivered
+ORD-10507,2026-10-13,APAC,Australia,Mechanical Keyboards,Email Campaign,1,"$124.97",20%,"$46.24",Delivered
+ORD-10508,2026-11-11,Europe,Netherlands,Audio Gear,Direct Web,1,"$214.31",0%,"$90.01",Shipped
+ORD-10509,2026-05-21,Europe,United Kingdom,Audio Gear,Paid Social,3,"$441.90",15%,"$159.08",Processing
+ORD-10510,2026-03-12,North America,Canada,Travel Carry,Affiliate,1,"$126.18",10%,"$50.47",Delivered
+ORD-10511,2026-10-07,APAC,Japan,Audio Gear,Paid Social,3,"$539.75",5%,"$215.90",Delivered
+ORD-10512,2026-04-06,Europe,United Kingdom,Travel Carry,Organic Search,2,"$241.67",5%,"$101.50",Shipped
+ORD-10513,2026-03-28,Europe,United Kingdom,Smart Lighting,Organic Search,3,"$249.84",15%,"-$44.97",Refunded
+ORD-10514,2026-06-25,APAC,Australia,Audio Gear,Direct Web,1,"$150.06",20%,"$51.02",Delivered
+ORD-10515,2026-10-22,APAC,Australia,Smart Lighting,Affiliate,3,"$266.63",10%,"$117.32",Shipped
+ORD-10516,2026-08-18,North America,United States,Smart Lighting,Direct Web,4,"$416.75",0%,"$200.04",Processing
+ORD-10517,2026-03-05,Europe,Netherlands,Audio Gear,Direct Web,3,"$595.30",0%,"$250.03",Processing
+ORD-10518,2026-10-03,Europe,Germany,Travel Carry,Paid Social,4,"$504.76",5%,"$212.00",Processing
+ORD-10519,2026-11-19,North America,United States,Travel Carry,Direct Web,4,"$500.89",5%,"$210.38",Delivered
+ORD-10520,2026-04-23,APAC,Indonesia,Audio Gear,Organic Search,1,"$182.75",5%,"$73.10",Delivered
+ORD-10521,2026-11-11,APAC,Australia,Smart Lighting,Organic Search,1,"$100.73",0%,"$48.35",Delivered
+ORD-10522,2026-03-25,Europe,Germany,Travel Carry,Affiliate,3,"$340.13",0%,"$149.66",Shipped
+ORD-10523,2026-07-22,North America,United States,Desk Accessories,Email Campaign,5,"$326.30",5%,"$159.88",Delivered
+ORD-10524,2026-11-08,Europe,Netherlands,Smart Lighting,Paid Social,2,"$181.09",0%,"$86.92",Processing
+ORD-10525,2026-11-01,APAC,Japan,Smart Lighting,Organic Search,4,"$365.41",0%,"-$65.77",Refunded
+ORD-10526,2026-07-06,North America,United States,Smart Lighting,Email Campaign,6,"$403.07",20%,"$161.23",Delivered
+ORD-10527,2026-04-15,Europe,United Kingdom,Mechanical Keyboards,Email Campaign,5,"$788.41",0%,"$354.78",Delivered
+ORD-10528,2026-06-06,APAC,Australia,Audio Gear,Affiliate,3,"$531.07",15%,"$191.18",Delivered
+ORD-10529,2026-11-11,North America,Canada,Desk Accessories,Affiliate,2,"$117.17",5%,"$57.41",Processing
+ORD-10530,2026-03-14,APAC,Japan,Desk Accessories,Direct Web,4,"$235.88",10%,"-$42.46",Refunded
+ORD-10531,2026-08-28,APAC,Japan,Mechanical Keyboards,Organic Search,4,"$454.64",20%,"$168.22",Delivered
+ORD-10532,2026-03-29,APAC,Australia,Smart Lighting,Email Campaign,2,"$157.93",10%,"$69.49",Delivered
+ORD-10533,2026-06-24,North America,United States,Travel Carry,Paid Social,1,"$102.86",10%,"-$18.52",Refunded
+ORD-10534,2026-10-06,APAC,Japan,Smart Lighting,Direct Web,3,"$206.84",20%,"$82.73",Delivered
+ORD-10535,2026-04-30,APAC,Indonesia,Smart Lighting,Paid Social,3,"$247.80",15%,"$104.08",Delivered
+ORD-10536,2026-10-07,North America,United States,Travel Carry,Email Campaign,2,"$186.24",20%,"-$33.52",Refunded
+ORD-10537,2026-10-26,North America,United States,Desk Accessories,Direct Web,3,"$213.36",0%,"$108.82",Delivered
+ORD-10538,2026-07-31,Europe,United Kingdom,Travel Carry,Email Campaign,1,"$125.44",5%,"$52.69",Processing
+ORD-10539,2026-11-10,North America,Canada,Audio Gear,Direct Web,3,"$607.15",0%,"$255.00",Processing
+ORD-10540,2026-11-20,North America,Canada,Desk Accessories,Affiliate,1,"$68.12",5%,"$33.38",Processing
+ORD-10541,2026-08-25,Europe,United Kingdom,Smart Lighting,Direct Web,2,"$189.85",0%,"$91.13",Delivered
+ORD-10542,2026-08-21,APAC,Indonesia,Desk Accessories,Organic Search,2,"$141.99",0%,"$72.41",Processing
+ORD-10543,2026-11-18,APAC,Australia,Travel Carry,Organic Search,1,"$114.97",10%,"$45.99",Processing
+ORD-10544,2026-07-22,APAC,Indonesia,Audio Gear,Email Campaign,3,"$479.70",15%,"$172.69",Shipped
+ORD-10545,2026-08-21,APAC,Singapore,Mechanical Keyboards,Affiliate,3,"$366.33",20%,"$135.54",Shipped
+ORD-10546,2026-04-29,North America,Canada,Audio Gear,Organic Search,4,"$776.17",0%,"$325.99",Delivered
+ORD-10547,2026-05-05,Europe,Netherlands,Audio Gear,Paid Social,1,"$200.34",0%,"$84.14",Delivered
+ORD-10548,2026-07-02,APAC,Australia,Travel Carry,Email Campaign,2,"$219.23",20%,"$78.92",Processing
+ORD-10549,2026-08-01,Europe,Netherlands,Travel Carry,Email Campaign,4,"$538.10",5%,"$226.00",Delivered
+ORD-10550,2026-05-09,APAC,Indonesia,Smart Lighting,Affiliate,3,"$271.77",10%,"-$48.92",Refunded
+ORD-10551,2026-10-30,North America,United States,Smart Lighting,Direct Web,3,"$316.42",0%,"$151.88",Delivered
+ORD-10552,2026-11-14,APAC,Japan,Audio Gear,Organic Search,2,"$382.52",0%,"$160.66",Delivered
+ORD-10553,2026-11-22,Europe,United Kingdom,Desk Accessories,Paid Social,4,"$273.47",5%,"$134.00",Processing
+ORD-10554,2026-09-11,North America,United States,Smart Lighting,Direct Web,4,"$358.88",5%,"-$64.60",Refunded
+ORD-10555,2026-07-07,Europe,Netherlands,Mechanical Keyboards,Email Campaign,3,"$375.18",5%,"$161.33",Shipped
+ORD-10556,2026-06-20,APAC,Indonesia,Desk Accessories,Organic Search,3,"$201.88",5%,"$98.92",Delivered
+ORD-10557,2026-04-18,North America,Canada,Desk Accessories,Paid Social,5,"$311.91",15%,"$140.36",Delivered
+ORD-10558,2026-06-20,North America,United States,Smart Lighting,Direct Web,5,"$426.28",5%,"$196.09",Delivered
+ORD-10559,2026-09-11,APAC,Singapore,Travel Carry,Affiliate,3,"$351.85",0%,"$154.81",Delivered
+ORD-10560,2026-10-29,APAC,Japan,Desk Accessories,Affiliate,2,"$136.61",5%,"$66.94",Delivered
+ORD-10561,2026-05-09,Europe,United Kingdom,Desk Accessories,Organic Search,3,"$196.40",0%,"$100.16",Delivered
+ORD-10562,2026-06-25,North America,Canada,Smart Lighting,Affiliate,2,"$192.81",,"$92.55",Shipped
+ORD-10563,2026-03-06,APAC,Japan,Travel Carry,Email Campaign,4,"$526.02",0%,"$231.45",Delivered
+ORD-10564,2026-03-13,APAC,Japan,Desk Accessories,Paid Social,2,"$130.63",10%,"$61.40",Delivered
+ORD-10565,2026-10-06,APAC,Indonesia,Mechanical Keyboards,Direct Web,3,"$475.35",0%,"$213.91",Delivered
+ORD-10566,2026-09-29,APAC,Singapore,Smart Lighting,Organic Search,4,"$332.53",5%,"$152.96",Processing
+ORD-10567,2026-09-23,APAC,Japan,Travel Carry,Email Campaign,4,"$464.54",15%,"$176.53",Delivered
+ORD-10568,2026-10-04,Europe,Netherlands,Travel Carry,Email Campaign,3,"$349.63",10%,"$139.85",Processing
+ORD-10569,2026-09-22,APAC,Singapore,Desk Accessories,Paid Social,5,"$339.79",10%,"$159.70",Delivered
+ORD-10570,2026-08-30,APAC,Australia,Audio Gear,Paid Social,3,"$523.17",,"$219.73",Shipped
+ORD-10571,2026-09-17,APAC,Singapore,Desk Accessories,Direct Web,3,"$175.36",10%,"$82.42",Shipped
+ORD-10572,2026-03-17,APAC,Japan,Smart Lighting,Affiliate,2,"$133.31",20%,"-$24.00",Refunded
+ORD-10573,2026-03-04,Europe,United Kingdom,Travel Carry,Paid Social,2,"$235.84",0%,"$103.77",Delivered
+ORD-10574,2026-03-12,North America,United States,Smart Lighting,Affiliate,4,"$347.01",0%,"$166.57",Processing
+ORD-10575,2026-09-13,North America,United States,Travel Carry,Email Campaign,3,"$377.98",0%,"$166.31",Delivered
+ORD-10576,2026-05-13,APAC,Australia,Audio Gear,Direct Web,4,"$767.41",0%,"$322.31",Shipped
+ORD-10577,2026-08-09,North America,United States,Mechanical Keyboards,Direct Web,3,"$416.02",15%,"$162.25",Shipped
+ORD-10578,2026-06-27,APAC,Japan,Mechanical Keyboards,Organic Search,3,"$428.97",5%,"$184.46",Delivered
+ORD-10579,2026-08-21,North America,United States,Smart Lighting,Email Campaign,2,"$175.34",10%,"$77.15",Delivered
+ORD-10580,2026-06-17,Europe,United Kingdom,Smart Lighting,Email Campaign,2,"$169.95",5%,"$78.18",Delivered
+ORD-10581,2026-05-09,North America,United States,Audio Gear,Email Campaign,6,"$1,068.72",0%,"$448.86",Processing
+ORD-10582,2026-08-28,APAC,Singapore,Travel Carry,Organic Search,5,"$589.52",15%,"$224.02",Delivered
+ORD-10583,2026-07-10,Europe,United Kingdom,Smart Lighting,Organic Search,3,"$271.26",5%,"-$48.83",Refunded
+ORD-10584,2026-10-04,APAC,Japan,Desk Accessories,Paid Social,5,"$287.12",10%,"-$51.68",Refunded
+ORD-10585,2026-08-12,APAC,Singapore,Mechanical Keyboards,Paid Social,4,"$545.60",0%,"$245.52",Processing
+ORD-10586,2026-07-23,Europe,United Kingdom,Travel Carry,Email Campaign,4,"$397.25",15%,"$150.96",Processing
+ORD-10587,2026-11-06,Europe,United Kingdom,Mechanical Keyboards,Paid Social,4,"$539.41",10%,"$221.16",Delivered
+ORD-10588,2026-10-25,North America,Canada,Travel Carry,Email Campaign,5,"$592.51",0%,"$260.70",Shipped
+ORD-10589,2026-05-12,North America,Canada,Smart Lighting,Organic Search,2,"$168.17",,"$80.72",Shipped
+ORD-10590,2026-11-24,Europe,United Kingdom,Mechanical Keyboards,Email Campaign,4,"$531.24",,"$239.06",Shipped
+ORD-10591,2026-10-18,Europe,Germany,Mechanical Keyboards,Email Campaign,1,"$148.94",5%,"$64.05",Delivered
+ORD-10592,2026-10-19,Europe,United Kingdom,Mechanical Keyboards,Affiliate,5,"$713.06",0%,"$320.88",Delivered
+ORD-10593,2026-09-27,APAC,Japan,Smart Lighting,Organic Search,4,"$323.81",5%,"$148.95",Processing
+ORD-10594,2026-08-10,APAC,Australia,Smart Lighting,Organic Search,3,"$304.26",0%,"$146.05",Delivered
+ORD-10595,2026-03-16,APAC,Singapore,Travel Carry,Direct Web,4,"$397.07",15%,"$150.89",Delivered
+ORD-10596,2026-11-24,Europe,Netherlands,Mechanical Keyboards,Affiliate,2,"$235.91",15%,"$92.01",Processing
+ORD-10597,2026-08-07,North America,Canada,Desk Accessories,Email Campaign,2,"$138.67",0%,"$70.72",Delivered
+ORD-10598,2026-03-08,APAC,Australia,Mechanical Keyboards,Organic Search,2,"$227.32",15%,"$88.65",Processing
+ORD-10599,2026-04-25,Europe,United Kingdom,Desk Accessories,Organic Search,3,"$185.13",0%,"$94.42",Delivered
+ORD-10600,2026-07-18,North America,Canada,Mechanical Keyboards,Email Campaign,3,"$486.01",0%,"$218.70",Delivered
+ORD-10601,2026-03-01,Europe,United Kingdom,Audio Gear,Organic Search,4,"$862.94",,"$362.44",Delivered
+ORD-10602,2026-11-09,APAC,Australia,Desk Accessories,Organic Search,2,"$98.99",20%,"$42.56",Delivered
+ORD-10603,2026-09-14,North America,United States,Audio Gear,Email Campaign,1,"$172.47",15%,"$62.09",Delivered
+ORD-10604,2026-03-20,APAC,Singapore,Audio Gear,Direct Web,5,"$1,079.06",0%,"$453.20",Shipped
+ORD-10605,2026-07-03,North America,United States,Desk Accessories,Direct Web,1,"$68.37",5%,"$33.50",Processing
+ORD-10606,2026-04-11,North America,United States,Desk Accessories,Affiliate,3,"$215.46",0%,"$109.89",Delivered
+ORD-10607,2026-11-01,Europe,Netherlands,Audio Gear,Organic Search,2,"$325.66",20%,"$110.72",Delivered
+ORD-10608,2026-09-06,North America,Canada,Travel Carry,Direct Web,2,"$258.92",0%,"$113.93",Delivered
+ORD-10609,2026-07-17,North America,Canada,Mechanical Keyboards,Organic Search,1,"$145.71",5%,"$62.66",Delivered
+ORD-10610,2026-07-11,North America,United States,Desk Accessories,Paid Social,4,"$223.32",20%,"$96.03",Processing
+ORD-10611,2026-08-14,North America,United States,Travel Carry,Paid Social,2,"$201.04",20%,"$72.37",Delivered
+ORD-10612,2026-08-29,APAC,Indonesia,Travel Carry,Paid Social,3,"$310.46",15%,"$117.97",Delivered
+ORD-10613,2026-11-13,APAC,Australia,Mechanical Keyboards,Direct Web,1,"$144.50",0%,"$65.03",Delivered
+ORD-10614,2026-08-13,APAC,Australia,Smart Lighting,Organic Search,3,"$253.37",0%,"$121.62",Delivered
+ORD-10615,2026-06-29,North America,Canada,Audio Gear,Paid Social,1,"$177.85",15%,"$64.03",Delivered
+ORD-10616,2026-08-28,APAC,Indonesia,Audio Gear,Direct Web,2,"$343.15",10%,"$130.40",Delivered
+ORD-10617,2026-08-16,Europe,United Kingdom,Desk Accessories,Direct Web,3,"$199.56",5%,"-$35.92",Refunded
+ORD-10618,2026-11-12,APAC,Japan,Mechanical Keyboards,Paid Social,2,"$293.76",0%,"$132.19",Shipped
+ORD-10619,2026-11-17,APAC,Japan,Smart Lighting,Affiliate,2,"$162.11",5%,"$74.57",Delivered
+ORD-10620,2026-06-03,APAC,Indonesia,Mechanical Keyboards,Email Campaign,2,"$322.15",0%,"$144.97",Delivered
+ORD-10621,2026-03-01,North America,Canada,Desk Accessories,Organic Search,4,"$232.68",20%,"$100.05",Delivered
+ORD-10622,2026-06-14,Europe,United Kingdom,Mechanical Keyboards,Paid Social,4,"$605.71",5%,"$260.46",Shipped
+ORD-10623,2026-03-18,Europe,United Kingdom,Mechanical Keyboards,Email Campaign,5,"$658.59",0%,"-$118.55",Refunded
+ORD-10624,2026-05-10,Europe,Germany,Audio Gear,Affiliate,3,"$488.49",10%,"$185.63",Delivered
+ORD-10625,2026-10-02,North America,United States,Desk Accessories,Paid Social,4,"$303.72",0%,"$154.89",Delivered
+ORD-10626,2026-10-14,APAC,Japan,Travel Carry,Organic Search,1,"$127.48",0%,"$56.09",Shipped
+ORD-10627,2026-04-24,Europe,United Kingdom,Mechanical Keyboards,Affiliate,2,"$277.17",10%,"$113.64",Delivered
+ORD-10628,2026-06-26,Europe,Germany,Travel Carry,Organic Search,3,"$369.12",5%,"$155.03",Shipped
+ORD-10629,2026-11-21,APAC,Singapore,Mechanical Keyboards,Affiliate,5,"$647.24",15%,"-$116.50",Refunded
+ORD-10630,2026-07-26,Europe,Germany,Mechanical Keyboards,Email Campaign,4,"$563.78",15%,"$219.88",Shipped
+ORD-10631,2026-05-18,North America,United States,Audio Gear,Direct Web,5,"$962.86",0%,"$404.40",Delivered
+ORD-10632,2026-05-22,APAC,Indonesia,Mechanical Keyboards,Organic Search,2,"$329.83",0%,"$148.42",Shipped
+ORD-10633,2026-05-21,APAC,Indonesia,Smart Lighting,Organic Search,1,"$82.22",5%,"$37.82",Processing
+ORD-10634,2026-04-28,APAC,Australia,Mechanical Keyboards,Affiliate,4,"$462.94",20%,"$171.29",Delivered
+ORD-10635,2026-04-10,APAC,Indonesia,Smart Lighting,Affiliate,3,"$268.43",15%,"$112.74",Delivered
+ORD-10636,2026-08-06,North America,United States,Mechanical Keyboards,Email Campaign,1,"$137.02",0%,"$61.66",Delivered
+ORD-10637,2026-11-07,North America,Canada,Mechanical Keyboards,Paid Social,4,"$556.44",0%,"$250.40",Delivered
+ORD-10638,2026-04-29,APAC,Australia,Mechanical Keyboards,Direct Web,4,"$555.16",5%,"-$99.93",Refunded
+ORD-10639,2026-04-05,APAC,Japan,Audio Gear,Direct Web,2,"$361.29",0%,"$151.74",Delivered
+ORD-10640,2026-08-06,North America,Canada,Smart Lighting,Email Campaign,3,"$295.46",0%,"$141.82",Processing
+ORD-10641,2026-04-07,North America,United States,Smart Lighting,Direct Web,3,"$227.19",15%,"$95.42",Processing
+ORD-10642,2026-08-20,North America,Canada,Mechanical Keyboards,Email Campaign,4,"$545.58",5%,"$234.60",Delivered
+ORD-10643,2026-04-27,North America,Canada,Smart Lighting,Affiliate,3,"$315.15",0%,"$151.27",Delivered
+ORD-10644,2026-06-05,APAC,Singapore,Mechanical Keyboards,Affiliate,5,"$632.60",5%,"$272.02",Delivered
+ORD-10645,2026-09-22,Europe,Germany,Audio Gear,Affiliate,2,"$392.97",,"$165.05",Delivered
+ORD-10646,2026-03-19,North America,United States,Desk Accessories,Paid Social,2,"$146.22",5%,"$71.65",Delivered
+ORD-10647,2026-11-17,APAC,Singapore,Travel Carry,Organic Search,2,"$231.04",0%,"$101.66",Delivered
+ORD-10648,2026-09-10,Europe,Netherlands,Audio Gear,Affiliate,2,"$359.07",5%,"$143.63",Delivered
+ORD-10649,2026-10-22,North America,Canada,Desk Accessories,Organic Search,1,"$68.71",0%,"$35.04",Processing
+ORD-10650,2026-03-31,North America,United States,Mechanical Keyboards,Email Campaign,4,"$606.24",0%,"$272.81",Processing
+ORD-10651,2026-03-23,APAC,Indonesia,Audio Gear,Paid Social,1,"$181.83",15%,"$65.46",Processing
+ORD-10652,2026-11-14,Europe,Netherlands,Desk Accessories,Direct Web,2,"$147.07",5%,"$72.06",Delivered
+ORD-10653,2026-09-23,APAC,Australia,Smart Lighting,Paid Social,1,"$93.55",10%,"$41.16",Delivered
+ORD-10654,2026-10-22,APAC,Australia,Travel Carry,Organic Search,3,"$352.49",10%,"$140.99",Delivered
+ORD-10655,2026-09-01,North America,United States,Desk Accessories,Organic Search,5,"$269.21",20%,"$115.76",Delivered
+ORD-10656,2026-10-21,Europe,Germany,Audio Gear,Direct Web,4,"$847.34",0%,"$355.88",Processing
+ORD-10657,2026-11-16,North America,Canada,Smart Lighting,Direct Web,4,"$286.87",15%,"$120.48",Delivered
+ORD-10658,2026-09-14,North America,United States,Audio Gear,Paid Social,4,"$699.86",0%,"$293.94",Shipped
+ORD-10659,2026-05-03,Europe,Germany,Desk Accessories,Direct Web,3,"$204.50",10%,"$96.11",Delivered
+ORD-10660,2026-03-27,North America,Canada,Travel Carry,Paid Social,1,"$105.54",20%,"$37.99",Processing
+ORD-10661,2026-11-05,APAC,Singapore,Mechanical Keyboards,Direct Web,2,"$261.78",5%,"$112.56",Shipped
+ORD-10662,2026-11-20,APAC,Indonesia,Desk Accessories,Email Campaign,4,"$273.82",5%,"-$49.29",Refunded
+ORD-10663,2026-11-07,APAC,Japan,Mechanical Keyboards,Direct Web,4,"$528.42",10%,"$216.65",Delivered
+ORD-10664,2026-08-19,APAC,Japan,Mechanical Keyboards,Affiliate,1,"$106.74",20%,"-$19.21",Refunded
+ORD-10665,2026-05-09,APAC,Australia,Smart Lighting,Organic Search,2,"$174.81",15%,"-$31.47",Refunded
+ORD-10666,2026-11-01,Europe,Netherlands,Desk Accessories,Paid Social,4,"$259.97",15%,"$116.98",Processing
+ORD-10667,2026-11-05,North America,United States,Audio Gear,Affiliate,6,"$1,289.74",0%,"$541.69",Delivered
+ORD-10668,2026-06-01,Europe,United Kingdom,Mechanical Keyboards,Organic Search,1,"$160.07",0%,"$72.03",Delivered
+ORD-10669,2026-03-16,APAC,Singapore,Travel Carry,Email Campaign,5,"$659.42",0%,"$290.15",Delivered
+ORD-10670,2026-09-30,North America,Canada,Travel Carry,Direct Web,3,"$296.28",15%,"$112.59",Processing
+ORD-10671,2026-08-02,Europe,Germany,Mechanical Keyboards,Email Campaign,3,"$402.70",5%,"$173.16",Processing
+ORD-10672,2026-06-16,APAC,Indonesia,Travel Carry,Organic Search,3,"$327.94",15%,"$124.62",Shipped
+ORD-10673,2026-09-18,Europe,Netherlands,Travel Carry,Organic Search,3,"$287.55",15%,"$109.27",Shipped
+ORD-10674,2026-05-26,APAC,Singapore,Desk Accessories,Paid Social,3,"$197.15",0%,"$100.55",Delivered
+ORD-10675,2026-04-29,North America,United States,Travel Carry,Affiliate,5,"$563.74",15%,"$214.22",Delivered
+ORD-10676,2026-05-17,APAC,Australia,Travel Carry,Affiliate,5,"$559.76",10%,"$223.90",Delivered
+ORD-10677,2026-11-16,APAC,Australia,Smart Lighting,Direct Web,2,"$199.48",0%,"$95.75",Processing
+ORD-10678,2026-07-21,Europe,Germany,Travel Carry,Email Campaign,2,"$228.58",0%,"$100.57",Processing
+ORD-10679,2026-07-01,APAC,Australia,Desk Accessories,Paid Social,1,"$68.57",5%,"$33.60",Delivered
+ORD-10680,2026-10-31,APAC,Japan,Audio Gear,Affiliate,2,"$308.73",15%,"$111.14",Delivered
+ORD-10681,2026-11-04,APAC,Japan,Desk Accessories,Paid Social,3,"$190.56",5%,"$93.38",Delivered
+ORD-10682,2026-06-16,APAC,Indonesia,Smart Lighting,Organic Search,2,"$161.38",10%,"$71.01",Delivered
+ORD-10683,2026-05-28,Europe,United Kingdom,Mechanical Keyboards,Paid Social,4,"$465.47",15%,"$181.53",Shipped
+ORD-10684,2026-11-20,APAC,Indonesia,Mechanical Keyboards,Direct Web,1,"$124.33",10%,"$50.98",Shipped
+ORD-10685,2026-07-08,APAC,Australia,Mechanical Keyboards,Email Campaign,3,"$432.38",10%,"-$77.83",Refunded
+ORD-10686,2026-05-31,APAC,Japan,Audio Gear,Affiliate,1,"$173.23",,"$72.76",Delivered
+ORD-10687,2026-08-19,Europe,Netherlands,Travel Carry,Paid Social,3,"$348.55",10%,"$139.42",Shipped
+ORD-10688,2026-04-07,North America,Canada,Desk Accessories,Email Campaign,4,"$275.33",0%,"-$49.56",Refunded
+ORD-10689,2026-07-06,Europe,United Kingdom,Audio Gear,Organic Search,2,"$391.92",0%,"$164.61",Shipped
+ORD-10690,2026-08-18,APAC,Japan,Desk Accessories,Email Campaign,3,"$192.17",0%,"-$34.59",Refunded
+ORD-10691,2026-11-13,APAC,Japan,Travel Carry,Organic Search,1,"$96.34",20%,"$34.68",Processing
+ORD-10692,2026-10-09,Europe,Germany,Audio Gear,Organic Search,3,"$475.40",15%,"$171.14",Delivered
+ORD-10693,2026-03-29,APAC,Australia,Audio Gear,Paid Social,2,"$411.18",5%,"$164.47",Delivered
+ORD-10694,2026-03-26,APAC,Indonesia,Mechanical Keyboards,Organic Search,4,"$503.43",10%,"$206.41",Processing
+ORD-10695,2026-06-20,APAC,Australia,Desk Accessories,Organic Search,3,"$183.06",20%,"$78.72",Delivered
+ORD-10696,2026-07-10,North America,Canada,Desk Accessories,Affiliate,1,"$64.52",0%,"$32.91",Processing
+ORD-10697,2026-10-14,North America,Canada,Mechanical Keyboards,Affiliate,3,"$379.02",20%,"$140.24",Delivered
+ORD-10698,2026-08-24,APAC,Indonesia,Desk Accessories,Paid Social,3,"$206.44",10%,"$97.03",Delivered
+ORD-10699,2026-11-12,Europe,Germany,Audio Gear,Paid Social,3,"$520.78",0%,"$218.73",Delivered
+ORD-10700,2026-10-03,North America,Canada,Audio Gear,Email Campaign,3,"$562.51",5%,"$225.00",Delivered
+ORD-10701,2026-03-16,Europe,Germany,Mechanical Keyboards,Affiliate,5,"$822.21",0%,"$370.00",Delivered
+ORD-10702,2026-03-23,Europe,Netherlands,Desk Accessories,Affiliate,4,"$259.24",5%,"$127.03",Delivered
+ORD-10703,2026-04-01,APAC,Singapore,Desk Accessories,Paid Social,3,"$185.86",0%,"$94.79",Delivered
+ORD-10704,2026-06-12,North America,Canada,Smart Lighting,Organic Search,3,"$222.66",20%,"$89.06",Delivered
+ORD-10705,2026-11-14,Europe,Netherlands,Smart Lighting,Email Campaign,1,"$80.76",5%,"$37.15",Shipped
+ORD-10706,2026-05-04,Europe,Netherlands,Audio Gear,Paid Social,3,"$537.96",10%,"$204.42",Processing
+ORD-10707,2026-11-25,APAC,Japan,Mechanical Keyboards,Email Campaign,4,"$662.51",0%,"$298.13",Delivered
+ORD-10708,2026-10-03,APAC,Australia,Mechanical Keyboards,Affiliate,1,"$128.16",20%,"$47.42",Delivered
+ORD-10709,2026-06-24,North America,Canada,Desk Accessories,Email Campaign,5,"$377.52",0%,"$192.53",Shipped
+ORD-10710,2026-06-17,North America,Canada,Travel Carry,Paid Social,3,"$377.69",5%,"$158.63",Delivered
+ORD-10711,2026-11-13,APAC,Australia,Travel Carry,Paid Social,2,"$255.68",10%,"$102.27",Shipped
+ORD-10712,2026-04-24,Europe,Germany,Smart Lighting,Email Campaign,4,"$369.79",10%,"$162.71",Shipped
+ORD-10713,2026-09-22,APAC,Indonesia,Mechanical Keyboards,Email Campaign,1,"$123.05",10%,"$50.45",Processing
+ORD-10714,2026-07-26,Europe,Netherlands,Mechanical Keyboards,Organic Search,1,"$160.68",0%,"$72.30",Delivered
+ORD-10715,2026-09-27,APAC,Singapore,Mechanical Keyboards,Direct Web,4,"$511.73",5%,"$220.04",Delivered
+ORD-10716,2026-04-28,APAC,Indonesia,Smart Lighting,Affiliate,3,"$249.68",10%,"$109.86",Delivered
+ORD-10717,2026-06-02,APAC,Indonesia,Audio Gear,Email Campaign,3,"$559.36",0%,"-$100.68",Refunded
+ORD-10718,2026-10-15,Europe,Netherlands,Desk Accessories,Affiliate,4,"$238.86",15%,"$107.49",Delivered
+ORD-10719,2026-05-12,APAC,Japan,Smart Lighting,Organic Search,2,"$177.42",15%,"$74.52",Delivered
+ORD-10720,2026-09-24,APAC,Australia,Desk Accessories,Email Campaign,4,"$215.05",15%,"$96.77",Delivered
